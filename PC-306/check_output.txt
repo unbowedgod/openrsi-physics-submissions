@@ -1,0 +1,23 @@
+numpy 1.26.4 sympy 1.13.3 mpmath 1.3.0
+Symbolic V, both partial traces, CPTP simulator and A(Fc(H))-F(H): exact on all four independent operator entries.
+Symbolic small eigenvalue derivative: 1 - t**2 leading entropy coefficient: -q*t**2 - q + t**2
+Seed 30602. State families: {'Bell_RA': 1, 'Bell_YA': 1, 'GHZ': 1, 'W': 1, 'Haar pure': 210, 'rank two': 210, 'full rank': 210, 'coordinate face': 210, 'nearly pure': 210, 'product R:YA': 210, 'weak coherence': 210, 'maximally entangled A:RY': 210}
+Total states 1684 pinched minimum eigenvalue < 1e-13: 1196
+Minimum Eq.(1) slack (nats), grid / tiny t: -9.825473752611559e-15 -1.1129338901717916e-14
+Minimum adjacent normalized increment: -1.8192854630190897e-11 comparisons: 10104
+Minimum hockey-stick loss: -3.885780586188048e-16
+100-digit replay of worst ratio increment: weak coherence 0.02 0.15 1.051884934e-25 max physical-state repair: 5.82795e-18
+Reference-extended dilation/simulation tests: 54 maximum entrywise error: 4.577566798522237e-16
+100-digit Bell/GHZ grid: min/max normalized gain (bits) 0.7213475204444817 1.0
+t, q/g, log10(e), scaled I_c, predicted limit: 0.02 0.99 -10000 3.9828122884344e-6 4.0e-6
+t, q/g, log10(e), scaled I_c, predicted limit: 0.02 1.0 -10000 -1.736135991297e-8 -3.4881207009347e-105
+t, q/g, log10(e), scaled I_c, predicted limit: 0.02 1.01 -10000 -4.0175350082603e-6 -4.0e-6
+t, q/g, log10(e), scaled I_c, predicted limit: 0.5 0.99 -10000 0.0024925935086135 0.0025
+t, q/g, log10(e), scaled I_c, predicted limit: 0.5 1.0 -10000 -7.496324196498e-6 0.0
+t, q/g, log10(e), scaled I_c, predicted limit: 0.5 1.01 -10000 -0.0025075861570065 -0.0025
+t, q/g, log10(e), scaled I_c, predicted limit: 0.98 0.99 -10000 0.0096015572416479 0.009604
+t, q/g, log10(e), scaled I_c, predicted limit: 0.98 1.0 -10000 -2.8326500019052e-6 -3.5718355977571e-102
+t, q/g, log10(e), scaled I_c, predicted limit: 0.98 1.01 -10000 -0.0096072225416517 -0.009604
+Dense two/three-use hybrids: 30 minimum increase: 0.0004528054397043846 maximum final coherent information (nats): -6.661338147750939e-15
+Peak process RSS (MiB): 70.0
+PASS

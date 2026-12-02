@@ -1,0 +1,57 @@
+slp_5g_r2.txt 91 {'independent dot products': {'*': 20, '-': 14, '+': 1}, 'dependent dot products': {'-': 4, '+': 4}, 'helicity sum': {'*': 12, '+': 6, '-': 3}, 'Hamilton cycles': {'*': 7, '/': 9, '+': 4, '-': 4}, 'normalization': {'*': 2, '/': 1}}
+slp_6g_r2.txt 3449 {'spinors': {'*': 87, '+': 30, '-': 27, '/': 8}, 'BCJ reconstruction coefficients': {'*': 27, '-': 9, '+': 6}, 'NMHV residues': {'*': 1, '/': 1}, 'three minors': {'*': 295, '-': 72, '+': 86, '/': 9}, 'BCJ metric': {'+': 26, '*': 91, '/': 63, '-': 23}, 'NMHV metric': {'*': 198, '-': 95, '+': 54, '/': 8}, 'colour factors': {'+': 178, '-': 162, '*': 84}, 'colour pairings': {'/': 23, '*': 346, '+': 189, '-': 51}, 'mixed residue moments': {'*': 63, '-': 11, '+': 13, '/': 3}, 'colour moments': {'*': 110, '-': 33, '+': 39}, 'helicity moments': {'*': 418, '+': 159, '-': 95, '/': 1}, 'MHV': {'*': 142, '+': 99, '-': 4, '/': 1}, 'normalization': {'*': 8, '/': 1}}
+slp_6g_spinors_r2.txt 3444 {'spinors': {'*': 78, '+': 31, '/': 12, '-': 22}, 'BCJ reconstruction coefficients': {'*': 27, '-': 2, '+': 13}, 'helicity moments': {'*': 418, '+': 127, '-': 127, '/': 1}, 'BCJ metric': {'*': 91, '-': 21, '+': 28, '/': 63}, 'three minors': {'+': 81, '*': 295, '/': 9, '-': 77}, 'NMHV residues': {'*': 1, '/': 1}, 'mixed residue moments': {'*': 63, '-': 13, '+': 11, '/': 3}, 'NMHV metric': {'*': 198, '+': 58, '-': 91, '/': 8}, 'colour factors': {'-': 166, '+': 178, '*': 84}, 'colour pairings': {'/': 23, '*': 346, '+': 177, '-': 63}, 'colour moments': {'*': 110, '+': 36, '-': 36}, 'MHV': {'*': 141, '+': 99, '-': 4, '/': 1}, 'normalization': {'*': 8, '/': 1, 'neg': 1}}
+5 trace orders 24 DDM rank 6
+5 f points 101 Ward legs 5 peak Ward ordered amplitude 0
+5 native-field points 101 Ward legs 5 peak Ward ordered amplitude 0
+5 m points 101 Ward legs 5 peak Ward ordered amplitude 4.05717e-49
+A_vs_B max relative error 9.4499605e-47 above 1e-14 0
+slp_5g_r2.txt max relative error 4.6333713e-47 above 1e-14 0
+5 d points 101 Ward legs 5 peak Ward ordered amplitude 1.13126e-13
+A_vs_B max relative error 9.1385831e-13 above 1e-14 22
+slp_5g_r2.txt max relative error 9.3377362e-12 above 1e-14 26
+BG64_vs_BG224 max relative error 9.0831852e-13 above 1e-14 21
+slp_5g_r2.txt_vs_BG224 max relative error 9.7724615e-12 above 1e-14 19
+6 trace orders 120 DDM rank 24
+6 f points 101 Ward legs 6 peak Ward ordered amplitude 0
+6 native-field points 101 Ward legs 6 peak Ward ordered amplitude 0
+6 m points 101 Ward legs 6 peak Ward ordered amplitude 6.55804e-46
+A_vs_B max relative error 6.517804e-47 above 1e-14 0
+slp_6g_r2.txt max relative error 2.1147208e-45 above 1e-14 0
+slp_6g_spinors_r2.txt max relative error 8.2227606e-47 above 1e-14 0
+6 d points 101 Ward legs 6 peak Ward ordered amplitude 8.30872e-10
+A_vs_B max relative error 3.2097029e-12 above 1e-14 34
+slp_6g_r2.txt max relative error 1.0234845e-10 above 1e-14 52
+slp_6g_spinors_r2.txt max relative error 1.125501e-11 above 1e-14 49
+BG64_vs_BG224 max relative error 3.205164e-12 above 1e-14 35
+slp_6g_r2.txt_vs_BG224 max relative error 1.0311318e-10 above 1e-14 43
+slp_6g_spinors_r2.txt_vs_BG224 max relative error 1.1266032e-11 above 1e-14 30
+       42.71 real        42.67 user         0.20 sys
+            54099968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               16871  page reclaims
+                  66  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  13  voluntary context switches
+                2576  involuntary context switches
+        288994533231  instructions retired
+         54298190075  cycles elapsed
+            43991544  peak memory footprint
+PASS 4096 integer tensor-grid equalities. Cleared MHV numerator has degree at most 3 in each of six independent affine variables. Four nodes per variable certify the polynomial identity.
+PASS five-point emitted SLP: 5 signed Cartesian contractions, 10 conserved edges, quartic helicity identity and all 120 Laurent monomials; 91 operations.
+direct 24 DDM + constant LDL 12422 one exact comparison passed
+fundamental BCJ expansion + constant LDL 9321 one exact comparison passed
+six-master projected metric + event LDL 5656 one exact comparison passed
+five spinors only 140 one exact comparison passed
+DDM Gram entries (value,count) [(0, 144), (81, 96), (108, 96), (162, 120), (189, 24), (324, 72), (648, 24)]
+09875cc10c975ef1b134a1b9927a20a0846cf7188a6a79d3c4de61a10694ad83  slp_5g_r2.txt
+f6c34bb8d879cdd659e58e952e8091aae54437c1baf0cfd234a01084ff148367  slp_6g_r2.txt
+645025def32123eab8f88f2fa863e30c37116163d7c89dca8e4795bbed4c9c28  slp_6g_spinors_r2.txt
+PASS 12120 ordered NMHV moment reconstructions, 4040 KLT null contractions and 101 independent-leg spinor rephasings on 101 additional native field events.

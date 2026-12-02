@@ -1,0 +1,42 @@
+flow_pe1e6_r2.npz K=84 p=4 refine=1 primal=364.2670074987 cert=364.266924 arb=[364.266924007942838 +/- 4.40e-16]
+flow_pe1e6_r2.npz K=168 p=4 refine=2 primal=364.2669775656 cert=364.266975 arb=[364.266975767248194 +/- 2.74e-16]
+flow_pe1e6_r2.npz K=168 p=4 refine=2 primal=364.2669775656 upper=364.266979
+       35.75 real        35.21 user         0.43 sys
+           342474752  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               70645  page reclaims
+                 497  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  10  voluntary context switches
+                3820  involuntary context switches
+            19561232  instructions retired
+             8582242  cycles elapsed
+             1507736  peak memory footprint
+flow_pe1e7_r2.npz K=104 p=4 refine=1 primal=1364.7140625782 cert=1363.622087 arb=[1363.62208755350756 +/- 2.44e-15]
+flow_pe1e7_r2.npz K=208 p=4 refine=2 primal=1364.5584078084 cert=1364.552294 arb=[1364.55229462601741 +/- 4.99e-15]
+flow_pe1e7_r2.npz K=208 p=4 refine=2 primal=1364.5584078084 upper=1364.563172
+       46.40 real        46.06 user         0.43 sys
+           358957056  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               72813  page reclaims
+                  41  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   8  voluntary context switches
+                3366  involuntary context switches
+            20398900  instructions retired
+             9833722  cycles elapsed
+             1524120  peak memory footprint

@@ -1,0 +1,4 @@
+L=8 qubits=128 ancillas=0 Majoranas=256 anticommuting_pairs=32640
+hop=448/1678 number=128/215 onsite=64/215 distinct_terms=640 total_weight=2108
+L=16 qubits=512 ancillas=0 Majoranas=1024 anticommuting_pairs=523776
+hop=1920/8172 number=512/970 onsite=256/970 distinct_terms=2688 total_weight=10112
