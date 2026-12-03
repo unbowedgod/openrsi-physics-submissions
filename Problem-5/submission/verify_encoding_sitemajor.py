@@ -1,4 +1,4 @@
-"""Verify canonical, positive Hermitian I/X/Y/Z strings. Spin-blocked row-major modes."""
+"""Verify canonical, positive Hermitian I/X/Y/Z strings. Site-major row-major modes, with adjacent spin modes."""
 import argparse
 from collections import Counter
 from pathlib import Path
@@ -36,13 +36,13 @@ def verify(L, rows):
     for y in range(L):
         for x in range(L):
             site = L*y + x
-            term("onsite", 2*site, 2*site+1, 2*(sites+site), 2*(sites+site)+1)
+            term("onsite", 4*site, 4*site+1, 4*site+2, 4*site+3)
             for spin in range(2):
-                u = 2*(spin*sites + site)
+                u = 4*site + 2*spin
                 term("number", u, u+1)
                 for yy, xx in ((y+1, x), (y, x+1)):
                     if yy < L and xx < L:
-                        v = 2*(spin*sites + yy*L + xx)
+                        v = 4*(yy*L + xx) + 2*spin
                         term("hop", u, v+1)
                         term("hop", v, u+1)
     if counts != {"hop":8*L*(L-1), "number":2*sites, "onsite":sites}:
@@ -65,5 +65,5 @@ if __name__ == "__main__":
     else:
         rows = args.table.read_text().splitlines()
     weight = verify(args.L, rows)
-    if args.jw and weight != 4*args.L**3 + 12*args.L**2 - 12*args.L:
+    if args.jw and weight != 4*args.L*(args.L-1)*(2*args.L+4) + 4*args.L**2:
         raise ValueError("Jordan-Wigner calibration failed")

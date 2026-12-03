@@ -1,4 +1,14 @@
+Issue 135 majoranas_L8.txt
+SHA256 e436335cfd626bb04ee98d5548655ac28bfc1cfd2ef2783bfa632a8fd200dda8
 L=8 qubits=128 ancillas=0 Majoranas=256 anticommuting_pairs=32640
-hop=448/1678 number=128/215 onsite=64/215 distinct_terms=640 total_weight=2108
+hop=448/1680 number=128/214 onsite=64/214 distinct_terms=640 total_weight=2108
+
+majoranas_L8.txt
+SHA256 04f5454ae97759520e3912cd634d622dfcb6f8e87d526d7efc001cd6da7e572f
+L=8 qubits=128 ancillas=0 Majoranas=256 anticommuting_pairs=32640
+hop=448/1676 number=128/216 onsite=64/216 distinct_terms=640 total_weight=2108
+
+majoranas_L16.txt
+SHA256 058eccbec951773e0ebf0ae77814e94bf79078f9279c7d2db22591a28e3ade3b
 L=16 qubits=512 ancillas=0 Majoranas=1024 anticommuting_pairs=523776
-hop=1920/8172 number=512/970 onsite=256/970 distinct_terms=2688 total_weight=10112
+hop=1920/8152 number=512/972 onsite=256/972 distinct_terms=2688 total_weight=10096

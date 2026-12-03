@@ -1,0 +1,30 @@
+{
+  "file": "wf_1m_r2.npz",
+  "orbitals": "orbitals_r2.npy",
+  "dets": 1000000,
+  "alpha": 15,
+  "beta": 15,
+  "duplicates": 0,
+  "orth_max": 2.220446049250313e-15,
+  "orth_spectral": 2.2215233207209246e-15,
+  "source": "published",
+  "norm2": 0.9999999999999953,
+  "energy": -231.47798656790587,
+  "corr_mEh": -756.1674369058835,
+  "projected_residual": 5.274754965885961e-09,
+  "solver_difference": -2.3021584638627246e-12,
+  "FCIDUMP_SHA256": "8ac25808d1cac9ab15edb79c4e69c6cd0aef585d412094541c7cf136d0886b3e",
+  "wavefunction_sha256": "77321f524dae855fc974a45a8f639737dd0a231cfe00570b58e46513c6823ebd",
+  "rotation_sha256": "fa06c166821f3c17a3a3d3a93c925cbdb81df9bdfecc472ecc576859156d7385",
+  "checkpoint": "r2_final.npz",
+  "rotation_file": "r2_feedback_U.npy",
+  "printed_RHF_Eh": -230.721819131,
+  "integral_RHF_Eh": -230.72181914359788,
+  "corr_integral_RHF_mEh": -756.1674243079892,
+  "spin_complement": {
+    "missing": 0,
+    "self_complementary": 21978,
+    "spin_squared": 0.005103672828857186,
+    "max_coefficient_difference": 0.0
+  }
+}
