@@ -1,5 +1,7 @@
 # PC-863: complete facet list of the (2,2,4,4) local Bell polytope
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/520
+
 ## Result
 
 The local polytope L(2,2,4,4) has two parties, two settings each and four outcomes per setting. It has
