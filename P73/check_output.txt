@@ -1,0 +1,52 @@
+# P73 verifier output (clean replay: fresh venv, fresh copy of this package, python -I)
+# date: 2026-12-10 12:54 ET
+# python 3.13.14 | python-flint 0.9.0 | numpy 2.5.5 | scipy 1.18.1
+# The official Problem 73 checker is in the gated Hugging Face package and was not obtained; it scores
+# lower-bound certificates and does not apply to this upper-bound claim.
+
+$ python -I verify/cert.py submission/pulse.json
+{
+ "N": 800,
+ "QF0_sup_upper": "5.7970e-16",
+ "I_minus_QJ_rowsum_upper_on_box": "4.7736e-6",
+ "rho": "1.0000e-12",
+ "contraction": true,
+ "ReZ2_upper_on_box": "-0.9999999998",
+ "ReZ3_lower_on_box": "0.9999999998",
+ "signs_ok": true,
+ "exposure_at_centre": "[3.915415970188602596288870 +/- 1.83e-25]",
+ "exposure_lower_on_box": "3.91541596862308",
+ "exposure_upper_on_box": "3.91541597175412",
+ "duration_S_upper": "12.9329250478626",
+ "verdict": "EXACT GATE EXISTS IN BOX"
+}
+{"valid": true, "claim": "an exact bit-flipped CCZ (g=(z,-z^2,z^3), r=0) with |u|=1 exists in the box", "exposure_upper": "3.91541597175412", "N": 800}
+
+$ python -I verify/cert.py extra/pulse_N400.json
+{"valid": true, "claim": "an exact bit-flipped CCZ (g=(z,-z^2,z^3), r=0) with |u|=1 exists in the box", "exposure_upper": "3.91554904968652", "N": 400}
+$ python -I verify/cert.py extra/pulse_N200.json
+{"valid": true, "claim": "an exact bit-flipped CCZ (g=(z,-z^2,z^3), r=0) with |u|=1 exists in the box", "exposure_upper": "3.91608400211561", "N": 200}
+$ python -I verify/cert.py extra/pulse_N100.json
+{"valid": true, "claim": "an exact bit-flipped CCZ (g=(z,-z^2,z^3), r=0) with |u|=1 exists in the box", "exposure_upper": "3.91823545552498", "N": 100}
+
+$ python -I verify/negative.py submission/pulse.json
+one phase +1e-3 rad                      -> NOT CERTIFIED
+duration +1e-6                           -> NOT CERTIFIED
+box radius 1e-17 (below |QF(p0)|)        -> NOT CERTIFIED
+preconditioner sign flipped              -> NOT CERTIFIED
+{"negative_controls_all_rejected": true, "unmodified": "EXACT GATE EXISTS IN BOX"}
+
+$ python -I verify/redteam.py submission/pulse.json 16   # independent full-space check (floating point, not part of the proof)
+{
+ "N": 800,
+ "S": 12.932925047861593,
+ "exposure_full_space_simpson": 3.9154159701888505,
+ "max_diag_error": 1.2128255394469835e-13,
+ "max_offdiag": 6.5365422763908185e-15,
+ "max_leakage": 4.440892098500626e-16,
+ "avg_fid_proxy_|tr(T^dag G)/8|^2": 1.0000000000001257,
+ "z": [
+  -0.6891411639653348,
+  0.7246271152313468
+ ]
+}
