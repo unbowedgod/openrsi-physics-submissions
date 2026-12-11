@@ -1,5 +1,7 @@
 # PC-90018 v2: certified upper bound t_c < 2500/1589 = 1.57332 for the 1D inverse-square Ising chain
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/524
+
 **Result (computer-assisted, rigorous).** For the chain of PC-90018 (H/(k_B T) = -K sum_{i>j} s_i s_j/(i-j)^2, t = 1/K),
 the zero-field critical coupling satisfies **K_c = beta_c > 1589/2500 = 0.6356**, so **t_c < 2500/1589 = 1.573317...**
 
