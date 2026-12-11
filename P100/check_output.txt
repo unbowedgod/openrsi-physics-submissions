@@ -1,0 +1,26 @@
+# check_output.txt  (no official checker: the HF task package is gated; these are the local verification runs)
+## python qdist.py  (Golay reproduction)
+D [    1     0     0     0     0     0   528     0  7920 11000 23760 15840] 
+F [     1      0      0      0      0    528    528  15840  40920 129800
+ 198000 145824]
+threshold 0.38715434647179553
+origin X1 threshold 0.2042143970205837
+## python test_axes.py
+ok
+## python lean.py
+ok
+## python check_cyclic.py 5 20000
+enumerated 10
+random isotropic dim n-1 cyclic codes hit: 131 distinct 10
+## certificate summaries (from cert.py runs; files in ../certificates)
+certificates\cert_10_all.json orbits 40 codes 800 certified classes 74212 golay-exempt 0
+certificates\cert_11_all.json orbits 6 codes 246 certified classes 46915 golay-exempt 1
+certificates\cert_13_zero.json orbits 22 codes 900 certified classes 22 golay-exempt 0
+certificates\cert_4_all.json orbits 4 codes 32 certified classes 48 golay-exempt 0
+certificates\cert_5_all.json orbits 2 codes 10 certified classes 21 golay-exempt 0
+certificates\cert_7_all.json orbits 3 codes 28 certified classes 191 golay-exempt 0
+certificates\cert_8_all.json orbits 24 codes 384 certified classes 5004 golay-exempt 0
+## n=13 all-origin float screen (orb_13_all.jsonl): max grid e reached
+22 orbits 900 codes, max 0.29000000000000004
+## python r2_n13.py (best new n=13 distiller, direct C^perp sum)
+f1:L(0:1)|f3:L(1:0)|d1:0 direct C^perp threshold 0.2938327050683261
