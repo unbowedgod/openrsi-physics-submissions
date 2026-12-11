@@ -1,5 +1,7 @@
 # PC-657 · Five-color spatial mixing
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/563
+
 **Partial result.** A two-column transfer bound of $5/9$ lets us compare fixed and free ends of a long two-row block. Using Platnick and Randall’s free-end Lemma 3.1, the fully surrounded $2\times 2^{25}$ block has weighted contraction margin at least $13777217054/48828125$. The written argument deduces exponential weak spatial mixing on every finite induced square-lattice region and uniqueness of the infinite-volume Gibbs measure. [Proof and sources](submission/proof.md) · [Platnick–Randall, Lemma 3.1](https://arxiv.org/html/2611.35288v1#S3.SS1)
 
 Strong spatial mixing is obtained for two restricted families. One has bounded strip width. The other has at most $m$ missing sites strictly nearer to the target than the exterior defect. The latter uses WSM and, for incompatible common pins, a local reweighting under the crossing-edge convention. The constants depend on the width or on $m$. Unrestricted defect-distance SSM remains open. [Public problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-657)

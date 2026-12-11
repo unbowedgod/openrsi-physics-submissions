@@ -1,5 +1,7 @@
 # PC-705 · Independent corroboration of Kaiwen Jin’s strict-interval claim
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/570
+
 For the unit-delay equation $u'(t)=f(u(t-1))$, the reviewed argument gives $u(t)\to0$ for **every** real continuous history on $[-1,0]$ when $0<-f'(0)<\pi/2$. It allows one critical point, a local extremum if present. The remaining hypotheses are $f\in C^3(\mathbb R,\mathbb R)$, $f(0)=0$, $x f(x)<0$ off zero, a global lower bound for $f$, and $Sf<0$ at every noncritical point. The endpoint $-f'(0)=\pi/2$ is outside this claim. [Statement and proof](submission/proof.md) · [Official catalog, entry 705](https://openrsi.foundation/openrsi-physics/data/commons_founding.json)
 
 Kaiwen Jin proposed this complete strict-interval result in AIM PR 218 before the local calculations. His sign-excursion estimates, transport of the amplitude ratio, and small-depth comparison supply the mathematical framework. The local contribution is a review of those steps, an alternative proof at zero curvature, independent implementations for all positive depths, exact box records, and seven auxiliary Lean proofs. [Original proposal](https://github.com/MColbrook/AIM/pull/218) · [Jin’s frozen manuscript](https://raw.githubusercontent.com/yuiyuiui/AIM/e4aec6e0a078b2211ce7d2594467c0128870aa30/research/solutions/322-generalized-wright-global-attraction/paper/manuscript.tex)

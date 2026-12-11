@@ -1,5 +1,7 @@
 # Problem 68 (frontier-ghz6-heralded): the 1/16 target is unattainable if the output pairing is fixed
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/540
+
 **Type:** Challenge (statement does not fix the output pairing; catalog consistency) with an exactly verified 1/32 circuit. This is not a new theorem and not a new bound: the impossibility rests on the Problem 97 n = 3 bound / D42, which was not inspected here (gated). Related tracker issue: #477 (matched-packet analysis, conditional on the same bound).
 
 ## Result

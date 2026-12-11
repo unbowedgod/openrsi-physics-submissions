@@ -1,5 +1,7 @@
 # Problem 88 · Seven-party Klein-bottle facet obstructions
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/548
+
 **Partial result (restricted obstructions, no facet found).** With seven parties and one purifier, a Klein-bottle facet needs at least seven hexagons or octagons under elementary exchange. The same bound holds with arbitrary block exchange when all positive faces split the terminals four against four. The finite proof excludes 320 rooted maps through five large faces and another 57 at six, using 12 and four exact integer certificates for arbitrary positive coefficient magnitudes.
 
 With mixed face ranks allowed and no perimeter cap, an arbitrary-block Klein map requires a geometric vertex with at least three terminals on its smaller shore. The singleton/pair census finds six tori and zero Klein bottles. A separate valid inequality has twenty squares, one CMI-compatible cycle at each square and Klein topology. Its 40 conditional mutual information (CMI) normals have rank 34. Holographic monogamy raises the forced rank to 53, bounding the saturation dimension by 74. A seven-party facet needs 126. [Proof and cellulation rules](submission/proof.md) · [Explicit inequality and cycles](submission/seven_party_example.json)

@@ -1,5 +1,7 @@
 # Problem 100: no additive cyclic qutrit code beats the Golay Strange-state threshold
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/543
+
 **Claim: negative result, limited to the searched class.** The target (a single-syndrome code with threshold above 0.387154…, ideally 2/5) is **not** reached. Only additive cyclic [[n,1]]_3 codes of the lengths below were searched; nothing is said about non-cyclic codes, other lengths, or the full 2/5 question. These are exact certificates for n <= 11 and for n = 13 at the zero origin; the n = 13 all-origin result is a floating-point screen, and the n = 14 all-origin case was not run.
 
 ## Result

@@ -1,5 +1,7 @@
 # PC-485 · Identifying binary switching defects from resistance measurements
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/559
+
 **Local submission draft for expert review.** Under a finite independent stationary binary Markov model, the joint population law of synchronized resistance vectors at times 0 and one known positive lag determines every visible jump vector, both directed rates and their multiplicities. This allows unknown independent colored Gaussian noise, identical defects and colliding observable levels. Parameters are unique up to permutation and reversal of each defect's state labels.
 
 For exactly two nonparallel jumps, cumulants through four suffice even with arbitrary bias and unequal rates. For at most a known number *m* of symmetric common-rate defects, the sharp order is *2m* when the amplitudes span two channels and *2m + 2* when collinearity is allowed with unknown Gaussian covariance. Two ensembles with identical individual-channel laws and cross-spectra give mixed fourth cumulants of **−58 and −106**. A single multilevel object can also mimic a whole binary ensemble at every time and contact. The microscopic mechanism in a conductor and any shared explanation across materials remain unresolved.

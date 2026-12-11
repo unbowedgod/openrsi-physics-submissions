@@ -1,5 +1,7 @@
 # PC-432 · Measuring a dressed impurity channel in finite volume
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/555
+
 **Partial result.** In a box with fixed bath number, counting all atoms outside a specified sea gives its zero-hole weight. At fixed total momentum, two phase settings per determinant pair recover a complex coherence. For one specified trimer or tetramer reference, one phase setting per contributing pair and one shared occupation measurement suffice. The proof gives the matching rule for up to three exclusive bath modes, the extension to momentum-diagonal ensembles, and a counterexample for coherent momentum mixtures. [Proof](submission/proof.md)
 
 In two interacting eleven-mode examples the selected eigenspaces have dimension exactly two. Conjugate members have identical momentum- and energy-resolved ejection probabilities. For the same polarized reference one member has weight in [0.31444829283, 0.31444829284] or [0.40584231731, 0.40584231732], respectively. Its partner has weight exactly zero. Both trial references fail their vacuum eigenfunction tests. Physical 3D bound residues and an experimental implementation remain open. [Exact certificate](submission/r3_verify.py) · [Full local output](check_output.txt)

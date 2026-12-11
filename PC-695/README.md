@@ -1,5 +1,7 @@
 # PC-695 · Partial bounds on Kuramoto–Sivashinsky energy
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/566
+
 For every smooth real mean-zero solution of the fixed-coefficient equation on a circle of length $2\pi L$, the maximal long-time mean energy satisfies **$M(L)<7.3$ for $1\le L\le1.5$** and **$M(L)<9.6$ for $1\le L\le1.55$**. The proof allows arbitrary phases and includes the infinite Fourier tail. The total-energy upper bound uniform over all lengths remains open. [Full proof](submission/proof.md) · [Public problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-000695)
 
 Here $M(L)$ is the supremum over admissible initial data of the limsup of $(2\pi L T)^{-1}\int_0^T\int_{-\pi L}^{\pi L}u(x,t)^2\,dx\,dt$. Periodic data may have smaller fundamental period. Three results complement the finite-length bounds.

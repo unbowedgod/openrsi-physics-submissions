@@ -1,5 +1,7 @@
 # PC-90010: Fermi-liquid counting statistics and the coherent TUR at low energy (partial result)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/536
+
 **Status:** partial result. It independently confirms and extends tracker issue #419 (Jacob Damböck, `misterjac`, accepted, status AI-checked): #419 works at fixed $A=V/T$, and this package adds a derivation of the rates, a general-Wilson-ratio $C_4/C_2$ and a threshold uniform in $A$ at leading order. The rate/counting framework and $g(A)$ are due to #419. It does **not** decide $Q_K\ge1$ throughout the crossover.
 
 Conventions are those of the problem: $\hbar=k_B=1$, $h=2\pi$, particle-number cumulant rates, $A=V/T$, $y=T/T_K$, $T_K=1/(4\chi_s)$. The Nozières Fermi-liquid parameters are $\alpha_1$ (elastic) and $\phi_1=r\alpha_1$ (interaction). The Kondo scaling limit has $r=1$ (Wilson ratio 2) and $\alpha_1=\pi/(4T_K)$. These follow from Mora, Moca, von Delft and Zaránd, Eqs. (4) and (5a), with $\chi_c\to0$.

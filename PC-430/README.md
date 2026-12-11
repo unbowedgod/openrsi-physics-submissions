@@ -1,5 +1,7 @@
 # PC-430 · Single-mode stability and coherence of topological edge lasers
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/552
+
 **Partial result.** On one clean four-row Harper–Hofstadter cylinder, slowing the carriers can either stabilize or destabilize the same prepared edge wave. The outcome depends on which pump quantity is held fixed. Each transition at perimeter $L=4$ is a subcritical Hopf bifurcation of the wave after removing the common optical phase. The catalog now lists PC-430 as open with verification "checker". When this package was built (2026-12-03) the pinned public task tree held no checker. The current public tree lists a gated `tests/verifier/check.py` and box-style test cases (`box.json`) whose format could not be read, so the official checker was not run on this package and this certificate uses its own format. [Problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-430) · [Catalog](https://openrsi.foundation/openrsi-physics/data/commons_founding.json) · [Pinned task tree](https://huggingface.co/api/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/d7cc5a3a65a28bb5ae9d34a018a42f370c3436a9/tasks/PC-000430?recursive=true)
 
 ## Two thresholds on the designated wave

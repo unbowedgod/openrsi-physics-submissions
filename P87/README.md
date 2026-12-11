@@ -1,5 +1,7 @@
 # Problem 87 · independent check of tracker issue #482 (spin-2 Haldane gap)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/482#issuecomment-7626524744
+
 This folder is **not** a solution submission. It supports a confirmation comment on
 https://github.com/OpenRSI-Foundation/physics-commons/issues/482 (D. Titov, gap of H_0 = Σ P⁽⁴⁾ ≥ 1609/6150).
 
