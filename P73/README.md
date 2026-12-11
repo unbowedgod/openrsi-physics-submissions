@@ -1,5 +1,7 @@
 # Problem 73: a certified exact pulse with Rydberg exposure below 3.915416
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/602
+
 > **Post-freeze follow-up to issue #529 (lower bound 18/5) and issue #288.** Problem 73 has a 24 November 2026 record
 > freeze and source cutoff. This pulse was found on 10 December 2026, after that date. It is offered for post-freeze
 > review only; no credit under the cutoff is claimed.
