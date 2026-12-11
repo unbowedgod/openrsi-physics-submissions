@@ -1,5 +1,7 @@
 # Problem 34: no line holds exactly five bodies in a central configuration of eight equal masses
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/522
+
 **Problem.** Physics Commons Problem 34, `central-configurations-n8` (planar central configurations of 8 equal masses).
 
 ## Result
