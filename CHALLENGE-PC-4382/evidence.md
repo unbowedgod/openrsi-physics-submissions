@@ -1,5 +1,7 @@
 # Evidence for the PC-4382 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/578
+
 Catalog entry (commons_founding.json, fetched 2026-12-10). PC-4382, status open, checked 2026-12-01. Statement excerpt:
 > "compute the remaining O(α²) electroweak correction to the ZH cross section, including the full two-loop contribution without closed fermion loops. The one-loop electroweak, mixed O(αα_s), and closed-fermion-loop two-loop electroweak contributions to ZH have been calculated."
 

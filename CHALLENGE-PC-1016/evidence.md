@@ -1,5 +1,7 @@
 # Evidence for the PC-1016 challenge (classification and overlap)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/590
+
 Source: https://openrsi.foundation/openrsi-physics/data/commons_founding.json (fetched 2026-12-10).
 
 | field | PC-176 | PC-1016 |

@@ -1,5 +1,7 @@
 # Evidence for PC-2244 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/573
+
 Verified 2026-12-10 by opening https://arxiv.org/abs/2611.05101 (submission history: v1 Tue 3 Nov 2026, v2 Thu 19 Nov 2026; comments: "41 pages, 5 figures. Added a reference to recent numerical results by Wang, Deng, and Li") and the full text https://arxiv.org/html/2611.05101.
 
 Verbatim passages (math flattened from the HTML):

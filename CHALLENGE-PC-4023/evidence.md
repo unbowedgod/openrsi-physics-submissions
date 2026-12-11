@@ -1,5 +1,7 @@
 # Evidence for the PC-4023 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/577
+
 All sources below were opened on 2026-12-10 during the audit. Quotes are verbatim; "..." marks an elision.
 
 ## Wang et al., "Decadal evolution of a repeating fast radio burst source", arXiv:2507.15790 (2025-07-21), abstract

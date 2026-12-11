@@ -1,5 +1,7 @@
 # Evidence: PC-6506
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/595
+
 Catalog (fetched 2026-12-10): status "partially_resolved", checked 2026-12-01. Sources include:
 - progress 2026: https://arxiv.org/abs/2612.01679
 - **resolution 2026: https://arxiv.org/abs/2612.01679** (same URL)

@@ -1,5 +1,7 @@
 # Evidence for PC-4491 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/597
+
 Catalog entry (2026-12-10): status disputed, checked 2026-12-01, year 1996.
 All quotes below are copied from the source as opened on 2026-12-10 (arXiv abstract pages or full PDF text).
 

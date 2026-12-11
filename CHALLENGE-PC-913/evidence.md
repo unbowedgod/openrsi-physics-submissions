@@ -1,5 +1,7 @@
 # Evidence: PC-913
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/553
+
 Catalog (fetched 2026-12-10): status "open", checked 2026-11-30. Sources: posed arXiv 2407.07534 (Mathematika 2025); restated as open arXiv 2609.02384.
 
 Statement asks for the minimal boundary area over all lattices and all unit-volume measurable fundamental domains E ("E need not be convex or polyhedral"), and whether Kelvin's cell is the minimizer.

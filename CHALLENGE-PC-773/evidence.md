@@ -1,5 +1,7 @@
 # Evidence for the PC-773 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/589
+
 All sources below were opened on 2026-12-10 during the audit. Quotes are verbatim; "..." marks an elision.
 
 ## Catalog PC-71 statement

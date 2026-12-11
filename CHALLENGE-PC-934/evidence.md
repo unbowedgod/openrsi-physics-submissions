@@ -1,5 +1,7 @@
 # Evidence for PC-934 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/550
+
 Verified 2026-12-10 by opening https://arxiv.org/abs/2612.09960 and the full text at https://arxiv.org/html/2612.09960.
 
 - Title: The minimal spanning forest is disconnected in high dimensions

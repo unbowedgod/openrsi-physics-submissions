@@ -1,5 +1,7 @@
 # Evidence for PC-4556 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/598
+
 Catalog entry (2026-12-10): status open, checked 2026-12-01, year 2022.
 All quotes below are copied from the source as opened on 2026-12-10 (arXiv abstract pages or full PDF text).
 

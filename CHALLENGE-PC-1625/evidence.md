@@ -1,5 +1,7 @@
 # Evidence: PC-1625
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/557
+
 Catalog (fetched 2026-12-10): status "open", checked 2026-11-30. Sources: posed arXiv 2407.07534; progress arXiv 2610.13975.
 
 Statement: lattices with shortest nonzero vector of length two; tiles D containing a radius-one ball; minimize perimeter of D, then over Λ; "Competitors may have nonconvex boundaries."

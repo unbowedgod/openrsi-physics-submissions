@@ -1,5 +1,7 @@
 # Evidence for the PC-259 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/568
+
 All sources were opened on 2026-12-10 during the AUDIT-QUANT literature audit. Quotes are verbatim from each source's abstract or text (LaTeX as shown on arXiv). Not posted anywhere.
 
 - https://arxiv.org/abs/2611.06917

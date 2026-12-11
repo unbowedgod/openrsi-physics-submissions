@@ -1,5 +1,7 @@
 # Evidence for PC-6532 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/596
+
 Catalog entry (2026-12-10): status open, checked 2026-12-01, year 2021.
 All quotes below are copied from the source as opened on 2026-12-10 (arXiv abstract pages or full PDF text).
 

@@ -1,5 +1,7 @@
 # Evidence for PC-2507 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/585
+
 Catalog entry (2026-12-10): status partially_resolved, checked 2026-11-30, year 2020.
 All quotes below are copied from the source as opened on 2026-12-10 (arXiv abstract pages or full PDF text).
 

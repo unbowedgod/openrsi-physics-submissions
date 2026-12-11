@@ -1,5 +1,7 @@
 # Evidence: PC-696
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/571
+
 Catalog (data/commons_founding.json, fetched 2026-12-10): status "disputed", checked 2026-11-29. Sources:
 - posed 2022: arXiv 2204.10602
 - **progress 2026: https://arxiv.org/abs/2611.24906**

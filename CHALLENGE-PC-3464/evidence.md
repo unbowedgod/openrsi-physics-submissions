@@ -1,5 +1,7 @@
 # Evidence for the PC-3464 challenge
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/579
+
 All sources below were opened on 2026-12-10 during the audit. Quotes are verbatim; "..." marks an elision.
 
 ## Suzuki & Tomizawa, "New black ring with all independent conserved charges in five-dimensional minimal supergravity", arXiv:2407.18142 (v1 2024-07-25; v4 2026-12-05), abstract

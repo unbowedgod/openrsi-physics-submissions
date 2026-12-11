@@ -1,5 +1,7 @@
 # Evidence for PC-90008 challenge (truncated best_known)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/591
+
 Checked 2026-12-10 against the catalog https://openrsi.foundation/openrsi-physics/data/commons_founding.json and the GitHub API copies of the source issues.
 
 | Entry | len(best_known) in catalog | Source issue | Source best-known length | What is lost |
