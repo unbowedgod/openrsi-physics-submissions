@@ -1,5 +1,7 @@
 # Problem 21: 12x12 open triangular Heisenberg, D = 1024 MPS with E = -298.3972807625
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/603
+
 **Result.** A real D = 1024 Clifford-augmented MPS (psi = C|mps>, the same 6 corner Clifford gates as issue #204) with
 exact variational energy **E = -298.3972807624586** (Pauli units, H = sum over the 385 bonds of XX+YY+ZZ).
 That is **1.78e-3 below** the best checked bound so far, -298.3955041919 (issue #204, Kazuki Tsuoka), and 0.328 below the
