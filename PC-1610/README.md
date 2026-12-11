@@ -2,7 +2,7 @@
 
 **Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/531
 
-**Checker-format witness (`submission/`).** On #531 the official checker rejected the 1.56 MB file only for size: "Expected a regular JSON file no larger than 65536 bytes." `submission/shells.json` is now a 2,600-shell witness of 65,396 bytes, built the same way. It certifies **Λ₂/A₃ ≥ 1.7013636775387620** (Arb radius 4.2×10⁻³²; independent interval [1.7013636775101819, 1.7013636775388417]). That is **+9.72×10⁻⁷ over the PC-1610 record #201**, but 1.75×10⁻⁷ below #139. The 65,536-shell certificate described next is in `certificate_65536/`. It is too large for the checker and is offered for review on its own exact verification.
+**Checker-format witness (`submission/`).** The official PC-001610 checker accepts 1 to 1024 shells and at most 65,536 bytes. `submission/shells.json` is therefore the 1024-shell Newton optimum (formerly `alt_1024/shells.json`, byte-identical). The official checker, run locally on a fresh copy of the verifier, gives `{"valid": true, "level": "A", "milestone": "L3", "score": 1.7013627066107748, "improves_record": true}`. That is +1.34×10⁻⁹ over the checker score of the PC-1610 record #201 (1.70136270526712) and 1.15×10⁻⁶ below #139. Our Arb certifier gives 1.70136271524719464 ± 9e-33 on the same file. The 2,600-shell witness (1.7013636775387620, Arb) is in `certificate_2600/` and the 65,536-shell certificate in `certificate_65536/`. Both exceed the checker's 1024-shell limit and are offered for review on their own exact verification. No number changed in this re-layout; only the files were moved.
 
 For N = 2 and the antipodal (strictly correlated) coupling, a 65,536-shell radial witness built from a stationary profile gives a rigorously certified trial ratio
 
@@ -16,15 +16,15 @@ so **Λ₂/A₃ ≥ 1.7013638542824576** (Λ₂ ≥ 1.2565571893858), with Arb e
 |---|---|---|
 | #196, B. Chen, 1024 shells (PC-1610 checker) | 1.7013605406392474 | −3.31×10⁻⁶ |
 | #201, D. Titov, 1024 shells (PC-1610 checker; PC-1610 tracker record) | 1.70136270526712 | −1.15×10⁻⁶ |
-| `alt_1024/` fallback, this package, 1024 shells (Arb) | 1.70136271524719 | **−1.14×10⁻⁶** |
-| `submission/`, this package, 2,600 shells, checker format (Arb) | 1.7013636775387620 | **−1.75×10⁻⁷** |
+| `submission/`, this package, 1024 shells (Arb; official checker 1.7013627066107748) | 1.70136271524719 | **−1.14×10⁻⁶** |
+| `certificate_2600/`, this package, 2,600 shells (Arb; over the checker's 1024-shell limit) | 1.7013636775387620 | **−1.75×10⁻⁷** |
 | #139, B. Irwin, N = 2 cell (Problem 35 checker) | 1.70136385233406 | 0 |
 | `certificate_65536/`, this package, 65,536 shells (Arb) | 1.7013638542824576 | **+1.95×10⁻⁹** |
 
 * The gain over the best public certified value (#139) is **+1.95×10⁻⁹** (+1.44×10⁻⁹ in Λ₂).
 * The **+1.149×10⁻⁶** holds only relative to the PC-1610 tracker record #201 (1.70136270526712).
-* The 1024-shell fallback is 1.14×10⁻⁶ **below** #139. It is an improvement only over #201 and should be labelled that way.
-* The 2,600-shell checker-format witness is 1.75×10⁻⁷ **below** #139. It improves the PC-1610 record #201 by +9.72×10⁻⁷ and should be labelled that way.
+* The 1024-shell checker witness is 1.14×10⁻⁶ **below** #139. It is an improvement only over #201 (+1.34×10⁻⁹ in official checker score) and should be labelled that way.
+* The 2,600-shell witness is 1.75×10⁻⁷ **below** #139. It improves the PC-1610 record #201 by +9.72×10⁻⁷ but exceeds the checker's shell limit.
 * #139 and this witness both sit at the radial-antipodal ceiling (≈ 1.7013638545 by Richardson extrapolation). This radial construction now looks saturated at the 10⁻⁹ level.
 
 Credit: #196 (B. Chen) set the shell format and gave the first checker-accepted witness. #201 (D. Titov) gave the stationary-profile construction and shell monitor that this work extends. #139 (B. Irwin) gave the N = 2 quantile witness, the best public value before this one.
@@ -54,10 +54,11 @@ Why more shells: at a stationary profile the first-order changes of H, W and J c
 | `code/r2_check.py` (B): float64, radial coordinate, full range ½∫dN/(r+f(r)) | 1.701363854282465 |
 | Same certifier on the checker-accepted files of #201 / #196 | 1.70136271289260 / 1.70136054312358, both inside their official checker intervals |
 | Literature: uniform ball / ρ∝(1−r) (SVG 2016 Table I: 1.498 / 1.638) | 1.49847 / 1.63783 |
-| Clean replay: regenerate `certificate_65536/shells.json` and `submission/shells.json` from `build.py` | both byte-identical |
-| `submission/shells.json` (2,600 shells): `certify.py` / `r2_check.py` (A) | 1.701363677538762030 ± 4.2e-32 / [1.7013636775101819, 1.7013636775388417] |
+| Clean replay: regenerate `certificate_65536/shells.json` and `certificate_2600/shells.json` from `build.py` | both byte-identical |
+| `certificate_2600/shells.json` (2,600 shells): `certify.py` / `r2_check.py` (A) | 1.701363677538762030 ± 4.2e-32 / [1.7013636775101819, 1.7013636775388417] |
+| `submission/shells.json` (1024 shells): official PC-001610 checker (`python3 -I check.py submission`) | valid, L3, score 1.7013627066107748, improves_record true |
 
-**Official checker and size cap.** The PC-001610 verifier on Hugging Face is gated (HTTP 401), so we could not run it ourselves. The intake ran it on #531 (attempt 1). It rejected the 65,536-shell file (1.56 MB) with "Expected a regular JSON file no larger than 65536 bytes". This is a file-size cap. No shell-count cap has been reported. At about 25 bytes per shell, the largest monitor-placed witness under the cap has about 2,600 shells, so `submission/` now holds K = 2,600 (65,396 bytes). The 65,536-shell file is kept in `certificate_65536/`. `alt_1024/shells.json` is the earlier 1024-shell Newton optimum. It certifies at 1.70136271524719464 ± 9e-33, which is +9.98×10⁻⁹ over #201's recorded score and 1.14×10⁻⁶ below #139. The 2,600-shell file supersedes it as the checker witness.
+**Official checker and size cap.** The intake ran the PC-001610 verifier on #531 (attempt 1). It rejected the 65,536-shell file (1.56 MB): "Expected a regular JSON file no larger than 65536 bytes". With access to the verifier we found it also allows at most 1024 shells (`MAX_SHELLS = 1024`; "Expected 1 to 1024 shell rows" on the 2,600-shell file). `submission/` now holds the 1024-shell Newton optimum, which the verifier accepts (see above and `check_output.txt`). The 2,600-shell file is kept in `certificate_2600/` and the 65,536-shell file in `certificate_65536/`.
 
 ## Referee
 
@@ -73,17 +74,17 @@ An adversarial referee ([referee_report.md](referee_report.md)) returned **GAP F
 Python 3.11, NumPy 2.4, mpmath 1.3, python-flint 0.9 (autograd and SciPy only for the 1024-shell optimizer). Run from the package root:
 
 ```sh
-python -I code/build.py 2600 1e-3 262144 regen.json && cmp regen.json submission/shells.json
-python -I code/certify.py submission/shells.json 128
-python -I code/r2_check.py submission/shells.json 64
+python -I code/build.py 2600 1e-3 262144 regen.json && cmp regen.json certificate_2600/shells.json
+python -I code/certify.py certificate_2600/shells.json 128
+python -I code/r2_check.py certificate_2600/shells.json 64
 python -I code/build.py 65536 1e-3 262144 regen.json && cmp regen.json certificate_65536/shells.json
 python -I code/certify.py certificate_65536/shells.json 128
 python -I code/r2_check.py certificate_65536/shells.json 1
-python -I code/certify.py alt_1024/shells.json 128
-python -I code/r2_check.py alt_1024/shells.json 64
+python -I code/certify.py submission/shells.json 128
+python -I code/r2_check.py submission/shells.json 64
 ```
 
-The 1024-shell file comes from #201's `submission/shells.json` at commit c26cbc68 (not redistributed here). Run `cd code && python opt.py <that file> run1.npy 10 30000 && python newton.py run1.npy shells_1024.json 6`. [Recorded output](check_output.txt) · [Work log](log.md)
+The 1024-shell file (`submission/shells.json`) comes from #201's `submission/shells.json` at commit c26cbc68 (not redistributed here). Run `cd code && python opt.py <that file> run1.npy 10 30000 && python newton.py run1.npy shells_1024.json 6`. [Recorded output](check_output.txt) · [Work log](log.md)
 
 ## Sources
 
