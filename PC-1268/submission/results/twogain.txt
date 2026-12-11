@@ -1,0 +1,4 @@
+1980-2026.8: T=431.7 Q=65.4 mass gain=0.812@-4.5deg motion gain=0.825@-6.5deg
+1990-2026.8: T=431.6 Q=70.9 mass gain=0.792@-5.6deg motion gain=0.918@-10.0deg
+1980-2003.4: T=431.6 Q=77.5 mass gain=0.841@-7.6deg motion gain=0.627@-5.1deg
+2003.4-2026.8: T=438.0 Q=48.6 mass gain=0.639@2.0deg motion gain=1.128@-24.2deg

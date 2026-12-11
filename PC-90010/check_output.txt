@@ -1,0 +1,40 @@
+Python 3.11.15
+PASS one-body integral V=0.7,T=1.0
+PASS one-body integral V=3.0,T=0.4
+PASS pair convolution w=1.3,T=1.0
+PASS pair convolution w=-2.0,T=0.5
+PASS detailed balance R1+/R1- = e^(jV/T)
+PASS detailed balance R2+/R2- = e^(jV/T)
+PASS D1 = (a1^2+phi1^2) V(V^2+4pi^2T^2)/(12pi)
+PASS D2 = phi1^2 V(V^2+pi^2T^2)/(6pi)
+PASS I = 2V/h - (D1+2D2)
+PASS S = #419 formula (D1 coth + 4 D2 coth - 4T dIb/dV)
+PASS c_T = pi^2(a1^2+2phi1^2)/3
+PASS c_V = (a1^2+5phi1^2)/4
+PASS Kondo c_T = pi^4/16, c_V = 3pi^2/32 (a=pi/(4T_K))
+PASS S (r=1) == S_MLR/2 identically
+PASS elastic counting == Levitov-Lesovik k=0.3,V=0.5,T=1.0
+PASS elastic counting == Levitov-Lesovik k=-0.8,V=2.0,T=0.7
+PASS elastic counting == Levitov-Lesovik k=1.1,V=0.0,T=1.0
+PASS unitary L0 exact k=0.4
+PASS unitary L0 exact k=-1.2
+PASS GK T=0 cumulants n=1..6
+PASS e*/e = S_b/I_b = 5/3 at T=0
+PASS Q_cl = 1 + pi^2 y^2 g(A), g == #419 (r=1)
+C4/C2 / y^2 (general r = phi1/alpha1): pi**2*(-12 + pi**2)*(5*r**2 + 1)/48
+PASS C4/C2 = pi^2(pi^2-12)/8 y^2 at r=1 (#419)
+C4/C2 coefficient r=1: -2.62827022238  r=0 (U=0): -0.438045037064
+C4 sign change at r = [] []
+y_c(A->0) = 0.436164178587 ; min over grid A in (0,3) = 0.436172138246 at A = 0.02
+PASS y_c(A) increasing on grid, inf at A->0 = 2/(pi sqrt(12-pi^2))
+PASS 1+2 C4/C2 = 0 at the same y_c
+PASS g(3.00846356) < 0 < g(3.00846358) (interval)
+
+SUMMARY 26 / 26 passed
+PASS H: A^2 coefficient vanishes, c4 = (96-5pi^2)/(5760(12-pi^2)) > 0
+H Taylor coefficients c4..c10: [0.00380178, -2.17834e-5, 2.67665e-7, -4.63112e-9]
+PASS series bound on (0,0.3]: c4 - |c6|0.09 - |c8|0.0081 - |c10|0.000729 > 0
+PASS H > 0 on [0.3, A*] (interval, 31112 boxes)
+=> at leading FL order Q_K > 1 for every A>0 iff y < y_c0 = 2/(pi sqrt(12-pi^2)) = 0.43616417858651
+
+FINAL 29 / 29 passed

@@ -1,0 +1,14 @@
+nominal 35 63s  S: mean 1/Q 0.0267 sd 0.0038 | M: mean 0.0283 sd 0.0042
+nominal 45 119s  S: mean 1/Q 0.0210 sd 0.0036 | M: mean 0.0215 sd 0.0030
+nominal 55 192s  S: mean 1/Q 0.0174 sd 0.0030 | M: mean 0.0184 sd 0.0028
+nominal 65 243s  S: mean 1/Q 0.0150 sd 0.0027 | M: mean 0.0151 sd 0.0026
+nominal 80 297s  S: mean 1/Q 0.0120 sd 0.0026 | M: mean 0.0124 sd 0.0028
+nominal 100 359s  S: mean 1/Q 0.0096 sd 0.0021 | M: mean 0.0096 sd 0.0018
+nominal 130 417s  S: mean 1/Q 0.0076 sd 0.0022 | M: mean 0.0077 sd 0.0020
+conservative 35 467s  S: mean 1/Q 0.0246 sd 0.0054 | M: mean 0.0251 sd 0.0070
+conservative 45 526s  S: mean 1/Q 0.0209 sd 0.0035 | M: mean 0.0219 sd 0.0034
+conservative 55 585s  S: mean 1/Q 0.0175 sd 0.0031 | M: mean 0.0187 sd 0.0029
+conservative 65 649s  S: mean 1/Q 0.0146 sd 0.0036 | M: mean 0.0155 sd 0.0041
+conservative 80 708s  S: mean 1/Q 0.0118 sd 0.0039 | M: mean 0.0122 sd 0.0046
+conservative 100 772s  S: mean 1/Q 0.0093 sd 0.0042 | M: mean 0.0092 sd 0.0049
+conservative 130 827s  S: mean 1/Q 0.0066 sd 0.0045 | M: mean 0.0075 sd 0.0059

@@ -1,0 +1,118 @@
+# PC-1268 check output
+
+## 1. Clean replay from fresh raw downloads
+$ sh submission/scripts/download.sh raw
+$ python -I submission/scripts/replay.py raw work
+
+days 42779 61353 18575 NaNs {'p': 0, 'p_end': 0, 'AAM_mass': 0, 'AAM_motion': 0, 'OAM_mass': 0, 'OAM_motion': 0, 'HAM_mass': 0, 'HAM_motion': 0, 'SLAM_mass': 0}
+dataset MJD 42779..61353 (18575 days)
+
+== self-tests on noise-free synthetic data (real chi_geo + seasonal term)
+truth (432.0,80.0): S (431.992,80.00)  M (432.000,80.00)  R2b (432.000,80.00)  R2a/N&G-replica (431.9,76)
+PASS S recovers (432.0,80.0)
+PASS M recovers (432.0,80.0)
+PASS R2b recovers (432.0,80.0)
+truth (430.4,130.0): S (430.392,130.00)  M (430.400,130.00)  R2b (430.400,130.00)  R2a/N&G-replica (430.3,116)
+PASS S recovers (430.4,130.0)
+PASS M recovers (430.4,130.0)
+PASS R2b recovers (430.4,130.0)
+truth (434.0,40.0): S (433.992,40.00)  M (434.000,40.00)  R2b (434.000,40.00)  R2a/N&G-replica (433.8,40)
+PASS S recovers (434.0,40.0)
+PASS M recovers (434.0,40.0)
+PASS R2b recovers (434.0,40.0)
+
+== real data: T [days], Q; gain = |alpha| (free complex gain on chi_geo)
+AOHS 1980-2026.8: S 431.8/54.8  S+g 431.7/64.8/0.82  M 431.1/53.0  M+g 431.2/59.3/0.89  R2a 431.9/57  R2b 431.0/52.0
+AOHS 1980-2003.4: S 431.2/64.1  S+g 431.4/84.6/0.77  M 431.9/52.2  M+g 431.7/75.9/0.81  R2a 431.7/64  R2b 432.3/45.3
+AOHS 2003.4-2026.8: S 435.6/30.9  S+g 434.7/39.0/0.77  M 431.2/27.0  M+g 430.9/27.6/0.83  R2a 433.0/34  R2b 431.8/24.9
+AOHS 1980-2010: S 432.3/57.7  S+g 432.4/77.7/0.76  M 431.5/60.3  M+g 432.1/86.2/0.72  R2a 431.9/67  R2b 431.6/59.0
+AOHS 1985-2010: S 432.1/43.5  S+g 432.5/53.5/0.78  M 431.2/61.2  M+g 432.1/82.7/0.70  R2a 431.9/53  R2b 431.0/68.1
+AOH  1980-2026.8: S 432.0/59.4  S+g 431.9/67.4/0.85  M 431.4/58.1  M+g 431.4/64.8/0.92  R2a 432.1/61  R2b 431.3/57.0
+AOH  1980-2003.4: S 431.3/67.6  S+g 431.4/87.6/0.79  M 432.0/54.4  M+g 431.9/76.0/0.81  R2a 431.8/67  R2b 432.4/47.3
+AOH  2003.4-2026.8: S 436.1/35.6  S+g 435.1/40.3/0.85  M 431.3/34.4  M+g 431.1/33.6/0.90  R2a 434.1/38  R2b 431.2/36.0
+AOH  1980-2010: S 432.4/61.3  S+g 432.4/80.2/0.78  M 431.7/62.7  M+g 432.2/85.7/0.74  R2a 432.0/69  R2b 431.8/62.3
+AOH  1985-2010: S 432.3/46.6  S+g 432.6/55.9/0.80  M 431.5/64.8  M+g 432.2/85.5/0.73  R2a 432.1/57  R2b 431.2/72.9
+AO   1980-2026.8: S 432.7/66.1  S+g 432.6/71.2/0.90  M 432.7/71.0  M+g 432.9/75.2/0.76  R2a 432.6/70  R2b 432.8/71.8
+AO   1980-2003.4: S 431.9/61.3  S+g 431.7/75.2/0.84  M 432.3/52.4  M+g 432.1/63.3/0.89  R2a 432.0/61  R2b 432.5/46.6
+AO   2003.4-2026.8: S 436.9/73.8  S+g 436.8/80.5/0.92  M 433.0/171.3  M+g 432.9/77.6/0.84  R2a 435.8/80  R2b 432.4/6142.3
+AO   1980-2010: S 432.9/70.6  S+g 432.8/85.2/0.84  M 432.6/62.2  M+g 433.0/73.3/0.76  R2a 432.8/69  R2b 432.5/63.1
+AO   1985-2010: S 433.4/64.2  S+g 433.5/70.6/0.86  M 432.5/66.7  M+g 433.1/76.5/0.75  R2a 433.0/74  R2b 432.4/68.0
+
+== cross-checks between independent implementations (full span)
+PASS AOHS: S vs R2a (N&G replica) 1/Q within 0.003
+PASS AOHS: M vs R2b 1/Q within 0.002
+PASS AOHS: M vs R2b T within 0.5 d
+PASS AOH: S vs R2a (N&G replica) 1/Q within 0.003
+PASS AOH: M vs R2b 1/Q within 0.002
+PASS AOH: M vs R2b T within 0.5 d
+
+HEADLINE POINT ESTIMATE (M, AOHS, 1980-2026.8): T = 431.14 d, Q = 53.0
+
+ALL CHECKS PASSED
+
+## 2. Neyman confidence belts from the stored Monte Carlo runs
+$ python -I submission/scripts/ci.py submission/results/neyman.json submission/results/neyman_hiQ.json submission/results/neyman_loQ.json
+
+observed 1/Q: S 0.01825 (Q 54.8)  M 0.01886 (Q 53.0)
+
+== nominal S
+  Q_true   n   mean1/Q   sd      P(1/Qhat>=obs)  P(1/Qhat<=obs)
+      35  300  0.02672  0.00384   0.993           0.007
+      45  300  0.02102  0.00359   0.773           0.227
+      55  300  0.01737  0.00298   0.353           0.647
+      65  300  0.01495  0.00275   0.127           0.873
+      80  300  0.01196  0.00256   0.013           0.987
+     100  300  0.00965  0.00209   0.000           1.000
+     130  300  0.00759  0.00221   0.000           1.000
+  68% empirical-tail CI: Q in [41, 63]
+  95% empirical-tail CI: Q in [36, 78]
+  68% CI: Q in [43, 63]
+  95% CI: Q in [36, 74]
+
+== nominal M
+  Q_true   n   mean1/Q   sd      P(1/Qhat>=obs)  P(1/Qhat<=obs)
+      35   40  0.02833  0.00424   1.000           0.000
+      45   40  0.02153  0.00302   0.825           0.175
+      55   40  0.01840  0.00282   0.475           0.525
+      65   40  0.01511  0.00268   0.100           0.900
+      80   40  0.01243  0.00281   0.000           1.000
+     100   40  0.00963  0.00182   0.000           1.000
+     130   40  0.00771  0.00199   0.000           1.000
+  68% empirical-tail CI: Q in [44, 63]
+  95% empirical-tail CI: Q in [36, 76]
+  68% CI: Q in [44, 61]
+  95% CI: Q in [37, 74]
+
+== conservative S
+  Q_true   n   mean1/Q   sd      P(1/Qhat>=obs)  P(1/Qhat<=obs)
+      25  300  0.02670  0.00816   0.917           0.083
+      30  300  0.02686  0.00654   0.943           0.057
+      35  300  0.02463  0.00545   0.913           0.087
+      45  300  0.02085  0.00348   0.737           0.263
+      55  300  0.01748  0.00314   0.393           0.607
+      65  300  0.01462  0.00363   0.170           0.830
+      80  300  0.01181  0.00394   0.070           0.930
+     100  300  0.00927  0.00425   0.017           0.983
+     115  150  0.00764  0.00427   0.007           0.993
+     130  300  0.00664  0.00451   0.007           0.993
+  68% empirical-tail CI: Q in [39, 66]
+  95% empirical-tail CI: Q in [<=25, 96]
+  68% CI: Q in [40, 65]
+  95% CI: Q in [<=25, 92]
+
+== conservative M
+  Q_true   n   mean1/Q   sd      P(1/Qhat>=obs)  P(1/Qhat<=obs)
+      25   40  0.03286  0.02385   0.725           0.275
+      30   40  0.03065  0.01308   0.825           0.175
+      35   40  0.02511  0.00704   0.900           0.100
+      45   40  0.02187  0.00347   0.800           0.200
+      55   40  0.01873  0.00295   0.525           0.475
+      65   40  0.01546  0.00418   0.325           0.675
+      80  150  0.01198  0.00445   0.107           0.893
+     100  150  0.00970  0.00487   0.053           0.947
+     115  150  0.00830  0.00505   0.053           0.947
+     130  150  0.00705  0.00511   0.040           0.960
+  68% empirical-tail CI: Q in [<=25, 76]
+  95% empirical-tail CI: Q in [<=25, >=130]
+  68% CI: Q in [<=25, 68]
+  95% CI: Q in [<=25, 105]

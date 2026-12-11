@@ -1,0 +1,4 @@
+conservative 80.0 198s  S: mean 1/Q 0.0118 sd 0.0039 | M: mean 0.0120 sd 0.0044
+conservative 100.0 393s  S: mean 1/Q 0.0092 sd 0.0042 | M: mean 0.0097 sd 0.0049
+conservative 115.0 556s  S: mean 1/Q 0.0076 sd 0.0043 | M: mean 0.0083 sd 0.0050
+conservative 130.0 731s  S: mean 1/Q 0.0067 sd 0.0044 | M: mean 0.0070 sd 0.0051

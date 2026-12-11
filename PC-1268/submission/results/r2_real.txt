@@ -1,0 +1,12 @@
+AOHS 1985-2010  R2a(N&G replica) T=431.9 Q=53 | R2b(PM, FFT-conv+Butterworth) T=431.0 Q=68.1; +gain T=431.7 Q=80.5 |a|=0.743 arg=-5.9 | xspec(neg. control) T=435.8 Q=13.9
+AOHS 1991-2010  R2a(N&G replica) T=431.5 Q=51 | R2b(PM, FFT-conv+Butterworth) T=429.6 Q=161.5; +gain T=429.5 Q=198.3 |a|=1.034 arg=-1.9 | xspec(neg. control) T=427.9 Q=9.7
+AOHS 1993-2010  R2a(N&G replica) T=430.9 Q=68 | R2b(PM, FFT-conv+Butterworth) T=429.4 Q=256.5; +gain T=429.3 Q=256.4 |a|=1.017 arg=0.6 | xspec(neg. control) T=412.5 Q=-7.2
+AOHS 1980-2026.8  R2a(N&G replica) T=431.9 Q=57 | R2b(PM, FFT-conv+Butterworth) T=431.0 Q=52.0; +gain T=431.3 Q=56.9 |a|=0.876 arg=-4.8 | xspec(neg. control) T=440.2 Q=22.0
+AOHS 1990-2026.8  R2a(N&G replica) T=431.0 Q=50 | R2b(PM, FFT-conv+Butterworth) T=429.9 Q=50.6; +gain T=430.3 Q=43.9 |a|=0.834 arg=10.2 | xspec(neg. control) T=444.1 Q=23.7
+AOHS 2000-2026.8  R2a(N&G replica) T=433.4 Q=42 | R2b(PM, FFT-conv+Butterworth) T=431.7 Q=28.5; +gain T=431.5 Q=28.7 |a|=0.897 arg=0.8 | xspec(neg. control) T=441.0 Q=12.8
+AOH  1985-2010  R2a(N&G replica) T=432.1 Q=57 | R2b(PM, FFT-conv+Butterworth) T=431.2 Q=72.9; +gain T=431.9 Q=85.0 |a|=0.757 arg=-6.1 | xspec(neg. control) T=435.8 Q=14.5
+AOH  1991-2010  R2a(N&G replica) T=431.8 Q=55 | R2b(PM, FFT-conv+Butterworth) T=429.9 Q=187.5; +gain T=429.7 Q=366.1 |a|=1.098 arg=-3.4 | xspec(neg. control) T=427.2 Q=9.9
+AOH  1993-2010  R2a(N&G replica) T=431.4 Q=76 | R2b(PM, FFT-conv+Butterworth) T=429.6 Q=320.9; +gain T=429.4 Q=584.8 |a|=1.074 arg=-1.6 | xspec(neg. control) T=411.8 Q=-7.7
+AOH  1980-2026.8  R2a(N&G replica) T=432.1 Q=61 | R2b(PM, FFT-conv+Butterworth) T=431.3 Q=57.0; +gain T=431.4 Q=62.7 |a|=0.906 arg=-6.7 | xspec(neg. control) T=438.7 Q=22.9
+AOH  1990-2026.8  R2a(N&G replica) T=431.5 Q=55 | R2b(PM, FFT-conv+Butterworth) T=430.3 Q=59.4; +gain T=430.4 Q=53.1 |a|=0.902 arg=5.9 | xspec(neg. control) T=442.8 Q=27.3
+AOH  2000-2026.8  R2a(N&G replica) T=434.0 Q=50 | R2b(PM, FFT-conv+Butterworth) T=431.8 Q=34.4; +gain T=431.8 Q=33.9 |a|=0.959 arg=-4.5 | xspec(neg. control) T=436.9 Q=15.5
