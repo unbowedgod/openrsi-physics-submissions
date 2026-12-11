@@ -1,0 +1,114 @@
+{
+"n": 8,
+"confirmed": 8,
+"budget": 60000,
+"sec": 805.6,
+"results": [
+{
+"leaf": 0,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 8441,
+"why": {
+"cluster-sum": 384,
+"equation": 1668,
+"cluster-energy": 1501,
+"translation": 49,
+"order": 556,
+"y-reflection": 63
+}
+},
+{
+"leaf": 1,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 4697,
+"why": {
+"cluster-energy": 180,
+"equation": 1057,
+"cluster-sum": 761,
+"order": 63,
+"y-reflection": 282,
+"translation": 6
+}
+},
+{
+"leaf": 2,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 7191,
+"why": {
+"translation": 1117,
+"equation": 1822,
+"order": 201,
+"cluster-energy": 443,
+"cluster-sum": 13
+}
+},
+{
+"leaf": 3,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 2977,
+"why": {
+"translation": 31,
+"equation": 1059,
+"cluster-energy": 221,
+"cluster-sum": 4,
+"order": 174
+}
+},
+{
+"leaf": 4,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 4175,
+"why": {
+"equation": 800,
+"cluster-sum": 889,
+"cluster-energy": 114,
+"order": 16,
+"translation": 262,
+"y-reflection": 7
+}
+},
+{
+"leaf": 5,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 2481,
+"why": {
+"translation": 71,
+"equation": 1170
+}
+},
+{
+"leaf": 6,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 3199,
+"why": {
+"translation": 308,
+"equation": 1171,
+"cluster-energy": 116,
+"order": 4,
+"x-reflection": 1
+}
+},
+{
+"leaf": 7,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 43003,
+"why": {
+"translation": 2209,
+"order": 2036,
+"cluster-sum": 4178,
+"equation": 8219,
+"cluster-energy": 2810,
+"x-reflection": 754,
+"y-reflection": 1296
+}
+}
+]
+}

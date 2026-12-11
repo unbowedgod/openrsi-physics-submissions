@@ -1,0 +1,4379 @@
+{
+"n": 406,
+"confirmed": 398,
+"budget": 2048,
+"sec": 272.1,
+"results": [
+{
+"leaf": 0,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1081,
+"why": {
+"equation": 524,
+"translation": 12,
+"cluster-sum": 5
+}
+},
+{
+"leaf": 1,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 23,
+"why": {
+"translation": 3,
+"equation": 6,
+"y-reflection": 3
+}
+},
+{
+"leaf": 2,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"equation": 2,
+"y-reflection": 1
+}
+},
+{
+"leaf": 3,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 27,
+"why": {
+"equation": 8,
+"y-reflection": 6
+}
+},
+{
+"leaf": 4,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 375,
+"why": {
+"equation": 126,
+"y-reflection": 27,
+"translation": 35
+}
+},
+{
+"leaf": 5,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 17,
+"why": {
+"equation": 8,
+"y-reflection": 1
+}
+},
+{
+"leaf": 6,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"equation": 4,
+"y-reflection": 2
+}
+},
+{
+"leaf": 7,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 139,
+"why": {
+"equation": 34,
+"translation": 27,
+"y-reflection": 8,
+"x-reflection": 1
+}
+},
+{
+"leaf": 8,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 117,
+"why": {
+"equation": 43,
+"translation": 4,
+"y-reflection": 12
+}
+},
+{
+"leaf": 9,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 461,
+"why": {
+"cluster-sum": 176,
+"cluster-energy": 6,
+"translation": 35,
+"equation": 14
+}
+},
+{
+"leaf": 10,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 15,
+"why": {
+"equation": 4,
+"cluster-sum": 2,
+"y-reflection": 2
+}
+},
+{
+"leaf": 11,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 123,
+"why": {
+"translation": 1,
+"equation": 45,
+"cluster-energy": 9,
+"cluster-sum": 5,
+"y-reflection": 2
+}
+},
+{
+"leaf": 12,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 111,
+"why": {
+"translation": 12,
+"equation": 25,
+"cluster-energy": 18,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 13,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 195,
+"why": {
+"equation": 75,
+"cluster-energy": 5,
+"order": 18
+}
+},
+{
+"leaf": 14,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 213,
+"why": {
+"equation": 36,
+"cluster-energy": 60,
+"cluster-sum": 11
+}
+},
+{
+"leaf": 15,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 597,
+"why": {
+"cluster-energy": 146,
+"cluster-sum": 44,
+"equation": 44,
+"order": 65
+}
+},
+{
+"leaf": 16,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 35,
+"why": {
+"cluster-energy": 6,
+"translation": 12
+}
+},
+{
+"leaf": 17,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 103,
+"why": {
+"equation": 13,
+"cluster-sum": 33,
+"cluster-energy": 5,
+"y-reflection": 1
+}
+},
+{
+"leaf": 18,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 727,
+"why": {
+"translation": 10,
+"cluster-energy": 22,
+"equation": 171,
+"cluster-sum": 149,
+"y-reflection": 12
+}
+},
+{
+"leaf": 19,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 67,
+"why": {
+"cluster-sum": 14,
+"cluster-energy": 20
+}
+},
+{
+"leaf": 20,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 9,
+"why": {
+"equation": 4,
+"y-reflection": 1
+}
+},
+{
+"leaf": 21,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 197,
+"why": {
+"cluster-sum": 40,
+"y-reflection": 31,
+"equation": 28
+}
+},
+{
+"leaf": 22,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 17,
+"why": {
+"equation": 4,
+"y-reflection": 2,
+"translation": 3
+}
+},
+{
+"leaf": 23,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 335,
+"why": {
+"equation": 65,
+"cluster-energy": 51,
+"translation": 4,
+"cluster-sum": 47,
+"order": 1
+}
+},
+{
+"leaf": 24,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 13,
+"why": {
+"equation": 6,
+"translation": 1
+}
+},
+{
+"leaf": 25,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 43,
+"why": {
+"cluster-energy": 14,
+"translation": 8
+}
+},
+{
+"leaf": 26,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 653,
+"why": {
+"cluster-energy": 163,
+"equation": 22,
+"translation": 49,
+"y-reflection": 12,
+"order": 81
+}
+},
+{
+"leaf": 27,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 435,
+"why": {
+"equation": 31,
+"y-reflection": 66,
+"cluster-sum": 69,
+"cluster-energy": 49,
+"translation": 3
+}
+},
+{
+"leaf": 28,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 181,
+"why": {
+"equation": 42,
+"cluster-energy": 29,
+"cluster-sum": 14,
+"translation": 6
+}
+},
+{
+"leaf": 29,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 25,
+"why": {
+"equation": 6,
+"y-reflection": 6,
+"translation": 1
+}
+},
+{
+"leaf": 30,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 51,
+"why": {
+"cluster-sum": 13,
+"cluster-energy": 13
+}
+},
+{
+"leaf": 31,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 19,
+"why": {
+"cluster-energy": 10
+}
+},
+{
+"leaf": 32,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 239,
+"why": {
+"cluster-energy": 20,
+"cluster-sum": 98,
+"equation": 2
+}
+},
+{
+"leaf": 33,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 41,
+"why": {
+"cluster-sum": 3,
+"equation": 11,
+"y-reflection": 3,
+"translation": 4
+}
+},
+{
+"leaf": 34,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 465,
+"why": {
+"cluster-energy": 96,
+"cluster-sum": 22,
+"equation": 19,
+"translation": 80,
+"order": 16
+}
+},
+{
+"leaf": 35,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 189,
+"why": {
+"equation": 35,
+"cluster-energy": 18,
+"y-reflection": 17,
+"order": 10,
+"translation": 15
+}
+},
+{
+"leaf": 36,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"translation": 3,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 37,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"translation": 3,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 38,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 743,
+"why": {
+"cluster-energy": 39,
+"translation": 24,
+"equation": 206,
+"cluster-sum": 58,
+"order": 45
+}
+},
+{
+"leaf": 39,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 19,
+"why": {
+"translation": 6,
+"equation": 4
+}
+},
+{
+"leaf": 40,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 87,
+"why": {
+"translation": 27,
+"equation": 16,
+"y-reflection": 1
+}
+},
+{
+"leaf": 41,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 103,
+"why": {
+"cluster-sum": 26,
+"cluster-energy": 5,
+"equation": 21
+}
+},
+{
+"leaf": 42,
+"prod_code": 1,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"cluster-sum": 130,
+"equation": 397,
+"cluster-energy": 347,
+"translation": 12,
+"order": 135
+}
+},
+{
+"leaf": 43,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 81,
+"why": {
+"translation": 17,
+"cluster-energy": 7,
+"equation": 17
+}
+},
+{
+"leaf": 44,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 71,
+"why": {
+"equation": 18,
+"cluster-sum": 14,
+"translation": 4
+}
+},
+{
+"leaf": 45,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 33,
+"why": {
+"translation": 11,
+"equation": 4,
+"cluster-sum": 2
+}
+},
+{
+"leaf": 46,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"equation": 2
+}
+},
+{
+"leaf": 47,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 59,
+"why": {
+"equation": 30
+}
+},
+{
+"leaf": 48,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"equation": 3
+}
+},
+{
+"leaf": 49,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 17,
+"why": {
+"cluster-energy": 6,
+"equation": 3
+}
+},
+{
+"leaf": 50,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 53,
+"why": {
+"cluster-energy": 21,
+"equation": 5,
+"y-reflection": 1
+}
+},
+{
+"leaf": 51,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 21,
+"why": {
+"equation": 8,
+"translation": 1,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 52,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 13,
+"why": {
+"translation": 2,
+"equation": 5
+}
+},
+{
+"leaf": 53,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 15,
+"why": {
+"translation": 3,
+"equation": 5
+}
+},
+{
+"leaf": 54,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 185,
+"why": {
+"equation": 53,
+"translation": 10,
+"cluster-energy": 16,
+"y-reflection": 14
+}
+},
+{
+"leaf": 55,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 31,
+"why": {
+"translation": 9,
+"cluster-sum": 3,
+"equation": 4
+}
+},
+{
+"leaf": 56,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 1601,
+"why": {
+"translation": 131,
+"equation": 38,
+"cluster-energy": 327,
+"cluster-sum": 23,
+"order": 282
+}
+},
+{
+"leaf": 57,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"translation": 3,
+"cluster-energy": 1,
+"equation": 2
+}
+},
+{
+"leaf": 58,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 19,
+"why": {
+"cluster-sum": 8,
+"equation": 2
+}
+},
+{
+"leaf": 59,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 265,
+"why": {
+"translation": 8,
+"cluster-sum": 79,
+"equation": 32,
+"cluster-energy": 12,
+"order": 2
+}
+},
+{
+"leaf": 60,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 139,
+"why": {
+"equation": 36,
+"cluster-sum": 15,
+"translation": 8,
+"cluster-energy": 11
+}
+},
+{
+"leaf": 61,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 59,
+"why": {
+"translation": 14,
+"equation": 15,
+"order": 1
+}
+},
+{
+"leaf": 62,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 119,
+"why": {
+"translation": 13,
+"equation": 47
+}
+},
+{
+"leaf": 63,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 353,
+"why": {
+"cluster-energy": 48,
+"cluster-sum": 118,
+"equation": 5,
+"translation": 6
+}
+},
+{
+"leaf": 64,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 177,
+"why": {
+"equation": 85,
+"translation": 2,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 65,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 21,
+"why": {
+"translation": 6,
+"equation": 4,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 66,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 29,
+"why": {
+"translation": 10,
+"cluster-energy": 3,
+"equation": 2
+}
+},
+{
+"leaf": 67,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 135,
+"why": {
+"equation": 47,
+"cluster-sum": 21
+}
+},
+{
+"leaf": 68,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"cluster-sum": 4,
+"translation": 1,
+"equation": 1
+}
+},
+{
+"leaf": 69,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"cluster-sum": 3
+}
+},
+{
+"leaf": 70,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 125,
+"why": {
+"cluster-energy": 18,
+"cluster-sum": 30,
+"equation": 15
+}
+},
+{
+"leaf": 71,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 43,
+"why": {
+"translation": 9,
+"cluster-energy": 6,
+"equation": 7
+}
+},
+{
+"leaf": 72,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 151,
+"why": {
+"translation": 21,
+"equation": 38,
+"cluster-energy": 3,
+"order": 14
+}
+},
+{
+"leaf": 73,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1701,
+"why": {
+"translation": 24,
+"equation": 641,
+"cluster-energy": 90,
+"cluster-sum": 61,
+"order": 35
+}
+},
+{
+"leaf": 74,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 139,
+"why": {
+"translation": 12,
+"cluster-sum": 22,
+"equation": 36
+}
+},
+{
+"leaf": 75,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 605,
+"why": {
+"equation": 261,
+"translation": 42
+}
+},
+{
+"leaf": 76,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 593,
+"why": {
+"equation": 251,
+"translation": 46
+}
+},
+{
+"leaf": 77,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 361,
+"why": {
+"cluster-energy": 69,
+"cluster-sum": 35,
+"equation": 77
+}
+},
+{
+"leaf": 78,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 87,
+"why": {
+"equation": 40,
+"cluster-energy": 4
+}
+},
+{
+"leaf": 79,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 181,
+"why": {
+"equation": 62,
+"cluster-energy": 28,
+"translation": 1
+}
+},
+{
+"leaf": 80,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1833,
+"why": {
+"equation": 754,
+"cluster-energy": 33,
+"translation": 130
+}
+},
+{
+"leaf": 81,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 53,
+"why": {
+"translation": 15,
+"cluster-energy": 8,
+"equation": 4
+}
+},
+{
+"leaf": 82,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 83,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 29,
+"why": {
+"translation": 7,
+"equation": 8
+}
+},
+{
+"leaf": 84,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 27,
+"why": {
+"translation": 6,
+"equation": 8
+}
+},
+{
+"leaf": 85,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 147,
+"why": {
+"translation": 17,
+"equation": 54,
+"cluster-energy": 3
+}
+},
+{
+"leaf": 86,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 1647,
+"why": {
+"translation": 250,
+"equation": 432,
+"cluster-sum": 34,
+"cluster-energy": 108
+}
+},
+{
+"leaf": 87,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 1087,
+"why": {
+"translation": 165,
+"equation": 295,
+"cluster-sum": 40,
+"cluster-energy": 44
+}
+},
+{
+"leaf": 88,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 17,
+"why": {
+"translation": 5,
+"cluster-energy": 4
+}
+},
+{
+"leaf": 89,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 25,
+"why": {
+"translation": 4,
+"equation": 7,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 90,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 91,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 419,
+"why": {
+"translation": 77,
+"equation": 128,
+"y-reflection": 5
+}
+},
+{
+"leaf": 92,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1109,
+"why": {
+"equation": 531,
+"translation": 24
+}
+},
+{
+"leaf": 93,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 619,
+"why": {
+"equation": 228,
+"translation": 69,
+"cluster-energy": 13
+}
+},
+{
+"leaf": 94,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 145,
+"why": {
+"translation": 11,
+"equation": 62
+}
+},
+{
+"leaf": 95,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 33,
+"why": {
+"equation": 12,
+"y-reflection": 5
+}
+},
+{
+"leaf": 96,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1169,
+"why": {
+"equation": 471,
+"y-reflection": 92,
+"translation": 5,
+"order": 17
+}
+},
+{
+"leaf": 97,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 1471,
+"why": {
+"cluster-sum": 165,
+"translation": 150,
+"cluster-energy": 227,
+"equation": 194
+}
+},
+{
+"leaf": 98,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 149,
+"why": {
+"translation": 29,
+"equation": 34,
+"order": 2,
+"cluster-energy": 9,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 99,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 53,
+"why": {
+"translation": 11,
+"cluster-energy": 3,
+"equation": 11,
+"y-reflection": 2
+}
+},
+{
+"leaf": 100,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 19,
+"why": {
+"equation": 10
+}
+},
+{
+"leaf": 101,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 133,
+"why": {
+"translation": 21,
+"equation": 45,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 102,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 269,
+"why": {
+"cluster-energy": 15,
+"translation": 10,
+"equation": 98,
+"order": 12
+}
+},
+{
+"leaf": 103,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 293,
+"why": {
+"translation": 25,
+"equation": 120,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 104,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 335,
+"why": {
+"equation": 149,
+"translation": 9,
+"y-reflection": 10
+}
+},
+{
+"leaf": 105,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 839,
+"why": {
+"equation": 391,
+"cluster-energy": 8,
+"cluster-sum": 14,
+"y-reflection": 7
+}
+},
+{
+"leaf": 106,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 17,
+"why": {
+"translation": 5,
+"cluster-energy": 2,
+"equation": 2
+}
+},
+{
+"leaf": 107,
+"prod_code": 1,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"cluster-energy": 87,
+"equation": 421,
+"cluster-sum": 417,
+"order": 24,
+"y-reflection": 73
+}
+},
+{
+"leaf": 108,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 269,
+"why": {
+"equation": 105,
+"cluster-energy": 30
+}
+},
+{
+"leaf": 109,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"cluster-energy": 1
+}
+},
+{
+"leaf": 110,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 143,
+"why": {
+"equation": 52,
+"y-reflection": 20
+}
+},
+{
+"leaf": 111,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 15,
+"why": {
+"cluster-sum": 2,
+"equation": 6
+}
+},
+{
+"leaf": 112,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 45,
+"why": {
+"translation": 9,
+"cluster-energy": 4,
+"equation": 10
+}
+},
+{
+"leaf": 113,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 135,
+"why": {
+"translation": 9,
+"cluster-energy": 4,
+"equation": 47,
+"cluster-sum": 8
+}
+},
+{
+"leaf": 114,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 441,
+"why": {
+"equation": 214,
+"translation": 7
+}
+},
+{
+"leaf": 115,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 303,
+"why": {
+"cluster-energy": 56,
+"equation": 96
+}
+},
+{
+"leaf": 116,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 349,
+"why": {
+"cluster-energy": 48,
+"equation": 123,
+"translation": 4
+}
+},
+{
+"leaf": 117,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 99,
+"why": {
+"translation": 23,
+"equation": 27
+}
+},
+{
+"leaf": 118,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 225,
+"why": {
+"translation": 62,
+"equation": 41,
+"y-reflection": 2,
+"cluster-sum": 8
+}
+},
+{
+"leaf": 119,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 223,
+"why": {
+"translation": 57,
+"order": 8,
+"equation": 11,
+"y-reflection": 8,
+"cluster-energy": 28
+}
+},
+{
+"leaf": 120,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 41,
+"why": {
+"translation": 12,
+"cluster-energy": 1,
+"equation": 8
+}
+},
+{
+"leaf": 121,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 203,
+"why": {
+"translation": 48,
+"cluster-energy": 18,
+"equation": 29,
+"order": 1,
+"y-reflection": 6
+}
+},
+{
+"leaf": 122,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"cluster-energy": 1
+}
+},
+{
+"leaf": 123,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 63,
+"why": {
+"translation": 6,
+"equation": 25,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 124,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 269,
+"why": {
+"equation": 88,
+"cluster-energy": 1,
+"y-reflection": 46
+}
+},
+{
+"leaf": 125,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 21,
+"why": {
+"equation": 8,
+"cluster-energy": 3
+}
+},
+{
+"leaf": 126,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"cluster-sum": 1
+}
+},
+{
+"leaf": 127,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"cluster-sum": 2,
+"equation": 3,
+"translation": 1
+}
+},
+{
+"leaf": 128,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 59,
+"why": {
+"translation": 11,
+"equation": 18,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 129,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 85,
+"why": {
+"translation": 16,
+"equation": 10,
+"cluster-sum": 14,
+"order": 3
+}
+},
+{
+"leaf": 130,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 347,
+"why": {
+"equation": 170,
+"cluster-energy": 4
+}
+},
+{
+"leaf": 131,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"cluster-sum": 1
+}
+},
+{
+"leaf": 132,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 133,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 13,
+"why": {
+"equation": 6,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 134,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 9,
+"why": {
+"equation": 5
+}
+},
+{
+"leaf": 135,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 41,
+"why": {
+"translation": 5,
+"equation": 16
+}
+},
+{
+"leaf": 136,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 31,
+"why": {
+"equation": 16
+}
+},
+{
+"leaf": 137,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 57,
+"why": {
+"equation": 16,
+"cluster-energy": 8,
+"translation": 5
+}
+},
+{
+"leaf": 138,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"equation": 3
+}
+},
+{
+"leaf": 139,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 91,
+"why": {
+"equation": 22,
+"translation": 24
+}
+},
+{
+"leaf": 140,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 221,
+"why": {
+"equation": 110,
+"y-reflection": 1
+}
+},
+{
+"leaf": 141,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 125,
+"why": {
+"cluster-sum": 28,
+"cluster-energy": 17,
+"equation": 18
+}
+},
+{
+"leaf": 142,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 143,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 365,
+"why": {
+"equation": 169,
+"cluster-energy": 8,
+"translation": 6
+}
+},
+{
+"leaf": 144,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"equation": 6
+}
+},
+{
+"leaf": 145,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"equation": 2,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 146,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"cluster-energy": 2,
+"equation": 4
+}
+},
+{
+"leaf": 147,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 143,
+"why": {
+"cluster-energy": 26,
+"cluster-sum": 34,
+"equation": 12
+}
+},
+{
+"leaf": 148,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 149,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 145,
+"why": {
+"equation": 72,
+"translation": 1
+}
+},
+{
+"leaf": 150,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 137,
+"why": {
+"translation": 26,
+"equation": 31,
+"order": 12
+}
+},
+{
+"leaf": 151,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 152,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"equation": 2
+}
+},
+{
+"leaf": 153,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 71,
+"why": {
+"equation": 29,
+"translation": 6,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 154,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 427,
+"why": {
+"cluster-energy": 80,
+"cluster-sum": 58,
+"equation": 71,
+"translation": 5
+}
+},
+{
+"leaf": 155,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 15,
+"why": {
+"translation": 1,
+"equation": 6,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 156,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 157,
+"why": {
+"translation": 43,
+"equation": 31,
+"cluster-energy": 5
+}
+},
+{
+"leaf": 157,
+"prod_code": 1,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"translation": 561,
+"equation": 288,
+"order": 74,
+"cluster-energy": 95,
+"cluster-sum": 5
+}
+},
+{
+"leaf": 158,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 57,
+"why": {
+"translation": 5,
+"equation": 23,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 159,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 41,
+"why": {
+"translation": 14,
+"equation": 6,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 160,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"translation": 3,
+"equation": 1
+}
+},
+{
+"leaf": 161,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 51,
+"why": {
+"cluster-sum": 3,
+"equation": 18,
+"translation": 5
+}
+},
+{
+"leaf": 162,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 39,
+"why": {
+"translation": 6,
+"equation": 13,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 163,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 117,
+"why": {
+"translation": 33,
+"equation": 22,
+"y-reflection": 4
+}
+},
+{
+"leaf": 164,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 35,
+"why": {
+"equation": 6,
+"translation": 10,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 165,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 203,
+"why": {
+"translation": 32,
+"equation": 70
+}
+},
+{
+"leaf": 166,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 35,
+"why": {
+"translation": 2,
+"equation": 8,
+"cluster-energy": 8
+}
+},
+{
+"leaf": 167,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 405,
+"why": {
+"translation": 9,
+"equation": 194
+}
+},
+{
+"leaf": 168,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 59,
+"why": {
+"translation": 9,
+"equation": 19,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 169,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 227,
+"why": {
+"translation": 9,
+"equation": 104,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 170,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"cluster-sum": 2,
+"equation": 1
+}
+},
+{
+"leaf": 171,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 325,
+"why": {
+"translation": 3,
+"equation": 146,
+"cluster-energy": 8,
+"order": 6
+}
+},
+{
+"leaf": 172,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 73,
+"why": {
+"equation": 37
+}
+},
+{
+"leaf": 173,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 345,
+"why": {
+"equation": 171,
+"translation": 2
+}
+},
+{
+"leaf": 174,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 603,
+"why": {
+"cluster-energy": 86,
+"cluster-sum": 44,
+"equation": 172
+}
+},
+{
+"leaf": 175,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1387,
+"why": {
+"equation": 621,
+"cluster-sum": 21,
+"order": 19,
+"cluster-energy": 21,
+"translation": 12
+}
+},
+{
+"leaf": 176,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"equation": 3
+}
+},
+{
+"leaf": 177,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 849,
+"why": {
+"equation": 346,
+"cluster-energy": 16,
+"translation": 63
+}
+},
+{
+"leaf": 178,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 123,
+"why": {
+"equation": 52,
+"order": 2,
+"translation": 8
+}
+},
+{
+"leaf": 179,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 83,
+"why": {
+"equation": 41,
+"translation": 1
+}
+},
+{
+"leaf": 180,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1265,
+"why": {
+"equation": 566,
+"translation": 9,
+"cluster-sum": 8,
+"cluster-energy": 2,
+"order": 48
+}
+},
+{
+"leaf": 181,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 182,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 205,
+"why": {
+"translation": 15,
+"equation": 86,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 183,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 983,
+"why": {
+"equation": 453,
+"cluster-sum": 22,
+"order": 14,
+"translation": 3
+}
+},
+{
+"leaf": 184,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 273,
+"why": {
+"cluster-sum": 7,
+"equation": 113,
+"cluster-energy": 17
+}
+},
+{
+"leaf": 185,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 186,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 129,
+"why": {
+"translation": 17,
+"equation": 47,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 187,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 188,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 659,
+"why": {
+"equation": 293,
+"y-reflection": 21,
+"translation": 15,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 189,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1325,
+"why": {
+"equation": 261,
+"order": 170,
+"translation": 232
+}
+},
+{
+"leaf": 190,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 565,
+"why": {
+"translation": 92,
+"equation": 176,
+"cluster-energy": 9,
+"cluster-sum": 6
+}
+},
+{
+"leaf": 191,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"cluster-sum": 2
+}
+},
+{
+"leaf": 192,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 33,
+"why": {
+"translation": 12,
+"cluster-energy": 3,
+"equation": 2
+}
+},
+{
+"leaf": 193,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 19,
+"why": {
+"equation": 8,
+"translation": 2
+}
+},
+{
+"leaf": 194,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 787,
+"why": {
+"cluster-energy": 298,
+"equation": 82,
+"y-reflection": 13,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 195,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 9,
+"why": {
+"equation": 3,
+"cluster-sum": 2
+}
+},
+{
+"leaf": 196,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 29,
+"why": {
+"translation": 11,
+"cluster-energy": 2,
+"equation": 2
+}
+},
+{
+"leaf": 197,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 443,
+"why": {
+"equation": 100,
+"cluster-sum": 122
+}
+},
+{
+"leaf": 198,
+"prod_code": 1,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"translation": 31,
+"equation": 635,
+"cluster-energy": 205,
+"cluster-sum": 4,
+"order": 147
+}
+},
+{
+"leaf": 199,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 263,
+"why": {
+"translation": 17,
+"equation": 113,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 200,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"cluster-sum": 2,
+"equation": 1
+}
+},
+{
+"leaf": 201,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 202,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 217,
+"why": {
+"cluster-energy": 14,
+"equation": 63,
+"y-reflection": 32
+}
+},
+{
+"leaf": 203,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 257,
+"why": {
+"translation": 1,
+"equation": 85,
+"cluster-energy": 33,
+"y-reflection": 10
+}
+},
+{
+"leaf": 204,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 813,
+"why": {
+"translation": 1,
+"equation": 169,
+"cluster-sum": 231,
+"order": 5,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 205,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1113,
+"why": {
+"cluster-energy": 194,
+"cluster-sum": 40,
+"equation": 283,
+"y-reflection": 40
+}
+},
+{
+"leaf": 206,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 9,
+"why": {
+"cluster-energy": 5
+}
+},
+{
+"leaf": 207,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 1145,
+"why": {
+"cluster-energy": 92,
+"equation": 426,
+"y-reflection": 8,
+"translation": 47
+}
+},
+{
+"leaf": 208,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1149,
+"why": {
+"equation": 569,
+"translation": 6
+}
+},
+{
+"leaf": 209,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 915,
+"why": {
+"equation": 437,
+"cluster-energy": 5,
+"cluster-sum": 16
+}
+},
+{
+"leaf": 210,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 813,
+"why": {
+"equation": 169,
+"translation": 4,
+"cluster-sum": 133,
+"order": 91,
+"cluster-energy": 10
+}
+},
+{
+"leaf": 211,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 495,
+"why": {
+"translation": 9,
+"equation": 239
+}
+},
+{
+"leaf": 212,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 355,
+"why": {
+"translation": 4,
+"equation": 130,
+"cluster-energy": 1,
+"cluster-sum": 43
+}
+},
+{
+"leaf": 213,
+"prod_code": 2,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"equation": 512,
+"cluster-sum": 386,
+"cluster-energy": 71,
+"order": 8,
+"translation": 43
+}
+},
+{
+"leaf": 214,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 137,
+"why": {
+"equation": 35,
+"cluster-sum": 8,
+"translation": 26
+}
+},
+{
+"leaf": 215,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 25,
+"why": {
+"equation": 6,
+"translation": 7
+}
+},
+{
+"leaf": 216,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 141,
+"why": {
+"equation": 28,
+"translation": 30,
+"cluster-energy": 6,
+"order": 7
+}
+},
+{
+"leaf": 217,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 703,
+"why": {
+"translation": 7,
+"equation": 252,
+"y-reflection": 91,
+"cluster-sum": 1,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 218,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 199,
+"why": {
+"equation": 43,
+"translation": 10,
+"cluster-energy": 14,
+"y-reflection": 16,
+"cluster-sum": 17
+}
+},
+{
+"leaf": 219,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 51,
+"why": {
+"translation": 14,
+"cluster-energy": 4,
+"equation": 8
+}
+},
+{
+"leaf": 220,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 283,
+"why": {
+"translation": 1,
+"equation": 91,
+"y-reflection": 46,
+"cluster-sum": 4
+}
+},
+{
+"leaf": 221,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 225,
+"why": {
+"cluster-energy": 14,
+"equation": 61,
+"y-reflection": 32,
+"cluster-sum": 6
+}
+},
+{
+"leaf": 222,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 255,
+"why": {
+"equation": 80,
+"cluster-energy": 44,
+"y-reflection": 4
+}
+},
+{
+"leaf": 223,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 341,
+"why": {
+"equation": 65,
+"cluster-energy": 28,
+"cluster-sum": 15,
+"translation": 49,
+"order": 14
+}
+},
+{
+"leaf": 224,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 225,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 15,
+"why": {
+"translation": 5,
+"equation": 2,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 226,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 111,
+"why": {
+"equation": 37,
+"translation": 19
+}
+},
+{
+"leaf": 227,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1923,
+"why": {
+"equation": 898,
+"cluster-energy": 32,
+"y-reflection": 32
+}
+},
+{
+"leaf": 228,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 387,
+"why": {
+"equation": 78,
+"cluster-energy": 112,
+"translation": 4
+}
+},
+{
+"leaf": 229,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 19,
+"why": {
+"equation": 8,
+"cluster-sum": 2
+}
+},
+{
+"leaf": 230,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 103,
+"why": {
+"translation": 13,
+"equation": 26,
+"y-reflection": 12,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 231,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 221,
+"why": {
+"equation": 63,
+"translation": 20,
+"cluster-energy": 19,
+"y-reflection": 9
+}
+},
+{
+"leaf": 232,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 81,
+"why": {
+"cluster-sum": 18,
+"cluster-energy": 11,
+"equation": 12
+}
+},
+{
+"leaf": 233,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 234,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 119,
+"why": {
+"cluster-sum": 28,
+"equation": 16,
+"cluster-energy": 5,
+"translation": 11
+}
+},
+{
+"leaf": 235,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 83,
+"why": {
+"cluster-sum": 15,
+"equation": 17,
+"radius": 7,
+"translation": 3
+}
+},
+{
+"leaf": 236,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 237,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 435,
+"why": {
+"translation": 52,
+"cluster-sum": 83,
+"equation": 83
+}
+},
+{
+"leaf": 238,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 239,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 27,
+"why": {
+"equation": 8,
+"translation": 6
+}
+},
+{
+"leaf": 240,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"translation": 2,
+"equation": 1
+}
+},
+{
+"leaf": 241,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 71,
+"why": {
+"translation": 17,
+"equation": 15,
+"cluster-energy": 4
+}
+},
+{
+"leaf": 242,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 395,
+"why": {
+"cluster-sum": 22,
+"translation": 42,
+"equation": 105,
+"cluster-energy": 29
+}
+},
+{
+"leaf": 243,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"equation": 4
+}
+},
+{
+"leaf": 244,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"equation": 4
+}
+},
+{
+"leaf": 245,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"equation": 2
+}
+},
+{
+"leaf": 246,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 521,
+"why": {
+"translation": 95,
+"equation": 148,
+"cluster-sum": 18
+}
+},
+{
+"leaf": 247,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 115,
+"why": {
+"translation": 27,
+"cluster-energy": 1,
+"equation": 25,
+"cluster-sum": 5
+}
+},
+{
+"leaf": 248,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 129,
+"why": {
+"translation": 25,
+"equation": 28,
+"order": 1,
+"cluster-energy": 11
+}
+},
+{
+"leaf": 249,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 25,
+"why": {
+"translation": 4,
+"equation": 9
+}
+},
+{
+"leaf": 250,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 409,
+"why": {
+"translation": 12,
+"equation": 193
+}
+},
+{
+"leaf": 251,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 781,
+"why": {
+"translation": 99,
+"equation": 184,
+"x-reflection": 88,
+"cluster-sum": 20
+}
+},
+{
+"leaf": 252,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 759,
+"why": {
+"translation": 52,
+"equation": 328
+}
+},
+{
+"leaf": 253,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 57,
+"why": {
+"equation": 23,
+"cluster-energy": 6
+}
+},
+{
+"leaf": 254,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 737,
+"why": {
+"equation": 340,
+"cluster-energy": 8,
+"translation": 21
+}
+},
+{
+"leaf": 255,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 79,
+"why": {
+"equation": 19,
+"cluster-sum": 6,
+"translation": 13,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 256,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 65,
+"why": {
+"equation": 31,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 257,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 29,
+"why": {
+"translation": 5,
+"equation": 9,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 258,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 711,
+"why": {
+"translation": 70,
+"cluster-energy": 58,
+"equation": 89,
+"cluster-sum": 22,
+"order": 117
+}
+},
+{
+"leaf": 259,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 39,
+"why": {
+"translation": 7,
+"equation": 7,
+"cluster-sum": 3,
+"order": 2,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 260,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 893,
+"why": {
+"translation": 91,
+"equation": 262,
+"cluster-sum": 10,
+"cluster-energy": 84
+}
+},
+{
+"leaf": 261,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 117,
+"why": {
+"translation": 25,
+"equation": 34
+}
+},
+{
+"leaf": 262,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 55,
+"why": {
+"translation": 1,
+"equation": 27
+}
+},
+{
+"leaf": 263,
+"prod_code": 1,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"translation": 71,
+"equation": 951
+}
+},
+{
+"leaf": 264,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 127,
+"why": {
+"equation": 36,
+"translation": 16,
+"cluster-energy": 12
+}
+},
+{
+"leaf": 265,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 93,
+"why": {
+"equation": 42,
+"translation": 5
+}
+},
+{
+"leaf": 266,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 241,
+"why": {
+"translation": 76,
+"equation": 45
+}
+},
+{
+"leaf": 267,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 147,
+"why": {
+"equation": 52,
+"translation": 22
+}
+},
+{
+"leaf": 268,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 325,
+"why": {
+"translation": 88,
+"equation": 75
+}
+},
+{
+"leaf": 269,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 219,
+"why": {
+"translation": 54,
+"equation": 56
+}
+},
+{
+"leaf": 270,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 323,
+"why": {
+"translation": 62,
+"equation": 100
+}
+},
+{
+"leaf": 271,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"cluster-energy": 1,
+"equation": 1
+}
+},
+{
+"leaf": 272,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 35,
+"why": {
+"equation": 18
+}
+},
+{
+"leaf": 273,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 485,
+"why": {
+"translation": 70,
+"equation": 173
+}
+},
+{
+"leaf": 274,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 151,
+"why": {
+"equation": 76
+}
+},
+{
+"leaf": 275,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 101,
+"why": {
+"equation": 49,
+"translation": 2
+}
+},
+{
+"leaf": 276,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 21,
+"why": {
+"translation": 6,
+"equation": 4,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 277,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 187,
+"why": {
+"translation": 2,
+"equation": 92
+}
+},
+{
+"leaf": 278,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"cluster-energy": 2,
+"equation": 2
+}
+},
+{
+"leaf": 279,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 291,
+"why": {
+"translation": 11,
+"equation": 61,
+"cluster-sum": 74
+}
+},
+{
+"leaf": 280,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 455,
+"why": {
+"translation": 31,
+"equation": 197
+}
+},
+{
+"leaf": 281,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 25,
+"why": {
+"translation": 5,
+"equation": 8
+}
+},
+{
+"leaf": 282,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"equation": 3,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 283,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 213,
+"why": {
+"equation": 106,
+"translation": 1
+}
+},
+{
+"leaf": 284,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 163,
+"why": {
+"cluster-energy": 10,
+"equation": 72
+}
+},
+{
+"leaf": 285,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 229,
+"why": {
+"equation": 50,
+"translation": 65
+}
+},
+{
+"leaf": 286,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 359,
+"why": {
+"equation": 154,
+"translation": 26
+}
+},
+{
+"leaf": 287,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 153,
+"why": {
+"translation": 30,
+"equation": 47
+}
+},
+{
+"leaf": 288,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 13,
+"why": {
+"equation": 7
+}
+},
+{
+"leaf": 289,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 309,
+"why": {
+"equation": 148,
+"translation": 7
+}
+},
+{
+"leaf": 290,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 361,
+"why": {
+"translation": 119,
+"equation": 55,
+"cluster-energy": 7
+}
+},
+{
+"leaf": 291,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 449,
+"why": {
+"equation": 170,
+"translation": 55
+}
+},
+{
+"leaf": 292,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 299,
+"why": {
+"translation": 45,
+"cluster-sum": 6,
+"equation": 86,
+"cluster-energy": 13
+}
+},
+{
+"leaf": 293,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 35,
+"why": {
+"equation": 12,
+"translation": 5,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 294,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 63,
+"why": {
+"translation": 18,
+"equation": 14
+}
+},
+{
+"leaf": 295,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 99,
+"why": {
+"translation": 10,
+"equation": 40
+}
+},
+{
+"leaf": 296,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 481,
+"why": {
+"translation": 71,
+"equation": 149,
+"x-reflection": 21
+}
+},
+{
+"leaf": 297,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 5,
+"why": {
+"translation": 2,
+"equation": 1
+}
+},
+{
+"leaf": 298,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 143,
+"why": {
+"translation": 1,
+"equation": 71
+}
+},
+{
+"leaf": 299,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 117,
+"why": {
+"equation": 59
+}
+},
+{
+"leaf": 300,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 43,
+"why": {
+"equation": 22
+}
+},
+{
+"leaf": 301,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 43,
+"why": {
+"equation": 19,
+"translation": 3
+}
+},
+{
+"leaf": 302,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 209,
+"why": {
+"translation": 36,
+"equation": 69
+}
+},
+{
+"leaf": 303,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 157,
+"why": {
+"translation": 30,
+"equation": 49
+}
+},
+{
+"leaf": 304,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 73,
+"why": {
+"equation": 37
+}
+},
+{
+"leaf": 305,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"equation": 6
+}
+},
+{
+"leaf": 306,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 115,
+"why": {
+"translation": 10,
+"equation": 48
+}
+},
+{
+"leaf": 307,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 13,
+"why": {
+"equation": 7
+}
+},
+{
+"leaf": 308,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 291,
+"why": {
+"translation": 1,
+"equation": 145
+}
+},
+{
+"leaf": 309,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 447,
+"why": {
+"equation": 204,
+"translation": 20
+}
+},
+{
+"leaf": 310,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1023,
+"why": {
+"translation": 80,
+"equation": 432
+}
+},
+{
+"leaf": 311,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 9,
+"why": {
+"equation": 4,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 312,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 171,
+"why": {
+"equation": 86
+}
+},
+{
+"leaf": 313,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 265,
+"why": {
+"equation": 129,
+"translation": 4
+}
+},
+{
+"leaf": 314,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 499,
+"why": {
+"equation": 230,
+"translation": 20
+}
+},
+{
+"leaf": 315,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 295,
+"why": {
+"translation": 37,
+"equation": 87,
+"cluster-energy": 24
+}
+},
+{
+"leaf": 316,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 1775,
+"why": {
+"translation": 324,
+"cluster-energy": 134,
+"equation": 32,
+"x-reflection": 68,
+"order": 330
+}
+},
+{
+"leaf": 317,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 81,
+"why": {
+"equation": 37,
+"translation": 3,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 318,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 95,
+"why": {
+"equation": 43,
+"cluster-energy": 1,
+"translation": 4
+}
+},
+{
+"leaf": 319,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 35,
+"why": {
+"translation": 5,
+"equation": 13
+}
+},
+{
+"leaf": 320,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 177,
+"why": {
+"translation": 16,
+"cluster-energy": 30,
+"cluster-sum": 4,
+"order": 24,
+"equation": 15
+}
+},
+{
+"leaf": 321,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 131,
+"why": {
+"translation": 42,
+"equation": 24
+}
+},
+{
+"leaf": 322,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 23,
+"why": {
+"equation": 8,
+"cluster-energy": 4
+}
+},
+{
+"leaf": 323,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 471,
+"why": {
+"translation": 15,
+"equation": 217,
+"x-reflection": 4
+}
+},
+{
+"leaf": 324,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 75,
+"why": {
+"translation": 20,
+"equation": 18
+}
+},
+{
+"leaf": 325,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 17,
+"why": {
+"translation": 4,
+"equation": 5
+}
+},
+{
+"leaf": 326,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 327,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 23,
+"why": {
+"equation": 6,
+"cluster-energy": 6
+}
+},
+{
+"leaf": 328,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 35,
+"why": {
+"equation": 16,
+"cluster-sum": 2
+}
+},
+{
+"leaf": 329,
+"prod_code": 1,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"translation": 248,
+"equation": 693,
+"cluster-energy": 76,
+"order": 4
+}
+},
+{
+"leaf": 330,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 239,
+"why": {
+"equation": 78,
+"translation": 42
+}
+},
+{
+"leaf": 331,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 121,
+"why": {
+"equation": 56,
+"cluster-energy": 2,
+"translation": 3
+}
+},
+{
+"leaf": 332,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 621,
+"why": {
+"equation": 256,
+"x-reflection": 53,
+"cluster-sum": 1,
+"translation": 1
+}
+},
+{
+"leaf": 333,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"equation": 2
+}
+},
+{
+"leaf": 334,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 151,
+"why": {
+"cluster-sum": 2,
+"equation": 74
+}
+},
+{
+"leaf": 335,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 95,
+"why": {
+"cluster-energy": 6,
+"equation": 40,
+"cluster-sum": 2
+}
+},
+{
+"leaf": 336,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 149,
+"why": {
+"equation": 75
+}
+},
+{
+"leaf": 337,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 75,
+"why": {
+"equation": 25,
+"cluster-energy": 10,
+"cluster-sum": 3
+}
+},
+{
+"leaf": 338,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 215,
+"why": {
+"equation": 50,
+"translation": 52,
+"cluster-energy": 6
+}
+},
+{
+"leaf": 339,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 367,
+"why": {
+"equation": 173,
+"translation": 11
+}
+},
+{
+"leaf": 340,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 317,
+"why": {
+"cluster-sum": 12,
+"equation": 125,
+"cluster-energy": 19,
+"translation": 3
+}
+},
+{
+"leaf": 341,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 287,
+"why": {
+"translation": 38,
+"cluster-sum": 49,
+"equation": 57
+}
+},
+{
+"leaf": 342,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 51,
+"why": {
+"translation": 17,
+"equation": 6,
+"cluster-sum": 3
+}
+},
+{
+"leaf": 343,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"equation": 2
+}
+},
+{
+"leaf": 344,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"translation": 1,
+"equation": 3
+}
+},
+{
+"leaf": 345,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 29,
+"why": {
+"equation": 9,
+"cluster-energy": 5,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 346,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 255,
+"why": {
+"cluster-energy": 47,
+"cluster-sum": 73,
+"equation": 8
+}
+},
+{
+"leaf": 347,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 53,
+"why": {
+"translation": 12,
+"cluster-sum": 12,
+"equation": 3
+}
+},
+{
+"leaf": 348,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 365,
+"why": {
+"equation": 133,
+"translation": 3,
+"cluster-sum": 47
+}
+},
+{
+"leaf": 349,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 467,
+"why": {
+"translation": 34,
+"cluster-sum": 129,
+"equation": 40,
+"cluster-energy": 31
+}
+},
+{
+"leaf": 350,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 65,
+"why": {
+"equation": 21,
+"translation": 9,
+"cluster-energy": 3
+}
+},
+{
+"leaf": 351,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 31,
+"why": {
+"equation": 14,
+"cluster-energy": 2
+}
+},
+{
+"leaf": 352,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 1197,
+"why": {
+"translation": 46,
+"cluster-sum": 191,
+"equation": 240,
+"cluster-energy": 122
+}
+},
+{
+"leaf": 353,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 53,
+"why": {
+"equation": 10,
+"translation": 8,
+"cluster-sum": 9
+}
+},
+{
+"leaf": 354,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 347,
+"why": {
+"translation": 55,
+"equation": 78,
+"cluster-energy": 37,
+"cluster-sum": 2,
+"order": 2
+}
+},
+{
+"leaf": 355,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 356,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 433,
+"why": {
+"cluster-sum": 81,
+"equation": 117,
+"x-reflection": 7,
+"translation": 12
+}
+},
+{
+"leaf": 357,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 358,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"equation": 4,
+"cluster-energy": 1,
+"translation": 1
+}
+},
+{
+"leaf": 359,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 243,
+"why": {
+"cluster-sum": 52,
+"equation": 70
+}
+},
+{
+"leaf": 360,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 7,
+"why": {
+"equation": 4
+}
+},
+{
+"leaf": 361,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 9,
+"why": {
+"equation": 5
+}
+},
+{
+"leaf": 362,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 363,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 715,
+"why": {
+"equation": 88,
+"cluster-energy": 260,
+"order": 8,
+"translation": 2
+}
+},
+{
+"leaf": 364,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 17,
+"why": {
+"equation": 6,
+"cluster-sum": 3
+}
+},
+{
+"leaf": 365,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 169,
+"why": {
+"equation": 32,
+"cluster-energy": 6,
+"translation": 41,
+"cluster-sum": 6
+}
+},
+{
+"leaf": 366,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 69,
+"why": {
+"translation": 17,
+"cluster-sum": 14,
+"cluster-energy": 4
+}
+},
+{
+"leaf": 367,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 31,
+"why": {
+"translation": 8,
+"cluster-sum": 5,
+"cluster-energy": 1,
+"y-reflection": 1,
+"equation": 1
+}
+},
+{
+"leaf": 368,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 117,
+"why": {
+"equation": 50,
+"cluster-energy": 7,
+"y-reflection": 2
+}
+},
+{
+"leaf": 369,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 477,
+"why": {
+"translation": 43,
+"equation": 62,
+"cluster-sum": 52,
+"order": 82
+}
+},
+{
+"leaf": 370,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 53,
+"why": {
+"translation": 16,
+"equation": 9,
+"cluster-sum": 1,
+"y-reflection": 1
+}
+},
+{
+"leaf": 371,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 123,
+"why": {
+"translation": 1,
+"equation": 12,
+"cluster-sum": 48,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 372,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 39,
+"why": {
+"translation": 2,
+"equation": 16,
+"y-reflection": 2
+}
+},
+{
+"leaf": 373,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 97,
+"why": {
+"translation": 15,
+"cluster-sum": 10,
+"equation": 23,
+"cluster-energy": 1
+}
+},
+{
+"leaf": 374,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 223,
+"why": {
+"equation": 85,
+"translation": 11,
+"y-reflection": 2,
+"cluster-energy": 8,
+"cluster-sum": 6
+}
+},
+{
+"leaf": 375,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 49,
+"why": {
+"equation": 19,
+"cluster-sum": 4,
+"y-reflection": 2
+}
+},
+{
+"leaf": 376,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 29,
+"why": {
+"cluster-energy": 9,
+"cluster-sum": 6
+}
+},
+{
+"leaf": 377,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 31,
+"why": {
+"equation": 6,
+"translation": 8,
+"y-reflection": 2
+}
+},
+{
+"leaf": 378,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 145,
+"why": {
+"equation": 43,
+"translation": 25,
+"cluster-energy": 3,
+"y-reflection": 2
+}
+},
+{
+"leaf": 379,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 721,
+"why": {
+"translation": 60,
+"equation": 233,
+"cluster-sum": 50,
+"order": 18
+}
+},
+{
+"leaf": 380,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 125,
+"why": {
+"cluster-energy": 5,
+"cluster-sum": 1,
+"equation": 50,
+"y-reflection": 7
+}
+},
+{
+"leaf": 381,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 135,
+"why": {
+"equation": 56,
+"cluster-energy": 2,
+"y-reflection": 10
+}
+},
+{
+"leaf": 382,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 19,
+"why": {
+"translation": 3,
+"equation": 3,
+"y-reflection": 3,
+"cluster-sum": 1
+}
+},
+{
+"leaf": 383,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 107,
+"why": {
+"translation": 24,
+"equation": 21,
+"y-reflection": 9
+}
+},
+{
+"leaf": 384,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 85,
+"why": {
+"translation": 7,
+"equation": 17,
+"y-reflection": 13,
+"cluster-energy": 6
+}
+},
+{
+"leaf": 385,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 49,
+"why": {
+"equation": 3,
+"translation": 6,
+"cluster-sum": 16
+}
+},
+{
+"leaf": 386,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 365,
+"why": {
+"translation": 20,
+"equation": 33,
+"cluster-energy": 82,
+"cluster-sum": 48
+}
+},
+{
+"leaf": 387,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 203,
+"why": {
+"equation": 52,
+"cluster-sum": 50
+}
+},
+{
+"leaf": 388,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 1,
+"why": {
+"equation": 1
+}
+},
+{
+"leaf": 389,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 97,
+"why": {
+"translation": 13,
+"cluster-energy": 10,
+"equation": 26
+}
+},
+{
+"leaf": 390,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 81,
+"why": {
+"translation": 9,
+"cluster-energy": 16,
+"equation": 16
+}
+},
+{
+"leaf": 391,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 13,
+"why": {
+"translation": 2,
+"cluster-sum": 5
+}
+},
+{
+"leaf": 392,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 339,
+"why": {
+"translation": 17,
+"equation": 48,
+"cluster-sum": 72,
+"cluster-energy": 7,
+"order": 26
+}
+},
+{
+"leaf": 393,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"translation": 2,
+"equation": 4
+}
+},
+{
+"leaf": 394,
+"prod_code": 6,
+"confirmed": false,
+"subboxes": 2049,
+"why": {
+"translation": 313,
+"order": 297,
+"cluster-sum": 119,
+"equation": 127,
+"cluster-energy": 163
+}
+},
+{
+"leaf": 395,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 11,
+"why": {
+"translation": 1,
+"cluster-sum": 3,
+"equation": 2
+}
+},
+{
+"leaf": 396,
+"prod_code": 1,
+"confirmed": true,
+"subboxes": 3,
+"why": {
+"translation": 1,
+"equation": 1
+}
+},
+{
+"leaf": 397,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 31,
+"why": {
+"cluster-sum": 16
+}
+},
+{
+"leaf": 398,
+"prod_code": 100,
+"confirmed": true,
+"subboxes": 23,
+"why": {
+"translation": 5,
+"cluster-sum": 6,
+"y-reflection": 1
+}
+},
+{
+"leaf": 399,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 927,
+"why": {
+"translation": 50,
+"equation": 30,
+"cluster-energy": 376,
+"cluster-sum": 8
+}
+},
+{
+"leaf": 400,
+"prod_code": 2,
+"confirmed": true,
+"subboxes": 51,
+"why": {
+"translation": 2,
+"equation": 8,
+"cluster-sum": 10,
+"y-reflection": 6
+}
+},
+{
+"leaf": 401,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 935,
+"why": {
+"cluster-sum": 314,
+"cluster-energy": 104,
+"order": 8,
+"equation": 38,
+"translation": 4
+}
+},
+{
+"leaf": 402,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 343,
+"why": {
+"equation": 109,
+"cluster-energy": 20,
+"cluster-sum": 10,
+"order": 19,
+"translation": 14
+}
+},
+{
+"leaf": 403,
+"prod_code": 6,
+"confirmed": true,
+"subboxes": 81,
+"why": {
+"translation": 29,
+"equation": 4,
+"cluster-energy": 5,
+"y-reflection": 3
+}
+},
+{
+"leaf": 404,
+"prod_code": 3,
+"confirmed": true,
+"subboxes": 31,
+"why": {
+"translation": 4,
+"cluster-energy": 12
+}
+},
+{
+"leaf": 405,
+"prod_code": 4,
+"confirmed": true,
+"subboxes": 55,
+"why": {
+"equation": 11,
+"cluster-sum": 13,
+"y-reflection": 4
+}
+}
+]
+}
