@@ -1,0 +1,4 @@
+newton 0 1.9059979341320134e-14
+newton 1 3.6872332980133074e-21
+newton 2 6.082134655153425e-29
+{"M": 32768, "T": "1145499/80000", "T_float": 14.3187375, "radius": 5e-14, "prec": 128, "max|F(center)|": 6.082267203309245e-29, "max|c_center|": 7.028848917967921e-11, "max|K_i|": 7.913257648057793e-15, "K_subset_int_X": true, "Re_h2conj(h1)^2_upper": -0.9999999450823012, "theta1_over_pi": 0.9413568467627249, "cond(Jmid)": 89264.7785032671, "verdict": "EXISTS exact robust CZ pulse with duration T"}
