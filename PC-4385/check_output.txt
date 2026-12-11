@@ -1,0 +1,184 @@
+# Full output of submission/code/run_all.sh (clean venv, Python 3.11.15, sympy 1.14.0), 2026-12-10 19:54 ET (R5 replay, adds lemma_check.py).
+
+== check_seed.py: family solves every safe colour equation; unsafe ones fail
+nonzero after seed substitution: [('ST', ((1, 2, 3, 6, 5, 4),), False), ('ST', ((1, 2, 3, 6, 4, 5),), False), ('MIX', ((4, 5), (1, 2, 3, 6)), False), ('ST', ((1, 2, 4, 5, 6, 3),), False), ('ST', ((1, 2, 5, 4, 6, 3),), False), ('MIX', ((4, 5), (1, 2, 6, 3)), False), ('MIX', ((1, 2), (3, 4, 5, 6)), False), ('MIX', ((1, 2), (3, 5, 4, 6)), False), ('ST', ((1, 4, 2, 3, 6, 5),), False), ('ST', ((1, 5, 4, 2, 3, 6),), False), ('MIX', ((1, 5), (2, 3, 6, 4)), False), ('ST', ((1, 2, 4, 3, 6, 5),), False), ('ST', ((1, 5, 2, 4, 3, 6),), False), ('MIX', ((1, 5), (2, 4, 3, 6)), False), ('MIX', ((2, 4), (1, 3, 6, 5)), False), ('MIX', ((2, 4), (1, 5, 3, 6)), False), ('ST', ((1, 2, 6, 3, 4, 5),), False), ('ST', ((1, 2, 5, 4, 3, 6),), False), ('ST', ((1, 2, 6, 3, 5, 4),), False), ('ST', ((1, 2, 4, 5, 3, 6),), False), ('ST', ((1, 3, 6, 5, 2, 4),), False), ('ST', ((1, 3, 6, 2, 5, 4),), False), ('MIX', ((2, 5), (1, 3, 6, 4)), False), ('ST', ((1, 2, 5, 6, 3, 4),), False), ('ST', ((1, 4, 3, 6, 2, 5),), False), ('MIX', ((2, 5), (1, 4, 3, 6)), False), ('MIX', ((1, 4), (2, 3, 6, 5)), False), ('MIX', ((1, 4), (2, 5, 3, 6)), False), ('ST', ((1, 3, 6, 4, 2, 5),), False), ('ST', ((1, 3, 6, 2, 4, 5),), False), ('ST', ((1, 2, 4, 6, 3, 5),), False), ('ST', ((1, 4, 2, 6, 3, 5),), False), ('ST', ((1, 4, 6, 3, 2, 5),), False), ('ST', ((1, 2, 5, 3, 6, 4),), False), ('ST', ((1, 4, 5, 2, 3, 6),), False), ('ST', ((1, 4, 2, 5, 3, 6),), False)]
+(1, 2, 3) [0, 0, 0, 0]
+(2, 3, 4) [0, 0, 0, 0]
+(3, 4, 5) [0, 0, 0, 0]
+(1, 3, 4) [0, 0, 0, 0]
+(1, 3, 5) [0, 0, 0, 0]
+(1, 4, 6) [0, 0, 0, 0]
+planar ratio: -1/2
+== key_channels.py: channel content of (M) and (T)
+colour ((2, 3), (1, 4, 6, 5)) safe True
+   T (1, 2, 3)  K_T*2/eps = x2 + x3   colour-projected product = FD(x1, -x1 - x2 - x3)*FS(x3, x2)
+   T (2, 3, 4)  K_T*2/eps = -x1 - x2   colour-projected product = FD(x1, x2)*FS(x1 + x2, x3)
+   T (1, 4, 6)  K_T*2/eps = -x1 - x3   colour-projected product = FD(x1, x3)*FS(x1 + x3, x2)
+colour ((1, 4), (2, 3), (5, 6)) safe True
+   T (1, 2, 3)  K_T*2/eps = x2 + x3   colour-projected product = FD(x1, -x1 - x2 - x3)*FD(x3, x2)
+   T (2, 3, 4)  K_T*2/eps = -x1 - x2   colour-projected product = FD(x1, x2)*FD(x3, -x1 - x2 - x3)
+   T (1, 3, 4)  K_T*2/eps = x1 + x3   colour-projected product = FD(x3, x1)*FD(x1 + x3, -x1 - x2 - x3)
+   T (1, 4, 6)  K_T*2/eps = -x1 - x3   colour-projected product = FD(x1, x3)*FD(x1 + x3, x2)
+== kt_check.py: K_T recomputed from scratch
+trial 0: x=(-30780/161,446576/1449,-42940/63) eps^2 check: True
+  T (1, 2, 3) K/(eps/2) = -8588/23  expected -8588/23  match: True
+  T (2, 3, 4) K/(eps/2) = -7372/63  expected -7372/63  match: True
+  T (3, 4, 5) K/(eps/2) = 8588/23  expected 8588/23  match: True
+  T (1, 3, 4) K/(eps/2) = -1264640/1449  expected -1264640/1449  match: True
+  T (1, 3, 5) K/(eps/2) = 7372/63  expected 7372/63  match: True
+  T (1, 4, 6) K/(eps/2) = 1264640/1449  expected 1264640/1449  match: True
+trial 1: x=(1073/288,-11009/288,-2929/32) eps^2 check: True
+  T (1, 2, 3) K/(eps/2) = -18685/144  expected -18685/144  match: True
+  T (2, 3, 4) K/(eps/2) = 69/2  expected 69/2  match: True
+  T (3, 4, 5) K/(eps/2) = 18685/144  expected 18685/144  match: True
+  T (1, 3, 4) K/(eps/2) = -3161/36  expected -3161/36  match: True
+  T (1, 3, 5) K/(eps/2) = -69/2  expected -69/2  match: True
+  T (1, 4, 6) K/(eps/2) = 3161/36  expected 3161/36  match: True
+trial 2: x=(25974/19,-476412/475,-115884/25) eps^2 check: True
+  T (1, 2, 3) K/(eps/2) = -2678208/475  expected -2678208/475  match: True
+  T (2, 3, 4) K/(eps/2) = -9102/25  expected -9102/25  match: True
+  T (3, 4, 5) K/(eps/2) = 2678208/475  expected 2678208/475  match: True
+  T (1, 3, 4) K/(eps/2) = -1552446/475  expected -1552446/475  match: True
+  T (1, 3, 5) K/(eps/2) = 9102/25  expected 9102/25  match: True
+  T (1, 4, 6) K/(eps/2) = 1552446/475  expected 1552446/475  match: True
+== lemma_check.py: inputs of Lemma 2.4 (colour-by-colour remainder)
+(1) local geometry at the locus
+locus point 0: six s_T vanish True; gradients nonzero True; pairwise independent True; rank of six gradients 5; other s_ij != 0 True (s36 = 0); other four s_ijk != 0 True (4 checked); 4-pt arguments != 0 True
+locus point 1: six s_T vanish True; gradients nonzero True; pairwise independent True; rank of six gradients 5; other s_ij != 0 True (s36 = 0); other four s_ijk != 0 True (4 checked); 4-pt arguments != 0 True
+locus point 2: six s_T vanish True; gradients nonzero True; pairwise independent True; rank of six gradients 5; other s_ij != 0 True (s36 = 0); other four s_ijk != 0 True (4 checked); 4-pt arguments != 0 True
+locus point 3: six s_T vanish True; gradients nonzero True; pairwise independent True; rank of six gradients 5; other s_ij != 0 True (s36 = 0); other four s_ijk != 0 True (4 checked); 4-pt arguments != 0 True
+(2) R-invariance and supersymmetry of U_T, all six channels
+  T (1, 2, 3): R U_T = U_T True (81 monomials); Qbar Gammahat_T = 0 True; hatQbar Gamma_T = 0 True
+  T (2, 3, 4): R U_T = U_T True (81 monomials); Qbar Gammahat_T = 0 True; hatQbar Gamma_T = 0 True
+  T (3, 4, 5): R U_T = U_T True (81 monomials); Qbar Gammahat_T = 0 True; hatQbar Gamma_T = 0 True
+  T (1, 3, 4): R U_T = U_T True (81 monomials); Qbar Gammahat_T = 0 True; hatQbar Gamma_T = 0 True
+  T (1, 3, 5): R U_T = U_T True (81 monomials); Qbar Gammahat_T = 0 True; hatQbar Gamma_T = 0 True
+  T (1, 4, 6): R U_T = U_T True (81 monomials); Qbar Gammahat_T = 0 True; hatQbar Gamma_T = 0 True
+(3) s_T divides PP(U_T) in the chart polynomial ring
+  T (1, 2, 3): PP(U_T) mod s_T == 0: True
+  T (2, 3, 4): PP(U_T) mod s_T == 0: True
+  T (3, 4, 5): PP(U_T) mod s_T == 0: True
+  T (1, 3, 4): PP(U_T) mod s_T == 0: True
+  T (1, 3, 5): PP(U_T) mod s_T == 0: True
+  T (1, 4, 6): PP(U_T) mod s_T == 0: True
+LEMMA CHECKS PASS
+== proof_check.py: each proof step with generic series
+Step0 M1 ratio: g2*k2   T1 ratio: -k2**2
+Step1 identity residual (should be 0): 0
+Step1 tau even (T(s,t)=T(s,-s-t) => tau(y)=tau(-y)): True
+Step2 residual (should be 0): 0
+Step3 specialisation residual: 0
+Step3 O(x3) term minus Riccati (should be 0 up to degree N): 0
+Step3 h = 1/(1+b s) solves s h' = h(h-1): True
+== orders.py 9 2: order-by-order solve vs 2610.12318 tables
+  degree 1: unknowns 1, rank 0, undetermined [('b', 0, 0)]
+  degree 2: unknowns 2, rank 2, undetermined []
+  degree 3: unknowns 3, rank 2, undetermined [('b', 2, 2)]
+  degree 4: unknowns 4, rank 4, undetermined []
+  degree 5: unknowns 5, rank 4, undetermined [('b', 4, 4)]
+  degree 6: unknowns 6, rank 6, undetermined []
+  degree 7: unknowns 7, rank 6, undetermined [('b', 6, 6)]
+  degree 8: unknowns 8, rank 8, undetermined []
+  degree 9: unknowns 9, rank 8, undetermined [('b', 8, 8)]
+trial 0: params {0: '23/4', 2: '-6', 4: '2', 6: '-4/7', 8: '-24/5'}; compared 45 coefficients with 2610.12318; mismatches: []
+trial 1: params {0: '22/7', 2: '-5/2', 4: '-29/5', 6: '-5/2', 8: '-14/3'}; compared 45 coefficients with 2610.12318; mismatches: []
+== family_vs_paper.py: family expansion vs 2610.12318 tables
+exponential family vs 2610.12318 tables: compared 45 coefficients symbolically; mismatches: []
+== export_eqs.py
+wrote equations.txt
+== fastkernel.py MIX 12 (mixed alone)
+sectors ['MIX'] unique equations 29
+n=  1 unknowns=  1 kernel<=1  family=1  OK
+n=  2 unknowns=  2 kernel<=1  family=0  MISMATCH
+n=  3 unknowns=  3 kernel<=2  family=1  MISMATCH
+n=  4 unknowns=  4 kernel<=1  family=0  MISMATCH
+n=  5 unknowns=  5 kernel<=2  family=1  MISMATCH
+n=  6 unknowns=  6 kernel<=1  family=0  MISMATCH
+n=  7 unknowns=  7 kernel<=2  family=1  MISMATCH
+n=  8 unknowns=  8 kernel<=1  family=0  MISMATCH
+n=  9 unknowns=  9 kernel<=2  family=1  MISMATCH
+n= 10 unknowns= 10 kernel<=1  family=0  MISMATCH
+n= 11 unknowns= 11 kernel<=2  family=1  MISMATCH
+n= 12 unknowns= 12 kernel<=1  family=0  MISMATCH
+== fastkernel.py TRIPLE 12 (triple alone)
+sectors ['TRIPLE'] unique equations 12
+n=  1 unknowns=  1 kernel<=1  family=1  OK
+n=  2 unknowns=  2 kernel<=1  family=0  MISMATCH
+n=  3 unknowns=  3 kernel<=2  family=1  MISMATCH
+n=  4 unknowns=  4 kernel<=2  family=0  MISMATCH
+n=  5 unknowns=  5 kernel<=3  family=1  MISMATCH
+n=  6 unknowns=  6 kernel<=3  family=0  MISMATCH
+n=  7 unknowns=  7 kernel<=4  family=1  MISMATCH
+n=  8 unknowns=  8 kernel<=4  family=0  MISMATCH
+n=  9 unknowns=  9 kernel<=5  family=1  MISMATCH
+n= 10 unknowns= 10 kernel<=5  family=0  MISMATCH
+n= 11 unknowns= 11 kernel<=6  family=1  MISMATCH
+n= 12 unknowns= 12 kernel<=6  family=0  MISMATCH
+== fastkernel.py MIX,TRIPLE 40
+sectors ['MIX', 'TRIPLE'] unique equations 41
+n=  1 unknowns=  1 kernel<=1  family=1  OK
+n=  2 unknowns=  2 kernel<=0  family=0  OK
+n=  3 unknowns=  3 kernel<=1  family=1  OK
+n=  4 unknowns=  4 kernel<=0  family=0  OK
+n=  5 unknowns=  5 kernel<=1  family=1  OK
+n=  6 unknowns=  6 kernel<=0  family=0  OK
+n=  7 unknowns=  7 kernel<=1  family=1  OK
+n=  8 unknowns=  8 kernel<=0  family=0  OK
+n=  9 unknowns=  9 kernel<=1  family=1  OK
+n= 10 unknowns= 10 kernel<=0  family=0  OK
+n= 11 unknowns= 11 kernel<=1  family=1  OK
+n= 12 unknowns= 12 kernel<=0  family=0  OK
+n= 13 unknowns= 13 kernel<=1  family=1  OK
+n= 14 unknowns= 14 kernel<=0  family=0  OK
+n= 15 unknowns= 15 kernel<=1  family=1  OK
+n= 16 unknowns= 16 kernel<=0  family=0  OK
+n= 17 unknowns= 17 kernel<=1  family=1  OK
+n= 18 unknowns= 18 kernel<=0  family=0  OK
+n= 19 unknowns= 19 kernel<=1  family=1  OK
+n= 20 unknowns= 20 kernel<=0  family=0  OK
+n= 21 unknowns= 21 kernel<=1  family=1  OK
+n= 22 unknowns= 22 kernel<=0  family=0  OK
+n= 23 unknowns= 23 kernel<=1  family=1  OK
+n= 24 unknowns= 24 kernel<=0  family=0  OK
+n= 25 unknowns= 25 kernel<=1  family=1  OK
+n= 26 unknowns= 26 kernel<=0  family=0  OK
+n= 27 unknowns= 27 kernel<=1  family=1  OK
+n= 28 unknowns= 28 kernel<=0  family=0  OK
+n= 29 unknowns= 29 kernel<=1  family=1  OK
+n= 30 unknowns= 30 kernel<=0  family=0  OK
+n= 31 unknowns= 31 kernel<=1  family=1  OK
+n= 32 unknowns= 32 kernel<=0  family=0  OK
+n= 33 unknowns= 33 kernel<=1  family=1  OK
+n= 34 unknowns= 34 kernel<=0  family=0  OK
+n= 35 unknowns= 35 kernel<=1  family=1  OK
+n= 36 unknowns= 36 kernel<=0  family=0  OK
+n= 37 unknowns= 37 kernel<=1  family=1  OK
+n= 38 unknowns= 38 kernel<=0  family=0  OK
+n= 39 unknowns= 39 kernel<=1  family=1  OK
+n= 40 unknowns= 40 kernel<=0  family=0  OK
+== lemma_check_symbolic.py: Lemma 2.4 parts (1)-(2) re-checked symbolically (second referee's code; run separately, not by run_all.sh: submission/lemma_check_symbolic.py, Python 3.11.15, sympy 1.14.0, 2026-12-11 04:23 ET, 61 s, exit 0)
+(1) local geometry on the whole locus (symbolic) and s_T | PP(U_T)
+momentum conservation identically: True
+six s_T vanish on whole locus: True
+s36 on locus: 0 ; <36>,[36]: 0 0
+pairwise gradients independent as rational functions on the locus (generic P): True
+generic rank of the six gradients: 5
+two-particle invariants identically zero on locus: [(3, 6)]
+three-particle (1xx reps) identically zero on locus: [(1, 2, 3), (1, 2, 6), (1, 3, 4), (1, 3, 5), (1, 4, 6), (1, 5, 6)]
+T (1, 2, 3): rem(PP, s_T) grevlex = 0: True; PP|_(s_T=0 via x2) = 0: True; s_T irreducible: True
+T (2, 3, 4): rem(PP, s_T) grevlex = 0: True; PP|_(s_T=0 via x3) = 0: True; s_T irreducible: True
+T (3, 4, 5): rem(PP, s_T) grevlex = 0: True; PP|_(s_T=0 via x1) = 0: True; s_T irreducible: True
+T (1, 3, 4): rem(PP, s_T) grevlex = 0: True; PP|_(s_T=0 via x1) = 0: True; s_T irreducible: True
+T (1, 3, 5): rem(PP, s_T) grevlex = 0: True; PP|_(s_T=0 via x1) = 0: True; s_T irreducible: True
+T (1, 4, 6): rem(PP, s_T) grevlex = 0: True; PP|_(s_T=0 via x2) = 0: True; s_T irreducible: True
+(2) R-invariance and supersymmetry of U_T, generic symbolic spinors
+(1, 2, 3) R U_T = U_T symbolically: True | Schouten (Qbar Gammahat = hatQbar Gamma = 0) symbolically: True | monomials 81
+(2, 3, 4) R U_T = U_T symbolically: True | Schouten (Qbar Gammahat = hatQbar Gamma = 0) symbolically: True | monomials 81
+(3, 4, 5) R U_T = U_T symbolically: True | Schouten (Qbar Gammahat = hatQbar Gamma = 0) symbolically: True | monomials 81
+(1, 3, 4) R U_T = U_T symbolically: True | Schouten (Qbar Gammahat = hatQbar Gamma = 0) symbolically: True | monomials 81
+(1, 3, 5) R U_T = U_T symbolically: True | Schouten (Qbar Gammahat = hatQbar Gamma = 0) symbolically: True | monomials 81
+(1, 4, 6) R U_T = U_T symbolically: True | Schouten (Qbar Gammahat = hatQbar Gamma = 0) symbolically: True | monomials 81
+SYMBOLIC (ii): PASS
+SYMBOLIC LEMMA CHECKS PASS
+== ALL DONE
+exit 0

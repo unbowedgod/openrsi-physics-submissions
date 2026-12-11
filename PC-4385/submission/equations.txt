@@ -1,0 +1,166 @@
+# Collinear-limit master equations, SO(N) colour structure by colour structure (safe ones only).
+# Variables: locus p6=p3, s123=s234=s345=0; x1=s23, x2=s34, x3=s56, x4=-x1-x2-x3.
+# Raw form: sum_T K_T [A4col A4col]_c with K_T*(2/eps); F^ST(s,t), F^DT(s,t) as in arXiv:2610.12318 Sec. 2.2 (label eq:single_double_tr)-(2.9).
+# Normalised form: S(s,t) = -s t F^ST/g2, D(s,t) = -s F^DT/k2 (numerator after clearing denominators).
+
+[MIX] colour ((1, 3), (2, 4, 5, 6))
+  raw:  x1*FD(-x1 - x2 - x3, x2)*FS(x3, x1) + x1*FD(-x1 - x2 - x3, x3)*FS(x1, -x1 - x2) + x2*FD(-x1 - x2 - x3, x3)*FS(x1, -x1 - x2) + x2*FD(-x1 - x2 - x3, x2 + x3)*FS(-x2 - x3, x3) + x3*FD(-x1 - x2 - x3, x2)*FS(x3, x1) + x3*FD(-x1 - x2 - x3, x2 + x3)*FS(-x2 - x3, x3) = 0
+  norm: g2*k2*(x1*D(-x1 - x2 - x3, x1)*S(x3, -x2 - x3) - x1*D(-x1 - x2 - x3, x2)*S(x1, x3) - x3*D(-x1 - x2 - x3, x2)*S(x1, x3) + x3*D(-x1 - x2 - x3, x3)*S(x1, -x1 - x2)) = 0
+
+[MIX] colour ((1, 3), (2, 4, 6, 5))
+  raw:  x1*FD(-x1 - x2 - x3, x2)*FS(-x1 - x3, x3) + x1*FD(-x1 - x2 - x3, x3)*FS(-x1 - x2, x2) + x2*FD(-x1 - x2 - x3, x3)*FS(-x1 - x2, x2) + x2*FD(-x1 - x2 - x3, x2 + x3)*FS(x3, x2) + x3*FD(-x1 - x2 - x3, x2)*FS(-x1 - x3, x3) + x3*FD(-x1 - x2 - x3, x2 + x3)*FS(x3, x2) = 0
+  norm: -g2*k2*(x2*D(-x1 - x2 - x3, x1)*S(x2, x3) - x2*D(-x1 - x2 - x3, x2)*S(x3, -x1 - x3) + x3*D(-x1 - x2 - x3, x1)*S(x2, x3) - x3*D(-x1 - x2 - x3, x3)*S(x2, -x1 - x2)) = 0
+
+[MIX] colour ((1, 3), (2, 5, 4, 6))
+  raw:  x1*FD(-x1 - x2 - x3, x2)*FS(x1, -x1 - x3) + x1*FD(-x1 - x2 - x3, x3)*FS(x2, x1) + x2*FD(-x1 - x2 - x3, x3)*FS(x2, x1) + x2*FD(-x1 - x2 - x3, x2 + x3)*FS(x2, -x2 - x3) + x3*FD(-x1 - x2 - x3, x2)*FS(x1, -x1 - x3) + x3*FD(-x1 - x2 - x3, x2 + x3)*FS(x2, -x2 - x3) = 0
+  norm: g2*k2*(x1*D(-x1 - x2 - x3, x1)*S(x2, -x2 - x3) - x1*D(-x1 - x2 - x3, x3)*S(x1, x2) + x2*D(-x1 - x2 - x3, x2)*S(x1, -x1 - x3) - x2*D(-x1 - x2 - x3, x3)*S(x1, x2)) = 0
+
+[MIX] colour ((1, 4), (2, 3, 5, 6))
+  raw:  -x1*FD(x1 + x3, x2)*FS(x1, x3) + x1*FD(x1 + x3, -x1 - x2 - x3)*FS(x3, x1) - x3*FD(x1 + x3, x2)*FS(x1, x3) + x3*FD(x1 + x3, -x1 - x2 - x3)*FS(x3, x1) = 0
+  norm: 0 = 0
+
+[MIX] colour ((1, 5), (2, 3, 4, 6))
+  raw:  -x1*FD(x1 + x2, x3)*FS(x1, x2) + x1*FD(x1 + x2, -x1 - x2 - x3)*FS(x2, x1) - x2*FD(x1 + x2, x3)*FS(x1, x2) + x2*FD(x1 + x2, -x1 - x2 - x3)*FS(x2, x1) = 0
+  norm: 0 = 0
+
+[MIX] colour ((1, 6), (2, 3, 4, 5))
+  raw:  -x1*FD(-x1 - x2 - x3, x1 + x2)*FS(x1, x2) - x1*FD(-x1 - x2 - x3, x1 + x3)*FS(-x1 - x3, x1) - x2*FD(-x1 - x2 - x3, x1 + x2)*FS(x1, x2) - x2*FD(-x1 - x2 - x3, x2 + x3)*FS(x2, -x2 - x3) - x3*FD(-x1 - x2 - x3, x1 + x3)*FS(-x1 - x3, x1) - x3*FD(-x1 - x2 - x3, x2 + x3)*FS(x2, -x2 - x3) = 0
+  norm: -g2*k2*(x1*D(-x1 - x2 - x3, x1)*S(x2, -x2 - x3) - x1*D(-x1 - x2 - x3, x3)*S(x1, x2) + x2*D(-x1 - x2 - x3, x2)*S(x1, -x1 - x3) - x2*D(-x1 - x2 - x3, x3)*S(x1, x2)) = 0
+
+[MIX] colour ((1, 6), (2, 3, 5, 4))
+  raw:  -x1*FD(-x1 - x2 - x3, x1 + x2)*FS(-x1 - x2, x1) - x1*FD(-x1 - x2 - x3, x1 + x3)*FS(x1, x3) - x2*FD(-x1 - x2 - x3, x1 + x2)*FS(-x1 - x2, x1) - x2*FD(-x1 - x2 - x3, x2 + x3)*FS(-x2 - x3, x3) - x3*FD(-x1 - x2 - x3, x1 + x3)*FS(x1, x3) - x3*FD(-x1 - x2 - x3, x2 + x3)*FS(-x2 - x3, x3) = 0
+  norm: -g2*k2*(x1*D(-x1 - x2 - x3, x1)*S(x3, -x2 - x3) - x1*D(-x1 - x2 - x3, x2)*S(x1, x3) - x3*D(-x1 - x2 - x3, x2)*S(x1, x3) + x3*D(-x1 - x2 - x3, x3)*S(x1, -x1 - x2)) = 0
+
+[MIX] colour ((1, 6), (2, 4, 3, 5))
+  raw:  -x1*FD(-x1 - x2 - x3, x1 + x2)*FS(x2, -x1 - x2) - x1*FD(-x1 - x2 - x3, x1 + x3)*FS(x3, -x1 - x3) - x2*FD(-x1 - x2 - x3, x1 + x2)*FS(x2, -x1 - x2) - x2*FD(-x1 - x2 - x3, x2 + x3)*FS(x3, x2) - x3*FD(-x1 - x2 - x3, x1 + x3)*FS(x3, -x1 - x3) - x3*FD(-x1 - x2 - x3, x2 + x3)*FS(x3, x2) = 0
+  norm: g2*k2*(x2*D(-x1 - x2 - x3, x1)*S(x2, x3) - x2*D(-x1 - x2 - x3, x2)*S(x3, -x1 - x3) + x3*D(-x1 - x2 - x3, x1)*S(x2, x3) - x3*D(-x1 - x2 - x3, x3)*S(x2, -x1 - x2)) = 0
+
+[MIX] colour ((2, 3), (1, 4, 5, 6))
+  raw:  -x1*FD(x1, x2)*FS(x3, -x1 - x2 - x3) - x1*FD(x1, x3)*FS(-x1 - x2 - x3, x1 + x3) - x2*FD(x1, x2)*FS(x3, -x1 - x2 - x3) + x2*FD(x1, -x1 - x2 - x3)*FS(-x2 - x3, x3) - x3*FD(x1, x3)*FS(-x1 - x2 - x3, x1 + x3) + x3*FD(x1, -x1 - x2 - x3)*FS(-x2 - x3, x3) = 0
+  norm: -g2*k2*(-x1*D(x1, x2)*S(x3, -x1 - x2 - x3) + x1*D(x1, x2 + x3)*S(x3, -x2 - x3) - x2*D(x1, x2)*S(x3, -x1 - x2 - x3) + x2*D(x1, x2 + x3)*S(x3, -x2 - x3) - x3*D(x1, x3)*S(x1 + x3, -x1 - x2 - x3) + x3*D(x1, x2 + x3)*S(x3, -x2 - x3)) = 0
+
+[MIX] colour ((2, 3), (1, 4, 6, 5))
+  raw:  -x1*FD(x1, x2)*FS(x1 + x2, x3) - x1*FD(x1, x3)*FS(x1 + x3, x2) - x2*FD(x1, x2)*FS(x1 + x2, x3) + x2*FD(x1, -x1 - x2 - x3)*FS(x3, x2) - x3*FD(x1, x3)*FS(x1 + x3, x2) + x3*FD(x1, -x1 - x2 - x3)*FS(x3, x2) = 0
+  norm: g2*k2*(-x2*D(x1, x2)*S(x3, x1 + x2) + x2*D(x1, x2 + x3)*S(x2, x3) - x3*D(x1, x3)*S(x2, x1 + x3) + x3*D(x1, x2 + x3)*S(x2, x3)) = 0
+
+[MIX] colour ((2, 3), (1, 5, 4, 6))
+  raw:  -x1*FD(x1, x2)*FS(-x1 - x2 - x3, x1 + x2) - x1*FD(x1, x3)*FS(x2, -x1 - x2 - x3) - x2*FD(x1, x2)*FS(-x1 - x2 - x3, x1 + x2) + x2*FD(x1, -x1 - x2 - x3)*FS(x2, -x2 - x3) - x3*FD(x1, x3)*FS(x2, -x1 - x2 - x3) + x3*FD(x1, -x1 - x2 - x3)*FS(x2, -x2 - x3) = 0
+  norm: -g2*k2*(-x1*D(x1, x3)*S(x2, -x1 - x2 - x3) + x1*D(x1, x2 + x3)*S(x2, -x2 - x3) - x2*D(x1, x2)*S(x1 + x2, -x1 - x2 - x3) + x2*D(x1, x2 + x3)*S(x2, -x2 - x3) - x3*D(x1, x3)*S(x2, -x1 - x2 - x3) + x3*D(x1, x2 + x3)*S(x2, -x2 - x3)) = 0
+
+[MIX] colour ((2, 4), (1, 3, 5, 6))
+  raw:  -x1*FD(-x1 - x2, x1)*FS(x3, -x1 - x2 - x3) + x1*FD(-x1 - x2, x2)*FS(-x1 - x2 - x3, x3) - x2*FD(-x1 - x2, x1)*FS(x3, -x1 - x2 - x3) + x2*FD(-x1 - x2, x2)*FS(-x1 - x2 - x3, x3) = 0
+  norm: 0 = 0
+
+[MIX] colour ((2, 5), (1, 3, 4, 6))
+  raw:  -x1*FD(-x1 - x3, x1)*FS(x2, -x1 - x2 - x3) + x1*FD(-x1 - x3, x3)*FS(-x1 - x2 - x3, x2) - x3*FD(-x1 - x3, x1)*FS(x2, -x1 - x2 - x3) + x3*FD(-x1 - x3, x3)*FS(-x1 - x2 - x3, x2) = 0
+  norm: 0 = 0
+
+[MIX] colour ((2, 6), (1, 3, 4, 5))
+  raw:  x1*FD(x1, -x1 - x2)*FS(x1 + x2, -x1 - x2 - x3) + x1*FD(x1, -x1 - x3)*FS(-x1 - x2 - x3, x2) + x2*FD(x1, -x1 - x2)*FS(x1 + x2, -x1 - x2 - x3) - x2*FD(x1, -x1 - x2 - x3)*FS(x2, -x2 - x3) + x3*FD(x1, -x1 - x3)*FS(-x1 - x2 - x3, x2) - x3*FD(x1, -x1 - x2 - x3)*FS(x2, -x2 - x3) = 0
+  norm: g2*k2*(-x1*D(x1, x3)*S(x2, -x1 - x2 - x3) + x1*D(x1, x2 + x3)*S(x2, -x2 - x3) - x2*D(x1, x2)*S(x1 + x2, -x1 - x2 - x3) + x2*D(x1, x2 + x3)*S(x2, -x2 - x3) - x3*D(x1, x3)*S(x2, -x1 - x2 - x3) + x3*D(x1, x2 + x3)*S(x2, -x2 - x3)) = 0
+
+[MIX] colour ((2, 6), (1, 3, 5, 4))
+  raw:  x1*FD(x1, -x1 - x2)*FS(-x1 - x2 - x3, x3) + x1*FD(x1, -x1 - x3)*FS(x1 + x3, -x1 - x2 - x3) + x2*FD(x1, -x1 - x2)*FS(-x1 - x2 - x3, x3) - x2*FD(x1, -x1 - x2 - x3)*FS(-x2 - x3, x3) + x3*FD(x1, -x1 - x3)*FS(x1 + x3, -x1 - x2 - x3) - x3*FD(x1, -x1 - x2 - x3)*FS(-x2 - x3, x3) = 0
+  norm: g2*k2*(-x1*D(x1, x2)*S(x3, -x1 - x2 - x3) + x1*D(x1, x2 + x3)*S(x3, -x2 - x3) - x2*D(x1, x2)*S(x3, -x1 - x2 - x3) + x2*D(x1, x2 + x3)*S(x3, -x2 - x3) - x3*D(x1, x3)*S(x1 + x3, -x1 - x2 - x3) + x3*D(x1, x2 + x3)*S(x3, -x2 - x3)) = 0
+
+[MIX] colour ((2, 6), (1, 4, 3, 5))
+  raw:  x1*FD(x1, -x1 - x2)*FS(x3, x1 + x2) + x1*FD(x1, -x1 - x3)*FS(x2, x1 + x3) + x2*FD(x1, -x1 - x2)*FS(x3, x1 + x2) - x2*FD(x1, -x1 - x2 - x3)*FS(x3, x2) + x3*FD(x1, -x1 - x3)*FS(x2, x1 + x3) - x3*FD(x1, -x1 - x2 - x3)*FS(x3, x2) = 0
+  norm: -g2*k2*(-x2*D(x1, x2)*S(x3, x1 + x2) + x2*D(x1, x2 + x3)*S(x2, x3) - x3*D(x1, x3)*S(x2, x1 + x3) + x3*D(x1, x2 + x3)*S(x2, x3)) = 0
+
+[MIX] colour ((3, 4), (1, 2, 5, 6))
+  raw:  -x1*FD(x2, -x1 - x2)*FS(x3, -x1 - x2 - x3) + x1*FD(x2, x1 + x3)*FS(-x1 - x3, x3) - x2*FD(x2, -x1 - x2)*FS(x3, -x1 - x2 - x3) - x2*FD(x2, -x2 - x3)*FS(-x1 - x2 - x3, x2 + x3) + x3*FD(x2, x1 + x3)*FS(-x1 - x3, x3) - x3*FD(x2, -x2 - x3)*FS(-x1 - x2 - x3, x2 + x3) = 0
+  norm: -g2*k2*(-x1*D(x2, x1)*S(x3, -x1 - x2 - x3) + x1*D(x2, x1 + x3)*S(x3, -x1 - x3) - x2*D(x2, x1)*S(x3, -x1 - x2 - x3) + x2*D(x2, x1 + x3)*S(x3, -x1 - x3) - x3*D(x2, x3)*S(x2 + x3, -x1 - x2 - x3) + x3*D(x2, x1 + x3)*S(x3, -x1 - x3)) = 0
+
+[MIX] colour ((3, 4), (1, 2, 6, 5))
+  raw:  -x1*FD(x2, -x1 - x2)*FS(x1 + x2, x3) + x1*FD(x2, x1 + x3)*FS(x3, x1) - x2*FD(x2, -x1 - x2)*FS(x1 + x2, x3) - x2*FD(x2, -x2 - x3)*FS(x2 + x3, x1) + x3*FD(x2, x1 + x3)*FS(x3, x1) - x3*FD(x2, -x2 - x3)*FS(x2 + x3, x1) = 0
+  norm: g2*k2*(-x1*D(x2, x1)*S(x3, x1 + x2) + x1*D(x2, x1 + x3)*S(x1, x3) - x3*D(x2, x3)*S(x1, x2 + x3) + x3*D(x2, x1 + x3)*S(x1, x3)) = 0
+
+[MIX] colour ((3, 4), (1, 5, 2, 6))
+  raw:  -x1*FD(x2, -x1 - x2)*FS(-x1 - x2 - x3, x1 + x2) + x1*FD(x2, x1 + x3)*FS(x1, -x1 - x3) - x2*FD(x2, -x1 - x2)*FS(-x1 - x2 - x3, x1 + x2) - x2*FD(x2, -x2 - x3)*FS(x1, -x1 - x2 - x3) + x3*FD(x2, x1 + x3)*FS(x1, -x1 - x3) - x3*FD(x2, -x2 - x3)*FS(x1, -x1 - x2 - x3) = 0
+  norm: -g2*k2*(-x1*D(x2, x1)*S(x1 + x2, -x1 - x2 - x3) + x1*D(x2, x1 + x3)*S(x1, -x1 - x3) - x2*D(x2, x3)*S(x1, -x1 - x2 - x3) + x2*D(x2, x1 + x3)*S(x1, -x1 - x3) - x3*D(x2, x3)*S(x1, -x1 - x2 - x3) + x3*D(x2, x1 + x3)*S(x1, -x1 - x3)) = 0
+
+[MIX] colour ((3, 5), (1, 2, 4, 6))
+  raw:  -x1*FD(x3, -x1 - x3)*FS(x2, -x1 - x2 - x3) + x1*FD(x3, x1 + x2)*FS(-x1 - x2, x2) - x2*FD(x3, x2)*FS(-x1 - x2 - x3, x2 + x3) + x2*FD(x3, x1 + x2)*FS(-x1 - x2, x2) - x3*FD(x3, x2)*FS(-x1 - x2 - x3, x2 + x3) - x3*FD(x3, -x1 - x3)*FS(x2, -x1 - x2 - x3) = 0
+  norm: -g2*k2*(-x1*D(x3, x1)*S(x2, -x1 - x2 - x3) + x1*D(x3, x1 + x2)*S(x2, -x1 - x2) - x2*D(x3, x2)*S(x2 + x3, -x1 - x2 - x3) + x2*D(x3, x1 + x2)*S(x2, -x1 - x2) - x3*D(x3, x1)*S(x2, -x1 - x2 - x3) + x3*D(x3, x1 + x2)*S(x2, -x1 - x2)) = 0
+
+[MIX] colour ((3, 5), (1, 2, 6, 4))
+  raw:  -x1*FD(x3, -x1 - x3)*FS(x1 + x3, x2) + x1*FD(x3, x1 + x2)*FS(x2, x1) - x2*FD(x3, x2)*FS(x2 + x3, x1) + x2*FD(x3, x1 + x2)*FS(x2, x1) - x3*FD(x3, x2)*FS(x2 + x3, x1) - x3*FD(x3, -x1 - x3)*FS(x1 + x3, x2) = 0
+  norm: g2*k2*(-x1*D(x3, x1)*S(x2, x1 + x3) + x1*D(x3, x1 + x2)*S(x1, x2) - x2*D(x3, x2)*S(x1, x2 + x3) + x2*D(x3, x1 + x2)*S(x1, x2)) = 0
+
+[MIX] colour ((3, 5), (1, 4, 2, 6))
+  raw:  -x1*FD(x3, -x1 - x3)*FS(-x1 - x2 - x3, x1 + x3) + x1*FD(x3, x1 + x2)*FS(x1, -x1 - x2) - x2*FD(x3, x2)*FS(x1, -x1 - x2 - x3) + x2*FD(x3, x1 + x2)*FS(x1, -x1 - x2) - x3*FD(x3, x2)*FS(x1, -x1 - x2 - x3) - x3*FD(x3, -x1 - x3)*FS(-x1 - x2 - x3, x1 + x3) = 0
+  norm: -g2*k2*(-x1*D(x3, x1)*S(x1 + x3, -x1 - x2 - x3) + x1*D(x3, x1 + x2)*S(x1, -x1 - x2) - x2*D(x3, x2)*S(x1, -x1 - x2 - x3) + x2*D(x3, x1 + x2)*S(x1, -x1 - x2) - x3*D(x3, x2)*S(x1, -x1 - x2 - x3) + x3*D(x3, x1 + x2)*S(x1, -x1 - x2)) = 0
+
+[MIX] colour ((4, 6), (1, 2, 3, 5))
+  raw:  x1*FD(x2, x1)*FS(x3, x1 + x2) - x1*FD(x2, -x1 - x2 - x3)*FS(x1, x3) + x2*FD(x2, x1)*FS(x3, x1 + x2) + x2*FD(x2, -x2 - x3)*FS(x2 + x3, x1) + x3*FD(x2, -x2 - x3)*FS(x2 + x3, x1) - x3*FD(x2, -x1 - x2 - x3)*FS(x1, x3) = 0
+  norm: -g2*k2*(-x1*D(x2, x1)*S(x3, x1 + x2) + x1*D(x2, x1 + x3)*S(x1, x3) - x3*D(x2, x3)*S(x1, x2 + x3) + x3*D(x2, x1 + x3)*S(x1, x3)) = 0
+
+[MIX] colour ((4, 6), (1, 2, 5, 3))
+  raw:  x1*FD(x2, x1)*FS(-x1 - x2 - x3, x3) - x1*FD(x2, -x1 - x2 - x3)*FS(x3, -x1 - x3) + x2*FD(x2, x1)*FS(-x1 - x2 - x3, x3) + x2*FD(x2, -x2 - x3)*FS(-x1 - x2 - x3, x2 + x3) + x3*FD(x2, -x2 - x3)*FS(-x1 - x2 - x3, x2 + x3) - x3*FD(x2, -x1 - x2 - x3)*FS(x3, -x1 - x3) = 0
+  norm: g2*k2*(-x1*D(x2, x1)*S(x3, -x1 - x2 - x3) + x1*D(x2, x1 + x3)*S(x3, -x1 - x3) - x2*D(x2, x1)*S(x3, -x1 - x2 - x3) + x2*D(x2, x1 + x3)*S(x3, -x1 - x3) - x3*D(x2, x3)*S(x2 + x3, -x1 - x2 - x3) + x3*D(x2, x1 + x3)*S(x3, -x1 - x3)) = 0
+
+[MIX] colour ((4, 6), (1, 3, 2, 5))
+  raw:  x1*FD(x2, x1)*FS(x1 + x2, -x1 - x2 - x3) - x1*FD(x2, -x1 - x2 - x3)*FS(-x1 - x3, x1) + x2*FD(x2, x1)*FS(x1 + x2, -x1 - x2 - x3) + x2*FD(x2, -x2 - x3)*FS(x1, -x1 - x2 - x3) + x3*FD(x2, -x2 - x3)*FS(x1, -x1 - x2 - x3) - x3*FD(x2, -x1 - x2 - x3)*FS(-x1 - x3, x1) = 0
+  norm: g2*k2*(-x1*D(x2, x1)*S(x1 + x2, -x1 - x2 - x3) + x1*D(x2, x1 + x3)*S(x1, -x1 - x3) - x2*D(x2, x3)*S(x1, -x1 - x2 - x3) + x2*D(x2, x1 + x3)*S(x1, -x1 - x3) - x3*D(x2, x3)*S(x1, -x1 - x2 - x3) + x3*D(x2, x1 + x3)*S(x1, -x1 - x3)) = 0
+
+[MIX] colour ((5, 6), (1, 2, 3, 4))
+  raw:  x1*FD(x3, x1)*FS(x2, x1 + x3) - x1*FD(x3, -x1 - x2 - x3)*FS(x1, x2) + x2*FD(x3, x2)*FS(x2 + x3, x1) - x2*FD(x3, -x1 - x2 - x3)*FS(x1, x2) + x3*FD(x3, x1)*FS(x2, x1 + x3) + x3*FD(x3, x2)*FS(x2 + x3, x1) = 0
+  norm: -g2*k2*(-x1*D(x3, x1)*S(x2, x1 + x3) + x1*D(x3, x1 + x2)*S(x1, x2) - x2*D(x3, x2)*S(x1, x2 + x3) + x2*D(x3, x1 + x2)*S(x1, x2)) = 0
+
+[MIX] colour ((5, 6), (1, 2, 4, 3))
+  raw:  x1*FD(x3, x1)*FS(-x1 - x2 - x3, x2) - x1*FD(x3, -x1 - x2 - x3)*FS(x2, -x1 - x2) + x2*FD(x3, x2)*FS(-x1 - x2 - x3, x2 + x3) - x2*FD(x3, -x1 - x2 - x3)*FS(x2, -x1 - x2) + x3*FD(x3, x1)*FS(-x1 - x2 - x3, x2) + x3*FD(x3, x2)*FS(-x1 - x2 - x3, x2 + x3) = 0
+  norm: g2*k2*(-x1*D(x3, x1)*S(x2, -x1 - x2 - x3) + x1*D(x3, x1 + x2)*S(x2, -x1 - x2) - x2*D(x3, x2)*S(x2 + x3, -x1 - x2 - x3) + x2*D(x3, x1 + x2)*S(x2, -x1 - x2) - x3*D(x3, x1)*S(x2, -x1 - x2 - x3) + x3*D(x3, x1 + x2)*S(x2, -x1 - x2)) = 0
+
+[MIX] colour ((5, 6), (1, 3, 2, 4))
+  raw:  x1*FD(x3, x1)*FS(x1 + x3, -x1 - x2 - x3) - x1*FD(x3, -x1 - x2 - x3)*FS(-x1 - x2, x1) + x2*FD(x3, x2)*FS(x1, -x1 - x2 - x3) - x2*FD(x3, -x1 - x2 - x3)*FS(-x1 - x2, x1) + x3*FD(x3, x1)*FS(x1 + x3, -x1 - x2 - x3) + x3*FD(x3, x2)*FS(x1, -x1 - x2 - x3) = 0
+  norm: g2*k2*(-x1*D(x3, x1)*S(x1 + x3, -x1 - x2 - x3) + x1*D(x3, x1 + x2)*S(x1, -x1 - x2) - x2*D(x3, x2)*S(x1, -x1 - x2 - x3) + x2*D(x3, x1 + x2)*S(x1, -x1 - x2) - x3*D(x3, x2)*S(x1, -x1 - x2 - x3) + x3*D(x3, x1 + x2)*S(x1, -x1 - x2)) = 0
+
+[TRIPLE] colour ((1, 2), (3, 4), (5, 6))
+  raw:  -x1*FD(x2, -x1 - x2)*FD(x3, -x1 - x2 - x3) + x1*FD(x2, x1 + x3)*FD(x3, x1) - x2*FD(x2, -x1 - x2)*FD(x3, -x1 - x2 - x3) - x2*FD(x2, -x2 - x3)*FD(x2 + x3, x1) + x2*FD(x3, x2)*FD(x2 + x3, x1) + x3*FD(x2, x1 + x3)*FD(x3, x1) - x3*FD(x2, -x2 - x3)*FD(x2 + x3, x1) + x3*FD(x3, x2)*FD(x2 + x3, x1) = 0
+  norm: k2**2*(-x1*D(x2, x1)*D(x3, x1 + x2) + x1*D(x2, x1 + x3)*D(x3, x1) - x2*D(x2, x1)*D(x3, x1 + x2) + x2*D(x3, x2)*D(x2 + x3, x1) - x3*D(x2, x3)*D(x2 + x3, x1) + x3*D(x2, x1 + x3)*D(x3, x1)) = 0
+
+[TRIPLE] colour ((1, 2), (3, 5), (4, 6))
+  raw:  x1*FD(x2, x1)*FD(x3, x1 + x2) - x1*FD(x2, -x1 - x2 - x3)*FD(x3, -x1 - x3) + x2*FD(x2, x1)*FD(x3, x1 + x2) + x2*FD(x2, -x2 - x3)*FD(x2 + x3, x1) - x2*FD(x3, x2)*FD(x2 + x3, x1) + x3*FD(x2, -x2 - x3)*FD(x2 + x3, x1) - x3*FD(x2, -x1 - x2 - x3)*FD(x3, -x1 - x3) - x3*FD(x3, x2)*FD(x2 + x3, x1) = 0
+  norm: -k2**2*(-x1*D(x2, x1)*D(x3, x1 + x2) + x1*D(x2, x1 + x3)*D(x3, x1) - x2*D(x2, x1)*D(x3, x1 + x2) + x2*D(x3, x2)*D(x2 + x3, x1) - x3*D(x2, x3)*D(x2 + x3, x1) + x3*D(x2, x1 + x3)*D(x3, x1)) = 0
+
+[TRIPLE] colour ((1, 3), (2, 4), (5, 6))
+  raw:  x1*FD(x3, x1)*FD(-x1 - x2 - x3, x2) - x1*FD(x3, -x1 - x2 - x3)*FD(-x1 - x2, x1) + x1*FD(-x1 - x2, x2)*FD(-x1 - x2 - x3, x3) + x2*FD(x3, x2)*FD(-x1 - x2 - x3, x2 + x3) - x2*FD(x3, -x1 - x2 - x3)*FD(-x1 - x2, x1) + x2*FD(-x1 - x2, x2)*FD(-x1 - x2 - x3, x3) + x3*FD(x3, x1)*FD(-x1 - x2 - x3, x2) + x3*FD(x3, x2)*FD(-x1 - x2 - x3, x2 + x3) = 0
+  norm: -k2**2*(x1*D(x3, x1)*D(-x1 - x2 - x3, x2) - x1*D(x3, x1 + x2)*D(-x1 - x2, x1) + x2*D(x3, x2)*D(-x1 - x2 - x3, x1) - x2*D(x3, x1 + x2)*D(-x1 - x2, x1) + x3*D(x3, x1)*D(-x1 - x2 - x3, x2) + x3*D(x3, x2)*D(-x1 - x2 - x3, x1) - x3*D(x3, x1 + x2)*D(-x1 - x2, x1) - x3*D(-x1 - x2, x1)*D(-x1 - x2 - x3, x3)) = 0
+
+[TRIPLE] colour ((1, 3), (2, 5), (4, 6))
+  raw:  x1*FD(x2, x1)*FD(-x1 - x2 - x3, x3) - x1*FD(x2, -x1 - x2 - x3)*FD(-x1 - x3, x1) + x1*FD(-x1 - x3, x3)*FD(-x1 - x2 - x3, x2) + x2*FD(x2, x1)*FD(-x1 - x2 - x3, x3) + x2*FD(x2, -x2 - x3)*FD(-x1 - x2 - x3, x2 + x3) + x3*FD(x2, -x2 - x3)*FD(-x1 - x2 - x3, x2 + x3) - x3*FD(x2, -x1 - x2 - x3)*FD(-x1 - x3, x1) + x3*FD(-x1 - x3, x3)*FD(-x1 - x2 - x3, x2) = 0
+  norm: -k2**2*(x1*D(x2, x1)*D(-x1 - x2 - x3, x3) - x1*D(x2, x1 + x3)*D(-x1 - x3, x1) + x2*D(x2, x1)*D(-x1 - x2 - x3, x3) + x2*D(x2, x3)*D(-x1 - x2 - x3, x1) - x2*D(x2, x1 + x3)*D(-x1 - x3, x1) - x2*D(-x1 - x3, x1)*D(-x1 - x2 - x3, x2) + x3*D(x2, x3)*D(-x1 - x2 - x3, x1) - x3*D(x2, x1 + x3)*D(-x1 - x3, x1)) = 0
+
+[TRIPLE] colour ((1, 3), (2, 6), (4, 5))
+  raw:  x1*FD(x1, -x1 - x2)*FD(-x1 - x2 - x3, x3) + x1*FD(x1, -x1 - x3)*FD(-x1 - x2 - x3, x2) + x2*FD(x1, -x1 - x2)*FD(-x1 - x2 - x3, x3) - x2*FD(x1, -x1 - x2 - x3)*FD(-x2 - x3, x3) + x2*FD(-x2 - x3, x3)*FD(-x1 - x2 - x3, x2 + x3) + x3*FD(x1, -x1 - x3)*FD(-x1 - x2 - x3, x2) - x3*FD(x1, -x1 - x2 - x3)*FD(-x2 - x3, x3) + x3*FD(-x2 - x3, x3)*FD(-x1 - x2 - x3, x2 + x3) = 0
+  norm: k2**2*(-x1*D(x1, x2)*D(-x1 - x2 - x3, x3) - x1*D(x1, x3)*D(-x1 - x2 - x3, x2) + x1*D(x1, x2 + x3)*D(-x2 - x3, x2) + x1*D(-x2 - x3, x2)*D(-x1 - x2 - x3, x1) - x2*D(x1, x2)*D(-x1 - x2 - x3, x3) + x2*D(x1, x2 + x3)*D(-x2 - x3, x2) - x3*D(x1, x3)*D(-x1 - x2 - x3, x2) + x3*D(x1, x2 + x3)*D(-x2 - x3, x2)) = 0
+
+[TRIPLE] colour ((1, 4), (2, 3), (5, 6))
+  raw:  -x1*FD(x1, x2)*FD(x3, -x1 - x2 - x3) - x1*FD(x1, x3)*FD(x1 + x3, x2) + x1*FD(x3, x1)*FD(x1 + x3, -x1 - x2 - x3) - x2*FD(x1, x2)*FD(x3, -x1 - x2 - x3) + x2*FD(x1, -x1 - x2 - x3)*FD(x3, x2) - x3*FD(x1, x3)*FD(x1 + x3, x2) + x3*FD(x1, -x1 - x2 - x3)*FD(x3, x2) + x3*FD(x3, x1)*FD(x1 + x3, -x1 - x2 - x3) = 0
+  norm: k2**2*(-x1*D(x1, x2)*D(x3, x1 + x2) + x1*D(x3, x1)*D(x1 + x3, x2) - x2*D(x1, x2)*D(x3, x1 + x2) + x2*D(x1, x2 + x3)*D(x3, x2) - x3*D(x1, x3)*D(x1 + x3, x2) + x3*D(x1, x2 + x3)*D(x3, x2)) = 0
+
+[TRIPLE] colour ((1, 4), (2, 6), (3, 5))
+  raw:  x1*FD(x1, -x1 - x2)*FD(x3, x1 + x2) + x1*FD(x1, -x1 - x3)*FD(x1 + x3, -x1 - x2 - x3) - x1*FD(x3, -x1 - x3)*FD(x1 + x3, x2) + x2*FD(x1, -x1 - x2)*FD(x3, x1 + x2) - x2*FD(x1, -x1 - x2 - x3)*FD(x3, x2) + x3*FD(x1, -x1 - x3)*FD(x1 + x3, -x1 - x2 - x3) - x3*FD(x1, -x1 - x2 - x3)*FD(x3, x2) - x3*FD(x3, -x1 - x3)*FD(x1 + x3, x2) = 0
+  norm: -k2**2*(-x1*D(x1, x2)*D(x3, x1 + x2) + x1*D(x3, x1)*D(x1 + x3, x2) - x2*D(x1, x2)*D(x3, x1 + x2) + x2*D(x1, x2 + x3)*D(x3, x2) - x3*D(x1, x3)*D(x1 + x3, x2) + x3*D(x1, x2 + x3)*D(x3, x2)) = 0
+
+[TRIPLE] colour ((1, 5), (2, 3), (4, 6))
+  raw:  -x1*FD(x1, x2)*FD(x1 + x2, x3) - x1*FD(x1, x3)*FD(x2, -x1 - x2 - x3) + x1*FD(x2, x1)*FD(x1 + x2, -x1 - x2 - x3) - x2*FD(x1, x2)*FD(x1 + x2, x3) + x2*FD(x1, -x1 - x2 - x3)*FD(x2, -x2 - x3) + x2*FD(x2, x1)*FD(x1 + x2, -x1 - x2 - x3) - x3*FD(x1, x3)*FD(x2, -x1 - x2 - x3) + x3*FD(x1, -x1 - x2 - x3)*FD(x2, -x2 - x3) = 0
+  norm: k2**2*(-x1*D(x1, x3)*D(x2, x1 + x3) + x1*D(x2, x1)*D(x1 + x2, x3) - x2*D(x1, x2)*D(x1 + x2, x3) + x2*D(x1, x2 + x3)*D(x2, x3) - x3*D(x1, x3)*D(x2, x1 + x3) + x3*D(x1, x2 + x3)*D(x2, x3)) = 0
+
+[TRIPLE] colour ((1, 5), (2, 6), (3, 4))
+  raw:  x1*FD(x1, -x1 - x2)*FD(x1 + x2, -x1 - x2 - x3) + x1*FD(x1, -x1 - x3)*FD(x2, x1 + x3) - x1*FD(x2, -x1 - x2)*FD(x1 + x2, x3) + x2*FD(x1, -x1 - x2)*FD(x1 + x2, -x1 - x2 - x3) - x2*FD(x1, -x1 - x2 - x3)*FD(x2, -x2 - x3) - x2*FD(x2, -x1 - x2)*FD(x1 + x2, x3) + x3*FD(x1, -x1 - x3)*FD(x2, x1 + x3) - x3*FD(x1, -x1 - x2 - x3)*FD(x2, -x2 - x3) = 0
+  norm: -k2**2*(-x1*D(x1, x3)*D(x2, x1 + x3) + x1*D(x2, x1)*D(x1 + x2, x3) - x2*D(x1, x2)*D(x1 + x2, x3) + x2*D(x1, x2 + x3)*D(x2, x3) - x3*D(x1, x3)*D(x2, x1 + x3) + x3*D(x1, x2 + x3)*D(x2, x3)) = 0
+
+[TRIPLE] colour ((1, 6), (2, 3), (4, 5))
+  raw:  -x1*FD(x1, x2)*FD(-x1 - x2 - x3, x1 + x2) - x1*FD(x1, x3)*FD(-x1 - x2 - x3, x1 + x3) - x2*FD(x1, x2)*FD(-x1 - x2 - x3, x1 + x2) + x2*FD(x1, -x1 - x2 - x3)*FD(-x2 - x3, x3) - x2*FD(-x2 - x3, x3)*FD(-x1 - x2 - x3, x2 + x3) - x3*FD(x1, x3)*FD(-x1 - x2 - x3, x1 + x3) + x3*FD(x1, -x1 - x2 - x3)*FD(-x2 - x3, x3) - x3*FD(-x2 - x3, x3)*FD(-x1 - x2 - x3, x2 + x3) = 0
+  norm: -k2**2*(-x1*D(x1, x2)*D(-x1 - x2 - x3, x3) - x1*D(x1, x3)*D(-x1 - x2 - x3, x2) + x1*D(x1, x2 + x3)*D(-x2 - x3, x2) + x1*D(-x2 - x3, x2)*D(-x1 - x2 - x3, x1) - x2*D(x1, x2)*D(-x1 - x2 - x3, x3) + x2*D(x1, x2 + x3)*D(-x2 - x3, x2) - x3*D(x1, x3)*D(-x1 - x2 - x3, x2) + x3*D(x1, x2 + x3)*D(-x2 - x3, x2)) = 0
+
+[TRIPLE] colour ((1, 6), (2, 4), (3, 5))
+  raw:  -x1*FD(x3, -x1 - x3)*FD(-x1 - x2 - x3, x1 + x3) + x1*FD(x3, x1 + x2)*FD(-x1 - x2, x2) - x1*FD(-x1 - x2, x1)*FD(-x1 - x2 - x3, x1 + x2) - x2*FD(x3, x2)*FD(-x1 - x2 - x3, x2 + x3) + x2*FD(x3, x1 + x2)*FD(-x1 - x2, x2) - x2*FD(-x1 - x2, x1)*FD(-x1 - x2 - x3, x1 + x2) - x3*FD(x3, x2)*FD(-x1 - x2 - x3, x2 + x3) - x3*FD(x3, -x1 - x3)*FD(-x1 - x2 - x3, x1 + x3) = 0
+  norm: k2**2*(x1*D(x3, x1)*D(-x1 - x2 - x3, x2) - x1*D(x3, x1 + x2)*D(-x1 - x2, x1) + x2*D(x3, x2)*D(-x1 - x2 - x3, x1) - x2*D(x3, x1 + x2)*D(-x1 - x2, x1) + x3*D(x3, x1)*D(-x1 - x2 - x3, x2) + x3*D(x3, x2)*D(-x1 - x2 - x3, x1) - x3*D(x3, x1 + x2)*D(-x1 - x2, x1) - x3*D(-x1 - x2, x1)*D(-x1 - x2 - x3, x3)) = 0
+
+[TRIPLE] colour ((1, 6), (2, 5), (3, 4))
+  raw:  -x1*FD(x2, -x1 - x2)*FD(-x1 - x2 - x3, x1 + x2) + x1*FD(x2, x1 + x3)*FD(-x1 - x3, x3) - x1*FD(-x1 - x3, x1)*FD(-x1 - x2 - x3, x1 + x3) - x2*FD(x2, -x1 - x2)*FD(-x1 - x2 - x3, x1 + x2) - x2*FD(x2, -x2 - x3)*FD(-x1 - x2 - x3, x2 + x3) + x3*FD(x2, x1 + x3)*FD(-x1 - x3, x3) - x3*FD(x2, -x2 - x3)*FD(-x1 - x2 - x3, x2 + x3) - x3*FD(-x1 - x3, x1)*FD(-x1 - x2 - x3, x1 + x3) = 0
+  norm: k2**2*(x1*D(x2, x1)*D(-x1 - x2 - x3, x3) - x1*D(x2, x1 + x3)*D(-x1 - x3, x1) + x2*D(x2, x1)*D(-x1 - x2 - x3, x3) + x2*D(x2, x3)*D(-x1 - x2 - x3, x1) - x2*D(x2, x1 + x3)*D(-x1 - x3, x1) - x2*D(-x1 - x3, x1)*D(-x1 - x2 - x3, x2) + x3*D(x2, x3)*D(-x1 - x2 - x3, x1) - x3*D(x2, x1 + x3)*D(-x1 - x3, x1)) = 0
+
+# 40 nonzero safe mixed/triple equations
