@@ -1,0 +1,162 @@
+{
+ "4": {
+  "N": 4,
+  "inputs": 3,
+  "codes": 1,
+  "cases": 32,
+  "beat": 0,
+  "tie": 32,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": -1.0,
+  "best_below_1_at": {
+   "code": 0,
+   "output": 0,
+   "twist_mask": -1
+  }
+ },
+ "6": {
+  "N": 6,
+  "inputs": 5,
+  "codes": 2,
+  "cases": 384,
+  "beat": 0,
+  "tie": 204,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.38461538461538464,
+  "best_below_1_at": {
+   "code": 1,
+   "output": 0,
+   "twist_mask": 3
+  }
+ },
+ "8": {
+  "N": 8,
+  "inputs": 7,
+  "codes": 3,
+  "cases": 3072,
+  "beat": 0,
+  "tie": 1328,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.8064516129032258,
+  "best_below_1_at": {
+   "code": 2,
+   "output": 0,
+   "twist_mask": 7
+  }
+ },
+ "10": {
+  "N": 10,
+  "inputs": 9,
+  "codes": 5,
+  "cases": 25600,
+  "beat": 0,
+  "tie": 8404,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.8064516129032258,
+  "best_below_1_at": {
+   "code": 2,
+   "output": 0,
+   "twist_mask": 7
+  }
+ },
+ "12": {
+  "N": 12,
+  "inputs": 11,
+  "codes": 10,
+  "cases": 245760,
+  "beat": 0,
+  "tie": 55632,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.9246861924686193,
+  "best_below_1_at": {
+   "code": 7,
+   "output": 0,
+   "twist_mask": 255
+  }
+ },
+ "14": {
+  "N": 14,
+  "inputs": 13,
+  "codes": 21,
+  "cases": 2408448,
+  "beat": 0,
+  "tie": 389468,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.9246861924686193,
+  "best_below_1_at": {
+   "code": 11,
+   "output": 3,
+   "twist_mask": 70
+  }
+ },
+ "16": {
+  "N": 16,
+  "inputs": 15,
+  "codes": 55,
+  "cases": 28835840,
+  "beat": 0,
+  "tie": 2959984,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.9713527851458886,
+  "best_below_1_at": {
+   "code": 28,
+   "output": 1,
+   "twist_mask": 1724
+  }
+ },
+ "18": {
+  "N": 18,
+  "inputs": 17,
+  "codes": 245,
+  "cases": 578027520,
+  "beat": 0,
+  "tie": 26607112,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.9713527851458886,
+  "best_below_1_at": {
+   "code": 218,
+   "output": 1,
+   "twist_mask": 1724
+  }
+ },
+ "20": {
+  "N": 20,
+  "inputs": 19,
+  "codes": 3427,
+  "cases": 35934699520,
+  "beat": 0,
+  "tie": 365752096,
+  "nonpos": 0,
+  "max_ratio": 1.0,
+  "best_below_1": 0.9891992799519967,
+  "best_below_1_at": {
+   "code": 3417,
+   "output": 2,
+   "twist_mask": 162734
+  }
+ },
+ "22e": {
+  "N": 22,
+  "inputs": 21,
+  "codes": 723,
+  "cases": 33357299712,
+  "beat": 0,
+  "tie": 0,
+  "nonpos": 0,
+  "max_ratio": 0.6954314720812182,
+  "best_below_1": 0.6954314720812182,
+  "best_below_1_at": {
+   "code": 237,
+   "output": 13,
+   "twist_mask": 131072
+  }
+ }
+}

@@ -1,0 +1,125 @@
+Official checker (tests/check.py of the gated Hugging Face package OpenPhysics-Bench/openphysics-bench,
+p1-magic-distillation-v2): NOT RUN. Every file of the package returned HTTP 401 without an access token.
+
+Published verdict of the official checker on this exact submission/protocol.json (same five-qubit control),
+as published in the materials of issue #270 (problem-6/check_output.txt; checker SHA-256
+78667b985896e5d331cac9178c6f6a975b08a179de2130993ead67383bb8b909 per that README). Quoted, not re-run:
+  {"valid": true, "level": "A", "milestone": "L1", "score": -0.6547, "message": "n=5: r_out > r and P_succ > 0 certified exactly on r in [6547/10000, 1); output orientation (-1, 1, 1); r0 = 6547/10000 = 0.65470000; sqrt(3/7) - r0 = -4.633e-05"}
+
+Our exact re-implementation of the acceptance test (code/cert.py: SymPy rational arithmetic; it certifies
+r_out(r) > r and P_succ > 0 for every r in [r0, 1) for one fixed output orientation):
+
+$ python code/cert.py submission/protocol.json
+{
+ "n": 5,
+ "r0": "6547/10000",
+ "valid": true,
+ "cert": {
+  "orientation": [
+   -1,
+   1,
+   1
+  ],
+  "valid": true,
+  "k": 1,
+  "G_factored": "-3*t*(3*t**2 - 1)*(7*t**2 - 1)",
+  "W_I": "15*t**4 + 1",
+  "roots_H_in_[t0,1/sqrt3]": [],
+  "roots_WI_in_[t0,1/sqrt3]": [],
+  "G(tp)>0": true,
+  "tp": "383793646556989428606554552071078479318388184557424236625225/803469022129495137770981046170581301261101496891396417650688"
+ }
+}
+
+Negative control, r0 = 0.6546 < sqrt(3/7) (must be rejected):
+$ python code/cert.py code/five_bad.json
+{
+ "n": 5,
+ "r0": "3273/5000",
+ "valid": false,
+ "tried": [
+  {
+   "orientation": [
+    1,
+    1,
+    1
+   ],
+   "valid": false,
+   "reason": "r_out(1) != 1"
+  },
+  {
+   "orientation": [
+    1,
+    1,
+    -1
+   ],
+   "valid": false,
+   "reason": "r_out(1) != 1"
+  },
+  {
+   "orientation": [
+    1,
+    -1,
+    1
+   ],
+   "valid": false,
+   "reason": "r_out(1) != 1"
+  },
+  {
+   "orientation": [
+    1,
+    -1,
+    -1
+   ],
+   "valid": false,
+   "reason": "r_out(1) != 1"
+  },
+  {
+   "orientation": [
+    -1,
+    1,
+    1
+   ],
+   "valid": false,
+   "k": 1,
+   "G_factored": "-3*t*(3*t**2 - 1)*(7*t**2 - 1)",
+   "W_I": "15*t**4 + 1",
+   "roots_H_in_[t0,1/sqrt3]": [
+    [
+     "48/127",
+     "175/463"
+    ]
+   ],
+   "roots_WI_in_[t0,1/sqrt3]": [],
+   "G(tp)>0": true,
+   "tp": "767540904808357658273288404975894665957823279348176880304705/1606938044258990275541962092341162602522202993782792835301376"
+  },
+  {
+   "orientation": [
+    -1,
+    1,
+    -1
+   ],
+   "valid": false,
+   "reason": "r_out(1) != 1"
+  },
+  {
+   "orientation": [
+    -1,
+    -1,
+    1
+   ],
+   "valid": false,
+   "reason": "r_out(1) != 1"
+  },
+  {
+   "orientation": [
+    -1,
+    -1,
+    -1
+   ],
+   "valid": false,
+   "reason": "r_out(1) != 1"
+  }
+ ]
+}

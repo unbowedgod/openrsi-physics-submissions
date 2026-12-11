@@ -1,0 +1,10 @@
+full 4 {'codes': 1, 'cases': 32, 'beat': 0, 'tie': 32, 'nonpos': 0} 0s
+full 6 {'codes': 2, 'cases': 384, 'beat': 0, 'tie': 204, 'nonpos': 0} 0s
+full 8 {'codes': 3, 'cases': 3072, 'beat': 0, 'tie': 1328, 'nonpos': 0} 0s
+full 10 {'codes': 5, 'cases': 25600, 'beat': 0, 'tie': 8404, 'nonpos': 0} 1s
+full 12 {'codes': 10, 'cases': 245760, 'beat': 0, 'tie': 55632, 'nonpos': 0} 21s
+sampled 14 {'triples': 480, 'all_equal_to_WHT_pipeline': True} 22s
+sampled 16 {'triples': 480, 'all_equal_to_WHT_pipeline': True} 23s
+sampled 18 {'triples': 320, 'all_equal_to_WHT_pipeline': True} 28s
+sampled 20 {'triples': 240, 'all_equal_to_WHT_pipeline': True} 47s
+R3 replay OK

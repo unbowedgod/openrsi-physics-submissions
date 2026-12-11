@@ -1,0 +1,5 @@
+gen_evaluate vs choi_polys max err 1.3322676295501878e-15
+
+real	0m49.317s
+user	0m0.046s
+sys	0m0.046s

@@ -1,0 +1,5 @@
+{"code": 0, "N": 10, "beat": 0, "tie": 5120, "nonpos": 0, "max_ratio": 1.0, "max_ratio_output": 0, "max_ratio_twist": 0, "best_below_1": -1.0, "below_output": 0, "below_twist": -1}
+{"code": 1, "N": 10, "beat": 0, "tie": 2240, "nonpos": 0, "max_ratio": 1.0, "max_ratio_output": 0, "max_ratio_twist": 0, "best_below_1": 0.38461538461538464, "below_output": 0, "below_twist": 3}
+{"code": 2, "N": 10, "beat": 0, "tie": 1024, "nonpos": 0, "max_ratio": 1.0, "max_ratio_output": 8, "max_ratio_twist": 0, "best_below_1": 0.8064516129032258, "below_output": 0, "below_twist": 7}
+{"code": 3, "N": 10, "beat": 0, "tie": 0, "nonpos": 0, "max_ratio": 0.7454545454545455, "max_ratio_output": 0, "max_ratio_twist": 6, "best_below_1": 0.7454545454545455, "below_output": 0, "below_twist": 6}
+{"code": 4, "N": 10, "beat": 0, "tie": 20, "nonpos": 0, "max_ratio": 1.0, "max_ratio_output": 0, "max_ratio_twist": 15, "best_below_1": 0.7391304347826086, "below_output": 0, "below_twist": 48}

@@ -1,0 +1,3 @@
+{"code": 0, "N": 8, "beat": 0, "tie": 1024, "nonpos": 0, "max_ratio": 1.0, "max_ratio_output": 0, "max_ratio_twist": 0, "best_below_1": -1.0, "below_output": 0, "below_twist": -1}
+{"code": 1, "N": 8, "beat": 0, "tie": 304, "nonpos": 0, "max_ratio": 1.0, "max_ratio_output": 0, "max_ratio_twist": 0, "best_below_1": 0.38461538461538464, "below_output": 0, "below_twist": 3}
+{"code": 2, "N": 8, "beat": 0, "tie": 0, "nonpos": 0, "max_ratio": 0.8064516129032258, "max_ratio_output": 0, "max_ratio_twist": 7, "best_below_1": 0.8064516129032258, "below_output": 0, "below_twist": 7}

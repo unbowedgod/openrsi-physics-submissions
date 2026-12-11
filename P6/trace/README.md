@@ -1,0 +1,2 @@
+Redacted Claude Code trajectory of the multi-agent run that produced this package (1 session files: solver, referee and edit sessions and their sub-agents, in order).
+Kept: user and assistant text, tool calls and tool outputs (long outputs truncated). Removed: system prompts, tool and skill lists, project and memory instructions, MCP instructions, thinking, and personal data (home paths, user and machine names, e-mail addresses, tokens); events that mention unrelated private projects were dropped.

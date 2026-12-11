@@ -1,0 +1,12 @@
+4.magma slice 0/1 codes 1 elements checked 16 codes violating 0 [] 0s
+6.magma slice 0/1 codes 2 elements checked 128 codes violating 0 [] 0s
+8.magma slice 0/1 codes 3 elements checked 768 codes violating 0 [] 0s
+10.magma slice 0/1 codes 5 elements checked 5120 codes violating 0 [] 0s
+12.magma slice 0/1 codes 10 elements checked 40960 codes violating 0 [] 0s
+14.magma slice 0/1 codes 21 elements checked 344064 codes violating 0 [] 0s
+16.magma slice 0/1 codes 55 elements checked 3604480 codes violating 0 [] 0s
+18.magma slice 0/1 codes 245 elements checked 64225280 codes violating 0 [] 7s
+20.magma slice 0/2 codes 1714 elements checked 1797259264 codes violating 0 [] 357s
+20.magma slice 1/2 codes 1713 elements checked 1796210688 codes violating 0 [] 356s
+22e.magma slice 0/2 codes 362 elements checked 1518338048 codes violating 0 [] 322s
+22e.magma slice 1/2 codes 361 elements checked 1514143744 codes violating 0 [] 317s
