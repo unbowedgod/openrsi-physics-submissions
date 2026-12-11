@@ -2,6 +2,8 @@
 
 **Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/531
 
+**Checker-format witness (`submission/`).** On #531 the official checker rejected the 1.56 MB file only for size: "Expected a regular JSON file no larger than 65536 bytes." `submission/shells.json` is now a 2,600-shell witness of 65,396 bytes, built the same way. It certifies **Λ₂/A₃ ≥ 1.7013636775387620** (Arb radius 4.2×10⁻³²; independent interval [1.7013636775101819, 1.7013636775388417]). That is **+9.72×10⁻⁷ over the PC-1610 record #201**, but 1.75×10⁻⁷ below #139. The 65,536-shell certificate described next is in `certificate_65536/`. It is too large for the checker and is offered for review on its own exact verification.
+
 For N = 2 and the antipodal (strictly correlated) coupling, a 65,536-shell radial witness built from a stationary profile gives a rigorously certified trial ratio
 
 $$B(\rho)=\frac{D(\rho)/2-W(\rho)}{A_3\int\rho^{4/3}}\in[1.70136385428245760396\pm3.5\times10^{-33}],\qquad A_3=\tfrac34(3/\pi)^{1/3},$$
@@ -15,12 +17,14 @@ so **Λ₂/A₃ ≥ 1.7013638542824576** (Λ₂ ≥ 1.2565571893858), with Arb e
 | #196, B. Chen, 1024 shells (PC-1610 checker) | 1.7013605406392474 | −3.31×10⁻⁶ |
 | #201, D. Titov, 1024 shells (PC-1610 checker; PC-1610 tracker record) | 1.70136270526712 | −1.15×10⁻⁶ |
 | `alt_1024/` fallback, this package, 1024 shells (Arb) | 1.70136271524719 | **−1.14×10⁻⁶** |
+| `submission/`, this package, 2,600 shells, checker format (Arb) | 1.7013636775387620 | **−1.75×10⁻⁷** |
 | #139, B. Irwin, N = 2 cell (Problem 35 checker) | 1.70136385233406 | 0 |
-| `submission/`, this package, 65,536 shells (Arb) | 1.7013638542824576 | **+1.95×10⁻⁹** |
+| `certificate_65536/`, this package, 65,536 shells (Arb) | 1.7013638542824576 | **+1.95×10⁻⁹** |
 
 * The gain over the best public certified value (#139) is **+1.95×10⁻⁹** (+1.44×10⁻⁹ in Λ₂).
 * The **+1.149×10⁻⁶** holds only relative to the PC-1610 tracker record #201 (1.70136270526712).
 * The 1024-shell fallback is 1.14×10⁻⁶ **below** #139. It is an improvement only over #201 and should be labelled that way.
+* The 2,600-shell checker-format witness is 1.75×10⁻⁷ **below** #139. It improves the PC-1610 record #201 by +9.72×10⁻⁷ and should be labelled that way.
 * #139 and this witness both sit at the radial-antipodal ceiling (≈ 1.7013638545 by Richardson extrapolation). This radial construction now looks saturated at the 10⁻⁹ level.
 
 Credit: #196 (B. Chen) set the shell format and gave the first checker-accepted witness. #201 (D. Titov) gave the stationary-profile construction and shell monitor that this work extends. #139 (B. Irwin) gave the N = 2 quantile witness, the best public value before this one.
@@ -50,17 +54,10 @@ Why more shells: at a stationary profile the first-order changes of H, W and J c
 | `code/r2_check.py` (B): float64, radial coordinate, full range ½∫dN/(r+f(r)) | 1.701363854282465 |
 | Same certifier on the checker-accepted files of #201 / #196 | 1.70136271289260 / 1.70136054312358, both inside their official checker intervals |
 | Literature: uniform ball / ρ∝(1−r) (SVG 2016 Table I: 1.498 / 1.638) | 1.49847 / 1.63783 |
-| Clean replay: regenerate `submission/shells.json` from `build.py` | byte-identical |
+| Clean replay: regenerate `certificate_65536/shells.json` and `submission/shells.json` from `build.py` | both byte-identical |
+| `submission/shells.json` (2,600 shells): `certify.py` / `r2_check.py` (A) | 1.701363677538762030 ± 4.2e-32 / [1.7013636775101819, 1.7013636775388417] |
 
-**Official checker and shell cap.** The PC-001610 verifier on Hugging Face is gated (HTTP 401; the file listing is public), so it was not run and no official verdict is claimed. No public written shell limit exists: the catalog, #196 and #201 state none. The evidence still suggests the official checker caps at 1024 shells:
-
-* Titov's `generate.py` caps the count at 1024 (`choices=range(1,1025)`).
-* His trace shows he knew the continuum value (≈ 1.70136386) and still submitted 1024 shells, giving up ≈ 1.1×10⁻⁶.
-* Chen's `solve.py` also hard-codes 1024 shells.
-
-So the 65,536-shell `submission/shells.json` (1.56 MB) **may be rejected** by the official checker. `alt_1024/shells.json` is the checker-format fallback from the Newton optimum. It is certified at 1.70136271524719464 ± 9e-33 (R2 interval [1.70136271506336, 1.70136271524840]). That is +9.98×10⁻⁹ over #201's recorded score and +2.35×10⁻⁹ over #201's true trial value, but 1.14×10⁻⁶ below #139. It is therefore an improvement over the PC-1610 record #201 only. The official checker's lower endpoint for #201 sat 7.6×10⁻⁹ below that file's true value, so checker acceptance of the 1024 file is plausible but has a thin margin.
-
-**Format and cap.** The format is the same as #196 and #201: a single `submission/shells.json` (both bot verdicts say "checked folder: submission/, 1 files"). Whether the official checker rejects more than 1024 shells is not known; no tracker message or public text states a cap, only Titov's generator limits itself to 1024. If the checker does cap at 1024 shells, the 65,536-shell certificate exceeds that cap and is offered for review on its own exact (Arb) verification, and the 1024-shell fallback would be below #139. The official checker was not run (gated, no token).
+**Official checker and size cap.** The PC-001610 verifier on Hugging Face is gated (HTTP 401), so we could not run it ourselves. The intake ran it on #531 (attempt 1). It rejected the 65,536-shell file (1.56 MB) with "Expected a regular JSON file no larger than 65536 bytes". This is a file-size cap. No shell-count cap has been reported. At about 25 bytes per shell, the largest monitor-placed witness under the cap has about 2,600 shells, so `submission/` now holds K = 2,600 (65,396 bytes). The 65,536-shell file is kept in `certificate_65536/`. `alt_1024/shells.json` is the earlier 1024-shell Newton optimum. It certifies at 1.70136271524719464 ± 9e-33, which is +9.98×10⁻⁹ over #201's recorded score and 1.14×10⁻⁶ below #139. The 2,600-shell file supersedes it as the checker witness.
 
 ## Referee
 
@@ -76,9 +73,12 @@ An adversarial referee ([referee_report.md](referee_report.md)) returned **GAP F
 Python 3.11, NumPy 2.4, mpmath 1.3, python-flint 0.9 (autograd and SciPy only for the 1024-shell optimizer). Run from the package root:
 
 ```sh
-python -I code/build.py 65536 1e-3 262144 regen.json && cmp regen.json submission/shells.json
+python -I code/build.py 2600 1e-3 262144 regen.json && cmp regen.json submission/shells.json
 python -I code/certify.py submission/shells.json 128
-python -I code/r2_check.py submission/shells.json 1
+python -I code/r2_check.py submission/shells.json 64
+python -I code/build.py 65536 1e-3 262144 regen.json && cmp regen.json certificate_65536/shells.json
+python -I code/certify.py certificate_65536/shells.json 128
+python -I code/r2_check.py certificate_65536/shells.json 1
 python -I code/certify.py alt_1024/shells.json 128
 python -I code/r2_check.py alt_1024/shells.json 64
 ```

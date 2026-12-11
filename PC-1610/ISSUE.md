@@ -1,4 +1,4 @@
-TITLE: [PC-1610] Solution: Certified Lambda_2/A_3 >= 1.7013638542824576 from a 65,536-shell radial witness (a thin gain: +1.95e-9 over #139, +1.149e-6 over #201)
+TITLE: [PC-1610] Solution: Certified Lambda_2/A_3 >= 1.70136367753876 from a 2,600-shell checker-format witness (+9.7e-7 over #201), plus a 65,536-shell certificate at 1.7013638542824576
 
 ### Problem
 
@@ -6,7 +6,9 @@ PC-1610 Exact values of fixed-particle-number Coulomb Lieb-Oxford constants for 
 
 ### Result
 
-A 65,536-shell radial witness (integer 1e-12 ticks, outer radius 1, mass 2) with the antipodal coupling has trial ratio B = (D/2 - W)/(A_3 int rho^(4/3)) = 1.70136385428245760396 +- 3.5e-33 (Arb), so Lambda_2/A_3 >= 1.7013638542824576 (Lambda_2 >= 1.2565571893858). The gain is thin. Over the best public certified value, the N = 2 cell of #139 (B. Irwin, bench Problem 35, same constant; official checker: C(2) >= 1.256557187946811, i.e. Lambda_2/A_3 >= 1.70136385233406), it is only +1.95e-9 (+1.44e-9 in Lambda_2). The +1.149e-6 holds only against the PC-1610 tracker record #201 (1.70136270526712); #196 (1.7013605406392474) is lower still. Our 1024-shell fallback (1.70136271524719) is below #139 and improves on #201 only. #139 and this witness both sit at the radial-antipodal ceiling (about 1.7013638545).
+Checker-format witness (submission/shells.json, revised after the attempt-1 size verdict): 2,600 shells, 65,396 bytes, integer 1e-12 ticks, outer radius 1, mass 2, antipodal coupling. Its trial ratio B = (D/2 - W)/(A_3 int rho^(4/3)) is 1.701363677538762030 +- 4.2e-32 (Arb), so Lambda_2/A_3 >= 1.7013636775387620. That is +9.72e-7 over the PC-1610 tracker record #201 (1.70136270526712), but 1.75e-7 below the N = 2 cell of #139 (B. Irwin, bench Problem 35, same constant, Lambda_2/A_3 >= 1.70136385233406).
+
+Separate certificate (certificate_65536/shells.json, 1.56 MB, above the checker's 65,536-byte cap): 65,536 shells built the same way give B = 1.70136385428245760396 +- 3.5e-33 (Arb), i.e. Lambda_2/A_3 >= 1.7013638542824576 (Lambda_2 >= 1.2565571893858). This is only +1.95e-9 over #139 and is offered for review on its own exact verification, not the official checker. #139 and this certificate both sit at the radial-antipodal ceiling (about 1.7013638545).
 
 ### Claim
 
@@ -14,7 +16,7 @@ improvement of the published record
 
 ### Checker verdict
 
-Official checker not run (the PC-001610 verifier is gated, HTTP 401, no token). No official verdict is claimed. Our own certifier (python-flint Arb) and an independent mpmath-interval implementation reproduce the official checker enclosures of #196 and #201 on their deposited files; on our file they give B in [1.7013638540984, 1.7013638542825]. Format as in #196 and #201: single submission/shells.json. The official checker may cap the shell count at 1024 (the evidence is only that #201's generator limits itself to 1024; no public text states a cap). If it does, this 65,536-shell certificate exceeds the cap and is offered for review on its own exact verification.
+Attempt 1 (official checker, run by the intake): the 65,536-shell file was rejected only for size ("Expected a regular JSON file no larger than 65536 bytes"). submission/ now holds the 2,600-shell file (65,396 bytes), and /recheck has been requested. The official verdict on it is pending; we have no token for the gated verifier. Our own certifier (python-flint Arb) gives B = 1.701363677538762030 +- 4.2e-32 on it. An independent mpmath-interval implementation gives [1.7013636775101819, 1.7013636775388417]. Both implementations reproduce the official enclosures of #196 and #201 on their deposited files. Format as in #196 and #201: a single submission/shells.json.
 
 ### Materials
 
@@ -44,11 +46,11 @@ Danilo Hernandez | Independent researcher | | unbowedgod | lead, with AI assista
 
 ### Notes
 
-- Honest scale: the improvement is at the 1e-9 level over the best public certified value (#139). Both witnesses are at the radial-antipodal ceiling (about 1.7013638545 by Richardson extrapolation over 1024-16384 shells); this radial class looks saturated. The unrestricted Lambda_2 remains open.
+- Honest scale: the checker-format witness improves the PC-1610 record (#201) but is below #139. Only the 65,536-shell certificate beats #139, and only by 1.95e-9. #139 and that certificate are at the radial-antipodal ceiling (about 1.7013638545 by Richardson extrapolation over 1024-16384 shells); this radial class looks saturated. The unrestricted Lambda_2 remains open.
 - Validity does not need an optimal coupling: the antipodal map is an involution pushing rho/2 to itself, so W bounds W_2(rho) from above and B is a valid lower bound for Lambda_2/A_3.
 - Method: the density solves the radial Euler-Lagrange equation rho^(1/3)(r) ~ int_r^1 [N/s^2 - 1/(s+f(s))^2] ds; the 65,536 shells use #201's knot monitor (r y |y'|)^(2/3). 1024 shells are saturated: a full Newton optimization of 1024 radii and masses peaks at 1.70136271524719, only 2.4e-9 above #201's true trial value, so more shells are needed to go further.
-- Rigor: H exact rationals, J Arb cube roots, W integrated piecewise with acb.integral (holomorphy checked). The independent check (mpmath iv, trapezoid with rigorous remainder; plus a float cross-check) agrees. Regenerating submission/shells.json from code/build.py is byte-identical.
-- 1024-shell fallback in alt_1024/: +9.98e-9 over #201's recorded score, 1.14e-6 below #139; label it an improvement over #201 only.
+- Rigor: H exact rationals, J Arb cube roots, W integrated piecewise with acb.integral (holomorphy checked). The independent check (mpmath iv, trapezoid with rigorous remainder; plus a float cross-check) agrees. Regenerating certificate_65536/shells.json from code/build.py is byte-identical.
+- Shell count vs size cap: the 2,600-shell witness is the largest monitor-placed file under the 65,536-byte cap. The earlier 1024-shell Newton optimum (alt_1024/, +9.98e-9 over #201, 1.14e-6 below #139) is superseded. Regenerating submission/shells.json from code/build.py (K = 2600) is byte-identical.
 - An adversarial Claude Code referee found the first framing wrong (#139 omitted); fixed here (referee_report.md in the materials). #139 itself carries needs-changes about source-cutoff history, not about its numbers.
 - Credit: #196 (B. Chen) shell format and first accepted witness; #201 (D. Titov) stationary-profile construction and shell monitor; #139 (B. Irwin) N = 2 quantile witness.
 

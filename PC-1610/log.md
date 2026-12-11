@@ -126,3 +126,7 @@ Trajectory export (required by join.txt for record improvements) still has to be
   tests/verifier/check.py on submission/ and alt_1024/ before posting.
 - Wording: "stationary density" → "a witness built from a stationary profile". README.md, issue_draft.md
   updated (#139 cited, both gains stated, credits for #139/#196/#201, referee section). SHA256SUMS regenerated.
+
+## 2026-12-11: checker size cap (#531)
+
+On #531, attempt 1, the official checker rejected the 65,536-shell file: "Expected a regular JSON file no larger than 65536 bytes." This is a file-size cap, and no shell-count cap was reported. With `code/build.py` the sizes were K = 2600 → 65,396 bytes, 2700 → 67,630 and 2750 → 68,654, so K = 2600 is the largest monitor-placed file under the cap. Certified B = 1.701363677538762030 ± 4.2e-32 (Arb). The independent interval is [1.7013636775101819, 1.7013636775388417]. That is +9.72e-7 over #201 and −1.75e-7 vs #139. `submission/` now holds K = 2600, and the 65,536-shell file moved to `certificate_65536/`. The issue was edited and `/recheck` requested.
