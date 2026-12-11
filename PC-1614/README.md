@@ -1,5 +1,7 @@
 # PC-1614: BCC is a certified strict local minimiser in the two-point class, and in every m-point class for m ≤ 36
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/526
+
 **Problem.** PC-1614 (posed in Muratov–Novaga, arXiv:2610.29732, Sec. 7): does the unit-density body-centred cubic
 lattice minimise the neutral periodic Coulomb (jellium) energy per charge over all periodic configurations made of
 m translates of a lattice L of covolume m, first for m = 2 (which contains HCP), then for each finite m?
