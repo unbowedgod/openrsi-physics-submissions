@@ -1,5 +1,7 @@
 # PC-4385: all-order master identities for the mixed and triple-trace sectors
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/521
+
 **Result.** We applied the collinear-limit scalar-parity projection of arXiv:2610.02124 to each SO(N) colour structure
 of the six-gluon amplitude of N=4 Yang-Mills coupled to N=4 supergravity. This gives two closed functional master
 identities, one for the mixed tr(T^2)tr(T^4) sector and one for the triple-trace tr(T^2)^3 sector:
