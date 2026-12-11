@@ -1,0 +1,3 @@
+delta = [0.00500000 +/- 1e-13], mu = [0.108474173636 +/- 1e-17], explicit radius 9.0
+H: M3 <= 1079.6152;  3 mu / M3 = [0.00030142455 +/- 3.65e-12];  certified neighbourhood radius r* = min(delta, 3mu/M3) = [0.000301425 +/- 4.47e-10]
+N1: M3 <= 1099.0016;  3 mu / M3 = [0.00029610742 +/- 1.12e-12];  certified neighbourhood radius r* = min(delta, 3mu/M3) = [0.000296107 +/- 4.19e-10]

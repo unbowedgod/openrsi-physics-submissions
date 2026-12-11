@@ -1,0 +1,21 @@
+500 local minimisations; min excess over BCC = -4.441e-16; number with excess < 1e-12: 90; with excess < 0 beyond float noise (-1e-12): 0
+lowest distinct levels (excess, count):
+  -4.440892e-16  x90
+   6.690402e-09  x1
+   2.326990e-08  x1
+   7.603767e-08  x1
+   3.012202e-07  x1
+   7.773046e-07  x1
+   9.971569e-07  x1
+   1.887897e-06  x1
+   2.009611e-06  x1
+   2.854742e-06  x1
+   5.407770e-06  x1
+   2.937418e-05  x1
+  BCC (|dE| < 1e-12)                       90
+  1e-12..1e-5 (stopped near BCC)           10
+  1e-5..1.7e-4                             7
+  1.7e-4..1.9e-4 (FCC = 1.79384e-4)        90
+  1.9e-4..1e-3 (HCP-like etc.)             80
+  1e-3..1e-2                               83
+  >= 1e-2 or failed                        140

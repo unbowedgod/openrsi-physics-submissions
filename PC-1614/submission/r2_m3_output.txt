@@ -1,0 +1,17 @@
+E0 = -2.888461503053940127202739
+row 0 done
+row 1 done
+row 2 done
+row 3 done
+row 4 done
+row 5 done
+row 6 done
+row 7 done
+row 8 done
+row 9 done
+row 10 done
+max |H_uu(FD) - predicted Bloch form| = 7.8693e-14
+max |H_tu(FD)| = 1.1833e-14
+strain block eigenvalues: ['0.1579017883854', '0.1579017883854', '1.1784928091', '1.1784928091', '1.1784928091']
+H_uu eigenvalues (FD): ['0.6413986655487', '0.6413986655487', '1.509729472093', '1.924195996646', '1.924195996646', '4.52918841628']
+D(k0) eigenvalues: ['2.886293994969', '2.886293994969', '6.793782624421']

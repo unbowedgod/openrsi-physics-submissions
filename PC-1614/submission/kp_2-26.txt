@@ -1,0 +1,5 @@
+M=26: 3450 O_h-classes of k in union_(2<=m<=M) (1/m)Lambda^* \ Lambda^*  (enumeration 0.1s)
+R_cut=5.0, prec=128, real terms=530, entry error bound=7.98e-26
+all 3450 classes certified positive definite: True  (668.3s)
+smallest eigenvalue: 0.0028942314 at k_int=('1/52', '1/52', '0') (m=26)
+smallest eigenvalue/|k|^2: 0.6887680694 at k_int=('1/4', '1/4', '0') (m=2)
