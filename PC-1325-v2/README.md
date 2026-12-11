@@ -1,5 +1,7 @@
 # PC-1325 (v2): a stronger certified lower bound on the 3D spherical-window variance coefficient
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/518
+
 **Result.** Every stationary point process in R^3 of unit intensity with finite second moments of local counts and
 finite radius-averaged spherical-window variance coefficient B satisfies
 
