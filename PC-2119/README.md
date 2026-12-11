@@ -1,5 +1,7 @@
 # PC-2119: EB Pauli channels vs. stabilizer dephasings (partial result)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/525
+
 **Problem.** Conjecture 4 of Kitzinger, Eisert and Kunjwal ([arXiv:2611.34872](https://arxiv.org/abs/2611.34872)) asks whether every entanglement-breaking (EB) n-qubit Pauli channel maps all states into the stabilizer polytope STAB_n.
 
 **Claim: partial result.** Conjecture 4 for n ≥ 3 is **not** proved here.

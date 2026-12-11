@@ -1,5 +1,7 @@
 # Problem 25 · Tammes N = 400: a better 400-point spherical code (local refinement)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/535
+
 **Result.** A 400-point code on the unit sphere in R³ whose largest pairwise cosine is
 
     0.98288264234476042590…   (minimal angle 0.18529120749283749 rad = 10.6164041702° )

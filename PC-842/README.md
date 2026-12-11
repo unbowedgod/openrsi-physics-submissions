@@ -1,5 +1,7 @@
 # PC-842 · Kagome bond percolation: p_c < 0.525475 from a two-cell substitution block
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/528
+
 **Result.** For independent bond percolation on the kagome lattice, **p_c < 21019/40000 = 0.525475**. The proof is
 computer-assisted and every finite inequality is checked in exact integer arithmetic. It improves the tracker's
 A-graded upper bound 0.525533999 (Nápoles-Duarte, Physics Commons #221) by 5.9e-5. That is about 5% of the remaining

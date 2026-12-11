@@ -1,5 +1,7 @@
 # Problem 33 · Computer-assisted KAM stability proof for the Moth I three-body orbit
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/523
+
 **Result.** Three equal masses (G = m = 1) move in the plane with zero angular momentum. Take the energy level E = 3(vx² + vy²) − 5/2 ≈ −1.38228143871762494, with (vx, vy) the Moth I initial velocities of Hristov, Hristova and Tanikawa (catalogue entry #2). The reduced four-dimensional return map on the syzygy section q3 = 0, dq3/dt > 0 has a fixed point within 2⁻⁹⁶ ≈ 1.3·10⁻²⁹ of z₁ = (q1, q2, p1, p2) = (2, 1, −vx, 2vx). It is the unique solution of the 16-segment multiple-shooting system in the product of the 2⁻⁹⁶ boxes. This fixed point is a collision-free periodic orbit (certified: Re s > 0 on every a-priori box; the minimum pairwise distance is ≈ 0.07947, a numerical value, not certified) with syzygy word **2132123123123213**. The word is primitive, so its root is not a power of the figure-eight's 123. The period is T ∈ [14.894305175042123723 ± 3.4·10⁻¹⁹]. At this fixed point the return map satisfies the task's KAM criterion, all four parts proved with Arb ball arithmetic:
 
 | Condition | Certified enclosure |

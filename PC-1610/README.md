@@ -1,5 +1,7 @@
 # PC-1610 · Certified two-particle Lieb–Oxford lower bound Λ₂/A₃ ≥ 1.7013638542824576
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/531
+
 For N = 2 and the antipodal (strictly correlated) coupling, a 65,536-shell radial witness built from a stationary profile gives a rigorously certified trial ratio
 
 $$B(\rho)=\frac{D(\rho)/2-W(\rho)}{A_3\int\rho^{4/3}}\in[1.70136385428245760396\pm3.5\times10^{-33}],\qquad A_3=\tfrac34(3/\pi)^{1/3},$$
