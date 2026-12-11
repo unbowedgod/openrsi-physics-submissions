@@ -1,0 +1,47 @@
+== 1. Main certificate: python -I submission/check_exact.py submission/certificate.json
+Python 3.11.15
+{
+ "valid": true,
+ "q": "1403/2500",
+ "lower_bound": 0.5612,
+ "min_domination_margin": "816953481469368904633488713873237933575164602519014173/10801187210079747432344077304134227495221859824218750000000",
+ "min_domination_margin_float": 7.563552650091852e-05,
+ "worst_case": "(0, 'maj', ['bnd', 'str'], [(0, 1), (1, 0), (1, 1)])",
+ "min_cone_slack": 9.56414157444481e-16,
+ "min_cavity_slack": 4.509512295344358e-11,
+ "counts": {
+  "cone_images": 10080,
+  "cavity_images": 6592,
+  "dom_checks": 100884
+ }
+}
+
+== 2. Independent re-certification of the Left-to-Solve kernel at q=0.560235 (cone method): python -I submission/check_exact.py tools/cert_lts.json
+{
+ "valid": true,
+ "q": "112047/200000",
+ "lower_bound": 0.560235,
+ "min_domination_margin": "2647349541877323242777821750848344513714635352448197180407180733989251133354009425438061353128797/18751821135871528131001297888673437687757985597722125750467603211844306172645112580800000000000000000000",
+ "min_domination_margin_float": 1.4117826331081215e-07,
+ "worst_case": "(0, 'maj', ['bnd', 'str'], [(0, 1), (1, 0), (1, 1)])",
+ "min_cone_slack": 1.5009056766371343e-12,
+ "min_cavity_slack": 4.312468423393426e-09,
+ "counts": {
+  "cone_images": 1008,
+  "cavity_images": 1392,
+  "dom_checks": 100884
+ }
+}
+
+== 3. Negative control: same kernel parameters, certificate rebuilt at q=0.5613 (tools/build_cert2.py 0.5613 tools/p5612.json neg.json 15 15); checker must reject:
+AssertionError: ('domination fails', -0.00014786453336612963, (0, 'maj', ['bnd', 'str'], [(1, 1)]))
+
+== 4. R3 rebuild: tools/build_cert2.py 0.5612 tools/p5612.json re.json 15 15 -> sha256
+a09a29505504afd792ce5bcdde42a3b70ea3fc4d387924c11ca38e74dbe2b821
+submission/certificate.json sha256:
+a09a29505504afd792ce5bcdde42a3b70ea3fc4d387924c11ca38e74dbe2b821
+
+== 5. Brute-force cross-check on the real Z^2 exploration (tools/bruteforce.py submission/certificate.json runs seed NMAX [p_sample])
+{"runs": 300, "expansion_checks": 889, "min_domination_margin": 0.0011406754947713704, "min_cavity_gap": 0.04189508429066974}
+{"runs": 300, "expansion_checks": 809, "min_domination_margin": 0.0011406754947713704, "min_cavity_gap": 0.03254921737899491}
+(runs 300 seed 11 NMAX 10; runs 300 seed 12 NMAX 10 p_sample 0.3)
