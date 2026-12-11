@@ -1,0 +1,2 @@
+# t sigma hbar (third t=9 worker)
+9 0.2 0

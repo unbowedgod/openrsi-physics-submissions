@@ -1,0 +1,92 @@
+PC-1199: summary of the certification and of the independent checks.
+No checking program was run: the catalog lists a Lean statement of the full (uniform-in-t) conjecture, and its
+task package (gated Hugging Face dataset) was not accessed. Every number below is read from submission/data.
+
+== 1. Model: E|Tr U^t|^2 of the original chain vs Tr T^L (code/check_duality.py) ==
+t=1 L=3  Tr T^L = 1.164447095201   E|Tr U^t|^2 (J,b) = (+,+) 1.164447095201 (+,-) 1.164447095201 (-,+) 1.164447095201 (-,-) 1.164447095201   max rel dev 1.1e-15
+t=1 L=4  Tr T^L = 1.256749095544   E|Tr U^t|^2 (J,b) = (+,+) 1.256749095544 (+,-) 1.256749095544 (-,+) 1.256749095544 (-,-) 1.256749095544   max rel dev 1.6e-15
+t=1 L=5  Tr T^L = 0.954842644799   E|Tr U^t|^2 (J,b) = (+,+) 0.954842644799 (+,-) 0.954842644799 (-,+) 0.954842644799 (-,-) 0.954842644799   max rel dev 1.6e-15
+t=2 L=3  Tr T^L = 2.210577816585   E|Tr U^t|^2 (J,b) = (+,+) 2.210577816585 (+,-) 2.210577816585 (-,+) 2.210577816585 (-,-) 2.210577816585   max rel dev 2.0e-15
+t=2 L=4  Tr T^L = 2.512828483111   E|Tr U^t|^2 (J,b) = (+,+) 2.512828483111 (+,-) 2.512828483111 (-,+) 2.512828483111 (-,-) 2.512828483111   max rel dev 2.5e-15
+t=2 L=5  Tr T^L = 2.233031107910   E|Tr U^t|^2 (J,b) = (+,+) 2.233031107910 (+,-) 2.233031107910 (-,+) 2.233031107910 (-,-) 2.233031107910   max rel dev 3.0e-15
+t=3 L=3  Tr T^L = 5.096268197448   E|Tr U^t|^2 (J,b) = (+,+) 5.096268197448 (+,-) 5.096268197448 (-,+) 5.096268197448 (-,-) 5.096268197448   max rel dev 3.7e-15
+t=3 L=4  Tr T^L = 6.838998640682   E|Tr U^t|^2 (J,b) = (+,+) 6.838998640682 (+,-) 6.838998640682 (-,+) 6.838998640682 (-,-) 6.838998640682   max rel dev 3.4e-15
+t=3 L=5  Tr T^L = 4.561887540236   E|Tr U^t|^2 (J,b) = (+,+) 4.561887540236 (+,-) 4.561887540236 (-,+) 4.561887540236 (-,-) 4.561887540236   max rel dev 4.1e-15
+t=4 L=3  Tr T^L = 5.631521796193   E|Tr U^t|^2 (J,b) = (+,+) 5.631521796193 (+,-) 5.631521796193 (-,+) 5.631521796193 (-,-) 5.631521796193   max rel dev 3.9e-15
+t=4 L=4  Tr T^L = 11.888150006941   E|Tr U^t|^2 (J,b) = (+,+) 11.888150006941 (+,-) 11.888150006941 (-,+) 11.888150006941 (-,-) 11.888150006941   max rel dev 4.0e-15
+DUALITY CHECK max relative deviation 4.09e-15 -> OK
+
+== 2. Certified grid, t = 1..8 (code/run_grid.py -> data/cert_le8_w*.jsonl) ==
+points: 480, all certified: True
+max interval width 1.04e-04, max eps 9.22e-05
+t=1: 60 points, all certified True, smallest certified lower bound 0.002497 at (sigma, hbar) = (0.05, 0); +-1 counts [(1, 0)]
+t=2: 60 points, all certified True, smallest certified lower bound 0.002497 at (sigma, hbar) = (0.05, 0); +-1 counts [(2, 0)]
+t=3: 60 points, all certified True, smallest certified lower bound 0.002497 at (sigma, hbar) = (0.05, 0); +-1 counts [(5, 0)]
+t=4: 60 points, all certified True, smallest certified lower bound 0.002497 at (sigma, hbar) = (0.05, 0); +-1 counts [(7, 0)]
+t=5: 60 points, all certified True, smallest certified lower bound 0.004752 at (sigma, hbar) = (0.05, 0); +-1 counts [(9, 0)]
+t=6: 60 points, all certified True, smallest certified lower bound 0.002497 at (sigma, hbar) = (0.05, 0); +-1 counts [(13, 2)]
+t=7: 60 points, all certified True, smallest certified lower bound 0.002497 at (sigma, hbar) = (0.05, 0); +-1 counts [(14, 0)]
+t=8: 60 points, all certified True, smallest certified lower bound 0.001577 at (sigma, hbar) = (0.05, 0); +-1 counts [(18, 0)]
+
+== 3. Certified points, t = 9 (data/cert_t9*.jsonl) ==
+t=9 (sigma, hbar) = (0.2, 0): certified True, Delta in [0.071544256, 0.071544259], +-1 counts (18, 0), 2510 s
+t=9 (sigma, hbar) = (0.4, 0): certified True, Delta in [0.215162956, 0.215163687], +-1 counts (18, 0), 2929 s
+t=9 (sigma, hbar) = (0.6, 0): certified True, Delta in [0.241129703, 0.241129727], +-1 counts (18, 0), 2521 s
+t=9 (sigma, hbar) = (0.8, 0): certified True, Delta in [0.237084884, 0.237084916], +-1 counts (18, 0), 1641 s
+t=9 (sigma, hbar) = (0.5, 0.3): certified True, Delta in [0.240984439, 0.240984467], +-1 counts (18, 0), 2043 s
+
+== 4. Strong disorder: bounds for EVERY sigma >= sigma0 and EVERY hbar (data/cert_inf*.jsonl) ==
+sigma0=3 t=1: certified True, Delta in [0.999825, 1.000000], +-1 counts (1, 0), max eps 3.6e-15, max K_perp radius 1.7e-04
+sigma0=3 t=2: certified True, Delta in [0.499857, 0.500143], +-1 counts (2, 0), max eps 6.4e-15, max K_perp radius 1.5e-04
+sigma0=3 t=3: certified True, Delta in [0.499663, 0.500238], +-1 counts (5, 0), max eps 1.3e-14, max K_perp radius 2.2e-04
+sigma0=3 t=4: certified True, Delta in [0.292707, 0.292893], +-1 counts (7, 0), max eps 3.0e-14, max K_perp radius 2.0e-04
+sigma0=3 t=5: certified True, Delta in [0.291905, 0.293764], +-1 counts (9, 0), max eps 3.3e-13, max K_perp radius 6.4e-04
+sigma0=3 t=6: certified True, Delta in [0.216165, 0.216992], +-1 counts (13, 2), max eps 4.5e-13, max K_perp radius 1.2e-03
+sigma0=3 t=7: certified True, Delta in [0.291716, 0.293820], +-1 counts (14, 0), max eps 4.9e-12, max K_perp radius 3.1e-03
+sigma0=3 t=8: certified True, Delta in [0.054565, 0.062945], +-1 counts (18, 0), max eps 1.8e-10, max K_perp radius 8.0e-03
+sigma0=3 t=9: certified False, Delta in [-2.095062, 0.246545], +-1 counts (18, 0), max eps 9.0e-09, max K_perp radius 2.6e-02
+sigma0=4 t=1: certified True, Delta in [1.000000, 1.000000], +-1 counts (1, 0), max eps 3.6e-15, max K_perp radius 1.6e-07
+sigma0=4 t=2: certified True, Delta in [0.500000, 0.500000], +-1 counts (2, 0), max eps 6.4e-15, max K_perp radius 1.3e-07
+sigma0=4 t=3: certified True, Delta in [0.500000, 0.500000], +-1 counts (5, 0), max eps 1.3e-14, max K_perp radius 2.0e-07
+sigma0=4 t=4: certified True, Delta in [0.292893, 0.292893], +-1 counts (7, 0), max eps 3.0e-14, max K_perp radius 1.8e-07
+sigma0=4 t=5: certified True, Delta in [0.292892, 0.292894], +-1 counts (9, 0), max eps 3.3e-13, max K_perp radius 5.9e-07
+sigma0=4 t=6: certified True, Delta in [0.216578, 0.216579], +-1 counts (13, 2), max eps 2.3e-12, max K_perp radius 1.3e-06
+sigma0=4 t=7: certified True, Delta in [0.292892, 0.292894], +-1 counts (14, 0), max eps 2.6e-11, max K_perp radius 3.2e-06
+sigma0=4 t=8: certified True, Delta in [0.058751, 0.058758], +-1 counts (18, 0), max eps 2.4e-10, max K_perp radius 7.3e-06
+sigma0=4 t=9: certified True, Delta in [0.236583, 0.236601], +-1 counts (18, 0), max eps 9.0e-09, max K_perp radius 2.4e-05
+sigma0=4 t=10: certified True, Delta in [0.073219, 0.073230], +-1 counts (22, 2), max eps 1.5e-07, max K_perp radius 7.2e-05
+
+== 5. Unimodular counts vs BKP Table I (arXiv:1805.00931) ==
+t=2: certified [(2, 0)], BKP Table I (2, 0) -> match
+t=3: certified [(5, 0)], BKP Table I (5, 0) -> match
+t=4: certified [(7, 0)], BKP Table I (7, 0) -> match
+t=5: certified [(9, 0)], BKP Table I (9, 0) -> match
+t=6: certified [(13, 2)], BKP Table I (13, 2) -> match
+t=7: certified [(14, 0)], BKP Table I (14, 0) -> match
+t=8: certified [(18, 0)], BKP Table I (18, 0) -> match
+t=9: certified [(18, 0)], BKP Table I (18, 0) -> match
+t=10: certified [(22, 2)], BKP Table I (22, 2) -> match
+
+== 6. R2: independent constructions inside the certified intervals ==
+num_gap.py (translation-only blocks, other conventions), points: 485, inside: 485
+check_full.py (full 4^t matrix, t <= 5), points: 300, inside: 300, +-1 counts equal: 300
+certified points without an R2 record: []
+strong disorder: num_gap at 4 (sigma, hbar) per certificate, records: 72, inside: 72
+
+== 7. R3: clean replay from a fresh copy of the code ==
+grid points replayed: 424, all certified: True, bit-identical to production: 424
+strong-disorder certificates replayed (sigma0 = 4): 9, bit-identical: 9
+
+== 8. Margin of the floating-point rank step (code/rank_margin.py) ==
+t=1 blocks=1 smallest counted singular value 1.414, largest dropped 0
+t=2 blocks=3 smallest counted singular value 1.414, largest dropped 0
+t=3 blocks=3 smallest counted singular value 1.414, largest dropped 0
+t=4 blocks=10 smallest counted singular value 1.414, largest dropped 0
+t=5 blocks=6 smallest counted singular value 2.449, largest dropped 0
+t=6 blocks=21 smallest counted singular value 0.9153, largest dropped 0
+t=7 blocks=15 smallest counted singular value 1.414, largest dropped 0
+t=8 blocks=28 smallest counted singular value 0.9577, largest dropped 0
+t=9 blocks=21 smallest counted singular value 3.742, largest dropped 0
+t=10 blocks=36 smallest counted singular value 0.9826, largest dropped 0
+
+SUMMARY {"duality_ok": true, "grid_points": 480, "grid_all_certified": true, "t9_points": 5, "t9_all_certified": true, "sigma0_4_t": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "sigma0_3_t": [1, 2, 3, 4, 5, 6, 7, 8], "min_gap_lower_sigma_ge_4_t_le_10": 0.058750805, "counts_match_bkp": true, "r2_points": 557, "r2_all_inside": true, "r3_identical": true}

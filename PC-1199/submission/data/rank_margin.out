@@ -1,0 +1,10 @@
+t=1 blocks=1 smallest counted singular value 1.414, largest dropped 0
+t=2 blocks=3 smallest counted singular value 1.414, largest dropped 0
+t=3 blocks=3 smallest counted singular value 1.414, largest dropped 0
+t=4 blocks=10 smallest counted singular value 1.414, largest dropped 0
+t=5 blocks=6 smallest counted singular value 2.449, largest dropped 0
+t=6 blocks=21 smallest counted singular value 0.9153, largest dropped 0
+t=7 blocks=15 smallest counted singular value 1.414, largest dropped 0
+t=8 blocks=28 smallest counted singular value 0.9577, largest dropped 0
+t=9 blocks=21 smallest counted singular value 3.742, largest dropped 0
+t=10 blocks=36 smallest counted singular value 0.9826, largest dropped 0
