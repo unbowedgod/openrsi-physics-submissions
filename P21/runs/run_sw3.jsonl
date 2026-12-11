@@ -1,0 +1,5 @@
+{"stage": "init", "E": -298.3902970119883, "secs": 552.3, "wmax": 45, "gates": 6}
+{"stage": "halfsweep", "sweep": 0, "dir": 1, "mode": "2s", "E": -298.39650948354114, "dE": -0.006212471552828447, "accepted": 35, "max_trunc": 0.00020395905036346451, "secs": 2699.5, "maxD": 1024}
+{"stage": "halfsweep", "sweep": 0, "dir": -1, "mode": "2s", "E": -298.39669286041783, "dE": -0.00018337687669145453, "accepted": 21, "max_trunc": 0.00020408098013092863, "secs": 2579.2, "maxD": 1024}
+{"stage": "init", "E": -298.39669286041783, "secs": 441.3, "wmax": 45, "gates": 6}
+{"stage": "halfsweep", "sweep": 0, "dir": 1, "mode": "1s", "E": -298.39728076245945, "dE": -0.0005879020416159619, "accepted": 133, "max_trunc": 0.0, "secs": 867.6, "maxD": 1024}

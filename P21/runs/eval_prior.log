@@ -1,0 +1,7 @@
+  site 0 0s
+  site 24 96s
+  site 48 367s
+  site 72 729s
+  site 96 1187s
+  site 120 1725s
+{"energy": -298.3955041918988, "norm": 1.0000025412446039, "max_bond_dim": 1024, "n_gates": 6, "max_channels": 45, "n_terms": 1155, "seconds": 1996.5}

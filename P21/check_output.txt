@@ -1,0 +1,5 @@
+Command: python eval_energy.py submission/mps.npz submission/clifford.txt   (independent FP64 CPU evaluator; the official check.py is gated on Hugging Face and was NOT run)
+{"energy": -298.3972807624586, "norm": 1.0000000000000033, "max_bond_dim": 1024, "n_gates": 6, "max_channels": 45, "n_terms": 1155, "seconds": 1701.7}
+
+Same evaluator on the #204 state (checker-verified there at -298.3955041918995):
+{"energy": -298.3955041918988, "norm": 1.0000025412446039, "max_bond_dim": 1024, "n_gates": 6, "max_channels": 45, "n_terms": 1155, "seconds": 1996.5}
