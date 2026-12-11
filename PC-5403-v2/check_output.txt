@@ -1,0 +1,15 @@
+$ python verify.py certificate_191_1248.json
+OK certificate: Ing >= (-191/1248) * H(ABCD); M <= 191/1248 = 0.153044871795
+   rows used: 4856 Shannon, 134 copy equalities, 6 symmetry (cancel after G-averaging)
+OK primal: feasible point with h(abcd)=1, Ing=-191/1248 (checked 159757 elemental rows) -> LP optimum is exactly 191/1248
+
+$ python redteam.py certificate_191_1248.json
+trial 0: |states|=8192 max|copy eq|=2.31e-14 min shannon row=-7.64e-14 identity err=3.53e-14  Ing/H=0.1374 >= -0.1530
+trial 1: |states|=8192 max|copy eq|=3.38e-14 min shannon row=-3.11e-14 identity err=4.07e-14  Ing/H=0.0690 >= -0.1530
+trial 2: |states|=8192 max|copy eq|=3.64e-14 min shannon row=-3.91e-14 identity err=5.88e-15  Ing/H=0.0177 >= -0.1530
+worst numerical deviation 7.638334409421077e-14
+
+$ python verify.py certificate_191_1248_alt_t_abcv.json   # alternative program ...;z=t:abcv
+OK certificate: Ing >= (-191/1248) * H(ABCD); M <= 191/1248 = 0.153044871795
+   rows used: 4960 Shannon, 143 copy equalities, 6 symmetry (cancel after G-averaging)
+OK primal: feasible point with h(abcd)=1, Ing=-191/1248 (checked 159757 elemental rows) -> LP optimum is exactly 191/1248
