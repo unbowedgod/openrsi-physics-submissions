@@ -1,0 +1,527 @@
+PANDA -- facet enumeration with adjacency decomposition
+Equations:
+p00_11 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p20_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 = 1
+p30_10 +p31_10 +p32_10 +p33_10 -p30_11 -p31_11 -p32_11 -p33_11 = 0
+p03_01 +p13_01 +p23_01 +p33_01 -p03_11 -p13_11 -p23_11 -p33_11 = 0
+p02_01 +p12_01 +p22_01 +p32_01 -p02_11 -p12_11 -p22_11 -p32_11 = 0
+p01_01 +p11_01 +p21_01 +p31_01 -p01_11 -p11_11 -p21_11 -p31_11 = 0
+p20_10 +p21_10 +p22_10 +p23_10 -p20_11 -p21_11 -p22_11 -p23_11 = 0
+p10_10 +p11_10 +p12_10 +p13_10 -p10_11 -p11_11 -p12_11 -p13_11 = 0
+p11_00 +p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p31_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 = 0
+p00_10 +p01_10 +p02_10 +p03_10 +p10_11 +p11_11 +p12_11 +p13_11 +p20_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 = 1
+p00_01 +p10_01 +p20_01 +p30_01 +p01_11 +p02_11 +p03_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p31_11 +p32_11 +p33_11 = 1
+p03_00 +p13_00 +p23_00 +p33_00 -p03_10 -p13_10 -p23_10 -p33_10 = 0
+p02_00 +p12_00 +p22_00 +p32_00 -p02_10 -p12_10 -p22_10 -p32_10 = 0
+p01_00 -p12_00 -p13_00 -p22_00 -p23_00 -p32_00 -p33_00 +p11_01 +p21_01 +p31_01 +p02_10 +p03_10 +p12_10 +p13_10 -p21_10 -p31_10 +p20_11 +p22_11 +p23_11 +p30_11 +p32_11 +p33_11 = 0
+p30_00 +p31_00 +p32_00 +p33_00 -p30_01 -p31_01 -p32_01 -p33_01 = 0
+p20_00 +p21_00 +p22_00 +p23_00 -p20_01 -p21_01 -p22_01 -p23_01 = 0
+p10_00 -p21_00 -p22_00 -p23_00 -p31_00 -p32_00 -p33_00 -p10_01 -p12_01 -p13_01 +p21_01 +p31_01 +p01_10 +p02_10 +p03_10 +p11_10 +p12_10 +p13_10 +p20_11 +p22_11 +p23_11 +p30_11 +p32_11 +p33_11 = 0
+p00_00 +p10_01 +p12_01 +p13_01 +p20_01 +p22_01 +p23_01 +p30_01 +p32_01 +p33_01 +p21_10 +p22_10 +p23_10 +p31_10 +p32_10 +p33_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 = 1
+
+Reduced Inequalities:
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p31_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 <= 0
+p21_10 +p22_10 +p23_10 -p20_11 -p21_11 -p22_11 -p23_11 <= 0
+p21_00 +p22_00 +p23_00 -p20_01 -p21_01 -p22_01 -p23_01 <= 0
+p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p20_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+-p33_11 <= 0
+p12_00 +p13_00 +p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p21_01 -p31_01 -p02_10 -p03_10 -p12_10 -p13_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 <= 0
+Processing #1 of at least 6 classes
+Processing #2 of at least 6 classes
+Fourier-Motzkin Elimination step 139 / 159: 53179
+Fourier-Motzkin Elimination step 140 / 159: 66299
+Fourier-Motzkin Elimination step 132 / 146: 55998
+Fourier-Motzkin Elimination step 141 / 159: 84793
+Fourier-Motzkin Elimination step 135 / 146: 55332
+Fourier-Motzkin Elimination step 142 / 159: 83147
+Fourier-Motzkin Elimination step 137 / 146: 68589
+Fourier-Motzkin Elimination step 143 / 159: 78270
+Fourier-Motzkin Elimination step 138 / 146: 72341
+Fourier-Motzkin Elimination step 139 / 146: 73008
+Fourier-Motzkin Elimination step 144 / 159: 94227
+Fourier-Motzkin Elimination step 140 / 146: 75236
+Fourier-Motzkin Elimination step 141 / 146: 71600
+Fourier-Motzkin Elimination step 142 / 146: 66238
+Fourier-Motzkin Elimination step 145 / 159: 108122
+Fourier-Motzkin Elimination step 143 / 146: 64237
+Fourier-Motzkin Elimination step 144 / 146: 63829
+Fourier-Motzkin Elimination step 146 / 159: 100620
+Fourier-Motzkin Elimination step 145 / 146: 57713
+Fourier-Motzkin Elimination step 147 / 159: 87263
+2p12_00 +2p13_00 +p21_00 +p22_00 +p23_00 +2p32_00 +p33_00 -2p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -2p31_01 -p33_01 -2p02_10 -2p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p33_10 -p02_11 -p10_11 -2p20_11 -2p22_11 -p23_11 -p30_11 -p32_11 <= 0
+2p12_00 +2p13_00 +p21_00 +2p22_00 +p23_00 +2p32_00 +p33_00 -2p11_01 -p12_01 -p13_01 -p20_01 -2p21_01 -p23_01 -2p31_01 -p33_01 -2p02_10 -2p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p02_11 -p10_11 -2p20_11 -2p22_11 -p23_11 -2p30_11 -p32_11 -p33_11 <= 0
+p12_00 +p22_00 +p32_00 -p02_10 -p12_10 -p22_10 -p32_10 <= 0
+p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +2p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -2p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 -p30_11 +p31_11 <= 1
+2p12_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 -2p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p01_10 -2p02_10 -p11_10 -2p12_10 -p13_10 -2p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 +p32_11 <= 1
+2p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +p32_00 +p33_00 -2p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p01_10 -2p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -2p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 +p32_11 <= 1
+2p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +p32_00 +p33_00 -2p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p01_10 -2p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -2p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 -p23_11 +p31_11 +p33_11 <= 1
+2p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +p32_00 +p33_00 -2p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -2p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 -p23_11 -p30_11 +p31_11 <= 1
+2p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p32_00 +p33_00 -2p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -p31_01 -2p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 <= 1
+p12_00 +p13_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p02_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p12_10 -p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p02_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p20_11 -p22_11 -p23_11 -p30_11 <= 0
+p12_00 +p13_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p02_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p02_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p02_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p30_11 <= 0
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +2p32_00 +p33_00 -p11_01 -2p21_01 -p23_01 -2p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 <= 1
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 <= 0
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p12_10 -p13_10 -p20_11 -p30_11 <= 0
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p13_01 -p21_01 -p23_01 -p12_10 -p13_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p13_01 -p21_01 -p23_01 -p02_10 -p03_10 -p12_10 -p13_10 -p20_11 -p22_11 -p30_11 -p32_11 <= 0
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p13_01 -p21_01 -p23_01 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p21_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p23_11 <= 0
+p12_00 +p13_00 +p22_00 +p23_00 -p11_01 -p21_01 -p02_10 -p03_10 -p12_10 -p13_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 <= 0
+2p12_00 +p21_00 +p22_00 -2p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p33_01 -2p02_10 -p11_10 -p12_10 -p31_10 -2p32_10 -p02_11 -p10_11 -2p20_11 -p22_11 -p23_11 +p33_11 <= 0
+2p12_00 +p13_00 +p22_00 +p23_00 -2p11_01 -p12_01 -2p13_01 -p21_01 -p22_01 -p23_01 -p33_01 -p02_10 -2p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p23_11 +p31_11 +p32_11 +2p33_11 <= 1
+2p12_00 +p13_00 +p22_00 +p23_00 -2p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p02_10 -p03_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+2p12_00 +p13_00 +p22_00 +p23_00 -2p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p02_10 -2p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 -p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 -p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -p02_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 -p11_01 -2p21_01 -p23_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 <= 1
+2p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +2p32_00 +p33_00 -2p11_01 -p13_01 -2p21_01 -p22_01 -2p23_01 -2p31_01 -p32_01 -p33_01 -2p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 -p30_11 +p31_11 +p33_11 <= 1
+2p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +2p32_00 +p33_00 -2p11_01 -2p21_01 -p22_01 -p23_01 -2p31_01 -p33_01 -2p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 -p23_11 -p30_11 +p31_11 <= 1
+2p12_00 +p13_00 +p21_00 +3p22_00 +p23_00 +p31_00 +2p32_00 +2p33_00 -2p11_01 -3p21_01 -p22_01 -p23_01 -p30_01 -2p31_01 -p33_01 -2p02_10 -p03_10 -p11_10 -3p12_10 -2p13_10 -2p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -2p20_11 +p21_11 -p22_11 -p23_11 +p31_11 -p32_11 <= 1
+2p12_00 +p13_00 +2p21_00 +3p22_00 +2p23_00 +p31_00 +2p32_00 +2p33_00 -2p11_01 -3p21_01 -p22_01 -2p23_01 -2p31_01 -p33_01 -2p02_10 -p03_10 -2p11_10 -3p12_10 -2p13_10 -p32_10 +2p01_11 +p02_11 +2p03_11 +2p10_11 +2p11_11 +2p12_11 +2p13_11 -p20_11 +2p21_11 +2p31_11 +p33_11 <= 2
+p12_00 +p13_00 +p22_00 +p23_00 +p32_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 +p32_00 -p11_01 -p12_01 -p13_01 -p21_01 -p31_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p20_11 -p22_11 -p23_11 -p30_11 <= 0
+p12_00 +p13_00 +p22_00 +p32_00 -p11_01 -p12_01 -p13_01 -p21_01 -p31_01 -p02_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 +p23_00 +p32_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p20_11 -p22_11 -p23_11 -p30_11 <= 0
+p12_00 +p13_00 +p22_00 +p23_00 +p32_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p32_00 -p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p32_10 -p33_10 -p02_11 -p10_11 -p20_11 -p22_11 -p32_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 +p32_00 -p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p02_11 -p10_11 -p20_11 -p22_11 -p30_11 -p32_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 +p32_00 -p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p31_01 -p02_10 -p03_10 -p11_10 -p12_10 -p32_10 -p02_11 -p10_11 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 -p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+2p12_00 +p13_00 +p22_00 +p23_00 +p32_00 -2p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p31_01 -2p02_10 -p03_10 -2p12_10 -p13_10 -p32_10 -2p20_11 -p22_11 -p23_11 -p30_11 -p32_11 <= 0
+2p12_00 +p13_00 +p22_00 +p23_00 +p32_00 -2p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p31_01 -p02_10 -p03_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+2p12_00 +p13_00 +p22_00 +p23_00 +p32_00 -2p11_01 -p12_01 -p13_01 -p21_01 -p23_01 -p31_01 -p02_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p21_01 -p31_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p23_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p23_11 -p30_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p23_01 -p31_01 -p33_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 <= 0
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p23_01 -p31_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p32_00 +p33_00 -p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+2p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -2p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p31_01 -p33_01 -2p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p02_11 -p10_11 -2p20_11 -p22_11 -p23_11 -p30_11 -p32_11 <= 0
+2p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -2p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -2p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 +p33_11 <= 1
+2p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 +p33_00 -2p11_01 -p13_01 -p21_01 -p22_01 -p23_01 -p31_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -2p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p01_10 -2p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p33_10 -2p20_11 -p22_11 -p23_11 -p30_11 <= 0
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p30_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p30_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p30_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p01_10 -p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +2p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p31_01 -p33_01 -p01_10 -2p02_10 -2p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 -p33_10 -2p20_11 -p22_11 -p23_11 -p30_11 -p32_11 <= 0
+2p12_00 +2p13_00 +p21_00 +2p22_00 +p23_00 +p32_00 +p33_00 -2p11_01 -p12_01 -p13_01 -p20_01 -2p21_01 -p23_01 -p31_01 -2p02_10 -2p03_10 -p11_10 -2p12_10 -2p13_10 -p32_10 -p02_11 -2p20_11 -2p22_11 -p23_11 -2p30_11 -p32_11 -p33_11 <= 0
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +2p32_00 +p33_00 -p11_01 -p13_01 -2p21_01 -p22_01 -p23_01 -2p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +2p32_00 +p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -2p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 <= 1
+2p12_00 +p13_00 +p21_00 +p22_00 +2p23_00 +p32_00 +p33_00 -2p11_01 -p13_01 -2p21_01 -p22_01 -p31_01 -2p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p33_10 +p01_11 +p02_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 -p22_11 -p23_11 -p30_11 +p31_11 -p32_11 <= 1
+p12_00 +p21_00 +p22_00 +p23_00 -p11_01 -p21_01 -p22_01 -p23_01 -p02_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+p12_00 +p21_00 +p22_00 +p23_00 -p11_01 -p21_01 -p22_01 -p23_01 -p02_10 -p11_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p21_01 -p22_01 -p23_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p21_01 -p22_01 -p23_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p23_11 -p30_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p21_01 -p23_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 -p11_01 -p21_01 -p23_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p33_11 <= 1
+p12_00 +p22_00 -p11_01 -p21_01 -p02_10 -p12_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 <= 0
+p12_00 +p22_00 -p11_01 -p21_01 -p02_10 -p12_10 -p32_10 -p20_11 -p22_11 -p23_11 <= 0
+p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p21_01 -p31_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 <= 0
+p12_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p20_11 -p22_11 -p23_11 -p30_11 <= 0
+p12_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p11_10 -p12_10 -p13_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+2p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 -2p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p31_01 -2p02_10 -p03_10 -p11_10 -2p12_10 -p13_10 -p32_10 -p02_11 -2p20_11 -p22_11 -p23_11 -p30_11 -p32_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p31_00 +p32_00 +p33_00 -p11_01 -p21_01 -p22_01 -p23_01 -p31_01 -p32_01 -p33_01 -p01_10 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p23_11 -p30_11 <= 0
+2p12_00 +p13_00 +p21_00 +p22_00 +p23_00 +p32_00 -2p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p31_01 -p02_10 -p11_10 -2p12_10 -p13_10 -2p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p30_11 +p31_11 +p33_11 <= 1
+p12_00 +p22_00 +p32_00 -p11_01 -p21_01 -p31_01 -p02_10 -p12_10 -p32_10 -p20_11 -p22_11 -p23_11 <= 0
+p01_10 +p02_10 +p03_10 +p01_11 +p10_11 +p11_11 +p12_11 +p13_11 +p20_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 -p11_01 -p12_01 -p13_01 -p12_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 -p11_01 -p12_01 -p13_01 -p02_10 -p12_10 -p20_11 -p30_11 <= 0
+p12_00 -p11_01 -p12_01 -p13_01 -p12_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 -p11_01 -p12_01 -p13_01 -p12_10 -p13_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 -p11_01 -p12_01 -p13_01 -p02_10 -p03_10 -p12_10 -p13_10 -p20_11 -p30_11 <= 0
+p12_00 +p13_00 -p11_01 -p12_01 -p13_01 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 -p11_01 -p12_01 -p13_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 <= 0
+p12_00 -p11_01 -p02_10 -p12_10 -p32_10 -p20_11 -p22_11 -p23_11 <= 0
+p12_00 -p11_01 -p02_10 -p12_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 <= 0
+p12_00 +p13_00 -p11_01 -p13_01 -p12_10 -p13_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p31_11 +p33_11 <= 1
+p12_00 +p13_00 -p11_01 -p13_01 -p02_10 -p03_10 -p12_10 -p13_10 -p20_11 -p22_11 -p30_11 -p32_11 <= 0
+p12_00 +p13_00 -p11_01 -p13_01 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 -p11_01 -p02_10 -p03_10 -p12_10 -p13_10 -p32_10 -p33_10 -p20_11 -p22_11 -p23_11 <= 0
+p12_00 +p13_00 -p11_01 -p02_10 -p03_10 -p12_10 -p13_10 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 -p33_11 <= 0
+p12_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p12_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 -p11_01 -p12_01 -p13_01 -p20_01 -p21_01 -p23_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p31_10 -p32_10 -p02_11 -p20_11 -p22_11 -p30_11 <= 0
+p12_00 +p13_00 +p21_00 +2p22_00 +p23_00 +p31_00 +p32_00 +2p33_00 -p11_01 -2p21_01 -p22_01 -p23_01 -p30_01 -2p31_01 -p33_01 -p02_10 -p03_10 -p11_10 -2p12_10 -2p13_10 -p23_10 -p32_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 -p20_11 +p21_11 +p31_11 -p32_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 -p11_01 -p13_01 -p20_01 -p21_01 -p22_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p31_10 -p32_10 -p03_11 -p20_11 -p22_11 -p23_11 -p30_11 -p32_11 <= 0
+p12_00 +p13_00 +p21_00 +p22_00 -p11_01 -p13_01 -p20_01 -p21_01 -p22_01 -p01_10 -p02_10 -p11_10 -p12_10 -p13_10 -p32_10 -p33_10 +p01_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p30_11 +p31_11 +p32_11 <= 1
+p12_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p02_10 -p12_10 -p20_11 -p30_11 <= 0
+p12_00 +p22_00 -p11_01 -p12_01 -p13_01 -p21_01 -p22_01 -p23_01 -p12_10 -p32_10 +p01_11 +p02_11 +p03_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p22_11 +p23_11 +p30_11 +p31_11 +p32_11 +p33_11 <= 1
+p12_00 +p13_00 +p21_00 +p22_00 -p11_01 -p13_01 -p21_01 -p22_01 -p02_10 -p03_10 -p11_10 -p12_10 -p13_10 -p31_10 -p32_10 +p01_11 +p02_11 +p10_11 +p11_11 +p12_11 +p13_11 +p21_11 +p31_11 +p33_11 <= 1
+Done processing #1
+Processing #3 of at least 136 classes
+Fourier-Motzkin Elimination step 135 / 154: 53676
+Fourier-Motzkin Elimination step 148 / 159: 97894
+Fourier-Motzkin Elimination step 136 / 154: 69276
+Fourier-Motzkin Elimination step 149 / 159: 111803
+Fourier-Motzkin Elimination step 137 / 154: 68310
+Fourier-Motzkin Elimination step 138 / 154: 64967
+Fourier-Motzkin Elimination step 139 / 154: 77775
+Fourier-Motzkin Elimination step 150 / 159: 117270
+Fourier-Motzkin Elimination step 140 / 154: 89205
+Fourier-Motzkin Elimination step 151 / 159: 119349
+Fourier-Motzkin Elimination step 141 / 154: 83591
+Fourier-Motzkin Elimination step 142 / 154: 73594
+Fourier-Motzkin Elimination step 143 / 154: 82028
+Fourier-Motzkin Elimination step 152 / 159: 123077
+Fourier-Motzkin Elimination step 144 / 154: 93489
+Fourier-Motzkin Elimination step 145 / 154: 97814
+Fourier-Motzkin Elimination step 153 / 159: 126025
+Fourier-Motzkin Elimination step 146 / 154: 99512
+Fourier-Motzkin Elimination step 154 / 159: 122091
+Fourier-Motzkin Elimination step 147 / 154: 102832
+Fourier-Motzkin Elimination step 155 / 159: 114862
+Fourier-Motzkin Elimination step 148 / 154: 104816
+Fourier-Motzkin Elimination step 149 / 154: 102510
+Fourier-Motzkin Elimination step 156 / 159: 112258
+Fourier-Motzkin Elimination step 150 / 154: 97749
+Fourier-Motzkin Elimination step 157 / 159: 109525
+Fourier-Motzkin Elimination step 151 / 154: 95782
+Fourier-Motzkin Elimination step 158 / 159: 99779
+Fourier-Motzkin Elimination step 152 / 154: 92275
+Fourier-Motzkin Elimination step 159 / 159: 87358
+Fourier-Motzkin Elimination step 153 / 154: 85023
+Done processing #2
+Processing #4 of at least 136 classes
+Fourier-Motzkin Elimination step 154 / 154: 75855
+Done processing #3
+Processing #5 of at least 136 classes
+Fourier-Motzkin Elimination step 133 / 147: 55709
+Fourier-Motzkin Elimination step 135 / 151: 51568
+Fourier-Motzkin Elimination step 136 / 151: 64100
+Fourier-Motzkin Elimination step 137 / 151: 62694
+Fourier-Motzkin Elimination step 138 / 151: 58977
+Fourier-Motzkin Elimination step 138 / 147: 61516
+Fourier-Motzkin Elimination step 139 / 147: 62636
+Fourier-Motzkin Elimination step 139 / 151: 71626
+Fourier-Motzkin Elimination step 140 / 147: 65957
+Fourier-Motzkin Elimination step 141 / 147: 67215
+Fourier-Motzkin Elimination step 140 / 151: 79869
+Fourier-Motzkin Elimination step 142 / 147: 64743
+Fourier-Motzkin Elimination step 141 / 151: 72717
+Fourier-Motzkin Elimination step 143 / 147: 60883
+Fourier-Motzkin Elimination step 142 / 151: 64804
+Fourier-Motzkin Elimination step 144 / 147: 60415
+Fourier-Motzkin Elimination step 145 / 147: 58715
+Fourier-Motzkin Elimination step 143 / 151: 71755
+Fourier-Motzkin Elimination step 144 / 151: 82808
+Done processing #4
+Processing #6 of at least 136 classes
+Fourier-Motzkin Elimination step 145 / 151: 84864
+Done processing #6
+Processing #7 of at least 136 classes
+Done processing #7
+Processing #8 of at least 136 classes
+Done processing #8
+Processing #9 of at least 136 classes
+Fourier-Motzkin Elimination step 146 / 151: 86576
+Fourier-Motzkin Elimination step 139 / 158: 56512
+Fourier-Motzkin Elimination step 147 / 151: 88308
+Fourier-Motzkin Elimination step 140 / 158: 69514
+Fourier-Motzkin Elimination step 148 / 151: 82999
+Fourier-Motzkin Elimination step 141 / 158: 67242
+Fourier-Motzkin Elimination step 142 / 158: 62144
+Fourier-Motzkin Elimination step 149 / 151: 80411
+Fourier-Motzkin Elimination step 143 / 158: 75894
+Fourier-Motzkin Elimination step 150 / 151: 76703
+Fourier-Motzkin Elimination step 151 / 151: 67234
+Done processing #5
+Processing #10 of at least 136 classes
+Done processing #10
+Processing #11 of at least 136 classes
+Done processing #11
+Processing #12 of at least 136 classes
+Done processing #12
+Processing #13 of at least 136 classes
+Done processing #13
+Processing #14 of at least 136 classes
+Done processing #14
+Processing #15 of at least 136 classes
+Fourier-Motzkin Elimination step 144 / 158: 87693
+Done processing #15
+Processing #16 of at least 136 classes
+Done processing #16
+Processing #17 of at least 136 classes
+Done processing #17
+Processing #18 of at least 136 classes
+Done processing #18
+Processing #19 of at least 136 classes
+Done processing #19
+Processing #20 of at least 136 classes
+Done processing #20
+Processing #21 of at least 136 classes
+Done processing #21
+Processing #22 of at least 136 classes
+Done processing #22
+Processing #23 of at least 136 classes
+Done processing #23
+Processing #24 of at least 136 classes
+Done processing #24
+Processing #25 of at least 136 classes
+Done processing #25
+Processing #26 of at least 136 classes
+Done processing #26
+Processing #27 of at least 136 classes
+Done processing #27
+Processing #28 of at least 136 classes
+Done processing #28
+Processing #29 of at least 136 classes
+Done processing #29
+Processing #30 of at least 136 classes
+Done processing #30
+Processing #31 of at least 136 classes
+Done processing #31
+Processing #32 of at least 136 classes
+Done processing #32
+Processing #33 of at least 136 classes
+Fourier-Motzkin Elimination step 145 / 158: 82421
+Done processing #33
+Processing #34 of at least 136 classes
+Done processing #34
+Processing #35 of at least 136 classes
+Done processing #35
+Processing #36 of at least 136 classes
+Done processing #36
+Processing #37 of at least 136 classes
+Done processing #37
+Processing #38 of at least 136 classes
+Done processing #38
+Processing #39 of at least 136 classes
+Done processing #39
+Processing #40 of at least 136 classes
+Done processing #40
+Processing #41 of at least 136 classes
+Done processing #41
+Processing #42 of at least 136 classes
+Done processing #42
+Processing #43 of at least 136 classes
+Done processing #43
+Processing #44 of at least 136 classes
+Done processing #44
+Processing #45 of at least 136 classes
+Done processing #45
+Processing #46 of at least 136 classes
+Done processing #46
+Processing #47 of at least 136 classes
+Done processing #47
+Processing #48 of at least 136 classes
+Done processing #48
+Processing #49 of at least 136 classes
+Done processing #49
+Processing #50 of at least 136 classes
+Done processing #50
+Processing #51 of at least 136 classes
+Done processing #51
+Processing #52 of at least 136 classes
+Done processing #52
+Processing #53 of at least 136 classes
+Done processing #53
+Processing #54 of at least 136 classes
+Done processing #54
+Processing #55 of at least 136 classes
+Done processing #55
+Processing #56 of at least 136 classes
+Fourier-Motzkin Elimination step 146 / 158: 72651
+Done processing #56
+Processing #57 of at least 136 classes
+Done processing #57
+Processing #58 of at least 136 classes
+Done processing #58
+Processing #59 of at least 136 classes
+Done processing #59
+Processing #60 of at least 136 classes
+Done processing #60
+Processing #61 of at least 136 classes
+Done processing #61
+Processing #62 of at least 136 classes
+Done processing #62
+Processing #63 of at least 136 classes
+Done processing #63
+Processing #64 of at least 136 classes
+Done processing #64
+Processing #65 of at least 136 classes
+Done processing #65
+Processing #66 of at least 136 classes
+Done processing #66
+Processing #67 of at least 136 classes
+Fourier-Motzkin Elimination step 147 / 158: 82200
+Done processing #67
+Processing #68 of at least 136 classes
+Done processing #68
+Processing #69 of at least 136 classes
+Done processing #69
+Processing #70 of at least 136 classes
+Done processing #70
+Processing #71 of at least 136 classes
+Done processing #71
+Processing #72 of at least 136 classes
+Done processing #72
+Processing #73 of at least 136 classes
+Done processing #73
+Processing #74 of at least 136 classes
+Fourier-Motzkin Elimination step 148 / 158: 92682
+Done processing #74
+Processing #75 of at least 136 classes
+Done processing #75
+Processing #76 of at least 136 classes
+Done processing #76
+Processing #77 of at least 136 classes
+Done processing #77
+Processing #78 of at least 136 classes
+Done processing #78
+Processing #79 of at least 136 classes
+Done processing #79
+Processing #80 of at least 136 classes
+Done processing #80
+Processing #81 of at least 136 classes
+Done processing #81
+Processing #82 of at least 136 classes
+Done processing #82
+Processing #83 of at least 136 classes
+Done processing #83
+Processing #84 of at least 136 classes
+Done processing #84
+Processing #85 of at least 136 classes
+Done processing #85
+Processing #86 of at least 136 classes
+Done processing #86
+Processing #87 of at least 136 classes
+Done processing #87
+Processing #88 of at least 136 classes
+Done processing #88
+Processing #89 of at least 136 classes
+Done processing #89
+Processing #90 of at least 136 classes
+Done processing #90
+Processing #91 of at least 136 classes
+Done processing #91
+Processing #92 of at least 136 classes
+Done processing #92
+Processing #93 of at least 136 classes
+Done processing #93
+Processing #94 of at least 136 classes
+Done processing #94
+Processing #95 of at least 136 classes
+Done processing #95
+Processing #96 of at least 136 classes
+Done processing #96
+Processing #97 of at least 136 classes
+Done processing #97
+Processing #98 of at least 136 classes
+Done processing #98
+Processing #99 of at least 136 classes
+Done processing #99
+Processing #100 of at least 136 classes
+Done processing #100
+Processing #101 of at least 136 classes
+Done processing #101
+Processing #102 of at least 136 classes
+Done processing #102
+Processing #103 of at least 136 classes
+Done processing #103
+Processing #104 of at least 136 classes
+Done processing #104
+Processing #105 of at least 136 classes
+Done processing #105
+Processing #106 of at least 136 classes
+Done processing #106
+Processing #107 of at least 136 classes
+Done processing #107
+Processing #108 of at least 136 classes
+Done processing #108
+Processing #109 of at least 136 classes
+Done processing #109
+Processing #110 of at least 136 classes
+Done processing #110
+Processing #111 of at least 136 classes
+Done processing #111
+Processing #112 of at least 136 classes
+Done processing #112
+Processing #113 of at least 136 classes
+Done processing #113
+Processing #114 of at least 136 classes
+Fourier-Motzkin Elimination step 149 / 158: 97453
+Fourier-Motzkin Elimination step 150 / 158: 99338
+Fourier-Motzkin Elimination step 151 / 158: 104295
+Done processing #114
+Processing #115 of at least 136 classes
+Fourier-Motzkin Elimination step 152 / 158: 117347
+Done processing #115
+Processing #116 of at least 136 classes
+Done processing #116
+Processing #117 of at least 136 classes
+Done processing #117
+Processing #118 of at least 136 classes
+Done processing #118
+Processing #119 of at least 136 classes
+Done processing #119
+Processing #120 of at least 136 classes
+Done processing #120
+Processing #121 of at least 136 classes
+Done processing #121
+Processing #122 of at least 136 classes
+Done processing #122
+Processing #123 of at least 136 classes
+Done processing #123
+Processing #124 of at least 136 classes
+Done processing #124
+Processing #125 of at least 136 classes
+Done processing #125
+Processing #126 of at least 136 classes
+Done processing #126
+Processing #127 of at least 136 classes
+Done processing #127
+Processing #128 of at least 136 classes
+Done processing #128
+Processing #129 of at least 136 classes
+Done processing #129
+Processing #130 of at least 136 classes
+Done processing #130
+Processing #131 of at least 136 classes
+Done processing #131
+Processing #132 of at least 136 classes
+Done processing #132
+Processing #133 of at least 136 classes
+Done processing #133
+Processing #134 of at least 136 classes
+Done processing #134
+Processing #135 of at least 136 classes
+Done processing #135
+Processing #136 of at least 136 classes
+Done processing #136
+Fourier-Motzkin Elimination step 153 / 158: 112223
+Fourier-Motzkin Elimination step 154 / 158: 103941
+Fourier-Motzkin Elimination step 155 / 158: 102642
+Fourier-Motzkin Elimination step 156 / 158: 97673
+Fourier-Motzkin Elimination step 157 / 158: 90193
+Fourier-Motzkin Elimination step 158 / 158: 80367
+Done processing #9

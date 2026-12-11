@@ -1,0 +1,29 @@
+{
+ "idx": 13,
+ "cls": "50ddc33f62",
+ "tight": 80,
+ "method": "cdd (355 ridges, 24 stabilizer orbits)",
+ "neighbour_classes": [
+  "01a18745fc",
+  "1ff83ac8a0",
+  "2e9525c653",
+  "50ddc33f62",
+  "75cb4f7f70",
+  "7b15f8ebcd",
+  "95cb3f72f3",
+  "95df8e0aa6",
+  "970644955c",
+  "aba218b230",
+  "b4e1b64cf3",
+  "df0c6d1ac7",
+  "e5ff7ce329",
+  "e6249874c2",
+  "e6de4d68f6",
+  "f5df7c1384",
+  "f7d8669804"
+ ],
+ "unknown_neighbours": 0,
+ "r1_neighbour_classes": null,
+ "same_as_r1": false,
+ "secs": 62.1
+}

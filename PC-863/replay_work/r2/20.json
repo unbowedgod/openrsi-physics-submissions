@@ -1,0 +1,17 @@
+{
+ "idx": 20,
+ "cls": "001b715b8e",
+ "tight": 96,
+ "method": "cdd (93 ridges, 11 stabilizer orbits)",
+ "neighbour_classes": [
+  "1788ee8880",
+  "75cb4f7f70",
+  "b05d19bfb7",
+  "d611b946cc",
+  "e5ff7ce329"
+ ],
+ "unknown_neighbours": 0,
+ "r1_neighbour_classes": null,
+ "same_as_r1": false,
+ "secs": 30.1
+}

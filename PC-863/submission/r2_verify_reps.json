@@ -1,0 +1,353 @@
+{
+ "summary": {
+  "scenario": "(2,2,4,4)",
+  "dimL": 48,
+  "group_order": 2654208,
+  "classes": 34,
+  "distinct": 34,
+  "total_facets": 11665992,
+  "all_ok": true
+ },
+ "classes": [
+  {
+   "cls": 1,
+   "tight": 128,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 4096,
+   "orbit": 648,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 2,
+   "tight": 240,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 41472,
+   "orbit": 64,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 3,
+   "tight": 128,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 768,
+   "orbit": 3456,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 4,
+   "tight": 76,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 4,
+   "orbit": 663552,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 5,
+   "tight": 81,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 8,
+   "orbit": 331776,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 6,
+   "tight": 72,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 4,
+   "orbit": 663552,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 7,
+   "tight": 160,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 2592,
+   "orbit": 1024,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 8,
+   "tight": 160,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 1728,
+   "orbit": 1536,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 9,
+   "tight": 144,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 1152,
+   "orbit": 2304,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 10,
+   "tight": 104,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 32,
+   "orbit": 82944,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 11,
+   "tight": 105,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 64,
+   "orbit": 41472,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 12,
+   "tight": 104,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 32,
+   "orbit": 82944,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 13,
+   "tight": 64,
+   "maxslack": 3,
+   "facet": true,
+   "stab": 2,
+   "orbit": 1327104,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 14,
+   "tight": 80,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 32,
+   "orbit": 82944,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 15,
+   "tight": 64,
+   "maxslack": 3,
+   "facet": true,
+   "stab": 2,
+   "orbit": 1327104,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 16,
+   "tight": 82,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 16,
+   "orbit": 165888,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 17,
+   "tight": 56,
+   "maxslack": 4,
+   "facet": true,
+   "stab": 2,
+   "orbit": 1327104,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 18,
+   "tight": 68,
+   "maxslack": 3,
+   "facet": true,
+   "stab": 2,
+   "orbit": 1327104,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 19,
+   "tight": 55,
+   "maxslack": 3,
+   "facet": true,
+   "stab": 12,
+   "orbit": 221184,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 20,
+   "tight": 60,
+   "maxslack": 3,
+   "facet": true,
+   "stab": 4,
+   "orbit": 663552,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 21,
+   "tight": 56,
+   "maxslack": 3,
+   "facet": true,
+   "stab": 8,
+   "orbit": 331776,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 22,
+   "tight": 75,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 4,
+   "orbit": 663552,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 23,
+   "tight": 58,
+   "maxslack": 3,
+   "facet": true,
+   "stab": 2,
+   "orbit": 1327104,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 24,
+   "tight": 88,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 32,
+   "orbit": 82944,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 25,
+   "tight": 72,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 8,
+   "orbit": 331776,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 26,
+   "tight": 91,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 16,
+   "orbit": 165888,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 27,
+   "tight": 72,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 8,
+   "orbit": 331776,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 28,
+   "tight": 89,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 32,
+   "orbit": 82944,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 29,
+   "tight": 128,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 1152,
+   "orbit": 2304,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 30,
+   "tight": 128,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 864,
+   "orbit": 3072,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 31,
+   "tight": 112,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 1152,
+   "orbit": 2304,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 32,
+   "tight": 82,
+   "maxslack": 2,
+   "facet": true,
+   "stab": 128,
+   "orbit": 20736,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 33,
+   "tight": 96,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 1728,
+   "orbit": 1536,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  },
+  {
+   "cls": 34,
+   "tight": 96,
+   "maxslack": 1,
+   "facet": true,
+   "stab": 2592,
+   "orbit": 1024,
+   "orbit_matches_canon2244": true,
+   "duplicate_of": null
+  }
+ ]
+}

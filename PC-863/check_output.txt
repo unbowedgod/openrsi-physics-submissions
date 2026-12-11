@@ -1,0 +1,163 @@
+# Clean R3 replay: code/replay.py (fresh replay_work/, PANDA from env), wall time 6470 s
+# Official checker: not obtainable (Hugging Face files gated, HTTP 401); this is the package's own checker.
+
+﻿== A. representatives
+et': True, 'stab': 32, 'orbit': 82944, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 15, 'tight': 89, 'maxslack': 2, 'facet': True, 'stab': 32, 'orbit': 82944, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 16, 'tight': 104, 'maxslack': 2, 'facet': True, 'stab': 32, 'orbit': 82944, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 17, 'tight': 104, 'maxslack': 2, 'facet': True, 'stab': 32, 'orbit': 82944, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 18, 'tight': 82, 'maxslack': 2, 'facet': True, 'stab': 16, 'orbit': 165888, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 19, 'tight': 91, 'maxslack': 2, 'facet': True, 'stab': 16, 'orbit': 165888, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 20, 'tight': 55, 'maxslack': 3, 'facet': True, 'stab': 12, 'orbit': 221184, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 21, 'tight': 56, 'maxslack': 3, 'facet': True, 'stab': 8, 'orbit': 331776, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 22, 'tight': 72, 'maxslack': 2, 'facet': True, 'stab': 8, 'orbit': 331776, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 23, 'tight': 72, 'maxslack': 2, 'facet': True, 'stab': 8, 'orbit': 331776, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 24, 'tight': 81, 'maxslack': 2, 'facet': True, 'stab': 8, 'orbit': 331776, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 25, 'tight': 60, 'maxslack': 3, 'facet': True, 'stab': 4, 'orbit': 663552, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 26, 'tight': 72, 'maxslack': 2, 'facet': True, 'stab': 4, 'orbit': 663552, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 27, 'tight': 75, 'maxslack': 2, 'facet': True, 'stab': 4, 'orbit': 663552, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 28, 'tight': 76, 'maxslack': 2, 'facet': True, 'stab': 4, 'orbit': 663552, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 29, 'tight': 56, 'maxslack': 4, 'facet': True, 'stab': 2, 'orbit': 1327104, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 30, 'tight': 58, 'maxslack': 3, 'facet': True, 'stab': 2, 'orbit': 1327104, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 31, 'tight': 64, 'maxslack': 3, 'facet': True, 'stab': 2, 'orbit': 1327104, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 32, 'tight': 64, 'maxslack': 3, 'facet': True, 'stab': 2, 'orbit': 1327104, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 33, 'tight': 68, 'maxslack': 3, 'facet': True, 'stab': 2, 'orbit': 1327104, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{'cls': 34, 'tight': 240, 'maxslack': 1, 'facet': True, 'stab': 41472, 'orbit': 64, 'orbit_matches_canon2244': True, 'duplicate_of': None}
+{"scenario": "(2,2,4,4)", "dimL": 48, "group_order": 2654208, "classes": 34, "distinct": 34, "total_facets": 11665992, "all_ok": true}
+== B. closure of the non-positivity classes
+{"idx": 0, "cls": "5474d52ae0", "tight": 55, "method": "cdd (82 ridges, 15 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 20.1}
+{"idx": 1, "cls": "1d1c68b98c", "tight": 56, "method": "cdd (60 ridges, 34 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 37.0}
+{"idx": 2, "cls": "f5574867bb", "tight": 56, "method": "cdd (60 ridges, 11 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 17.7}
+{"idx": 3, "cls": "39209b8518", "tight": 58, "method": "cdd (56 ridges, 29 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 36.9}
+{"idx": 4, "cls": "01a18745fc", "tight": 60, "method": "cdd (70 ridges, 22 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 28.7}
+{"idx": 5, "cls": "95cb3f72f3", "tight": 64, "method": "cdd (81 ridges, 46 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 52.5}
+{"idx": 6, "cls": "e6de4d68f6", "tight": 64, "method": "cdd (74 ridges, 39 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 64.6}
+{"idx": 7, "cls": "df0c6d1ac7", "tight": 68, "method": "cdd (114 ridges, 65 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 89.9}
+{"idx": 8, "cls": "92249758b8", "tight": 72, "method": "cdd (110 ridges, 27 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 32.1}
+{"idx": 9, "cls": "f2d17a4851", "tight": 72, "method": "cdd (82 ridges, 34 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 38.7}
+{"idx": 10, "cls": "f7d8669804", "tight": 72, "method": "cdd (135 ridges, 46 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 55.7}
+{"idx": 11, "cls": "7d04124717", "tight": 75, "method": "cdd (147 ridges, 83 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 97.7}
+{"idx": 12, "cls": "1ff83ac8a0", "tight": 76, "method": "cdd (144 ridges, 57 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 72.1}
+{"idx": 13, "cls": "50ddc33f62", "tight": 80, "method": "cdd (355 ridges, 24 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 62.1}
+{"idx": 14, "cls": "95df8e0aa6", "tight": 81, "method": "cdd (201 ridges, 52 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 84.0}
+{"idx": 15, "cls": "bf8d88381e", "tight": 82, "method": "cdd (112 ridges, 10 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 29.3}
+{"idx": 16, "cls": "f5df7c1384", "tight": 82, "method": "cdd (407 ridges, 54 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 138.2}
+{"idx": 17, "cls": "ef361ce423", "tight": 88, "method": "cdd (272 ridges, 45 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 85.5}
+{"idx": 18, "cls": "271cfa94f7", "tight": 89, "method": "cdd (155 ridges, 42 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 71.9}
+{"idx": 19, "cls": "9d2589ebb2", "tight": 91, "method": "cdd (227 ridges, 81 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 118.9}
+{"idx": 20, "cls": "001b715b8e", "tight": 96, "method": "cdd (93 ridges, 11 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 30.1}
+{"idx": 21, "cls": "1788ee8880", "tight": 96, "method": "cdd (85 ridges, 10 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 24.4}
+{"idx": 22, "cls": "7b15f8ebcd", "tight": 104, "method": "cdd (1494 ridges, 102 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 482.8}
+{"idx": 23, "cls": "aba218b230", "tight": 104, "method": "cdd (1649 ridges, 113 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 588.0}
+{"idx": 24, "cls": "e6249874c2", "tight": 105, "method": "cdd (1382 ridges, 58 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 437.2}
+{"idx": 25, "cls": "b05d19bfb7", "tight": 112, "method": "cdd (436 ridges, 23 stabilizer orbits)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 91.8}
+{"idx": 26, "cls": "69984b2fab", "tight": 128, "method": "panda -i safe (51 ridge classes)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 75.7}
+{"idx": 27, "cls": "970644955c", "tight": 128, "method": "panda -i safe (21 ridge classes)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 47.3}
+{"idx": 28, "cls": "d611b946cc", "tight": 128, "method": "panda -i safe (57 ridge classes)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 73.5}
+{"idx": 29, "cls": "ee3493b9c1", "tight": 128, "method": "panda -i safe (41 ridge classes)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 70.0}
+{"idx": 30, "cls": "2e9525c653", "tight": 144, "method": "panda -i safe (93 ridge classes)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 160.5}
+{"idx": 31, "cls": "b4e1b64cf3", "tight": 160, "method": "panda -i safe (136 ridge classes)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 487.6}
+{"idx": 32, "cls": "e5ff7ce329", "tight": 160, "method": "panda -i safe (96 ridge classes)", "unknown_neighbours": 0, "same_as_r1": false, "secs": 408.8}
+== C. NS vertex classes and witnesses
+vertex class zeros=60 values=['0', '1'] edges=32097 new=3 | classes=4
+vertex class zeros=56 values=['0', '1/2'] edges=1536 new=0 | classes=4
+vertex class zeros=52 values=['0', '1/3'] edges=169 new=0 | classes=4
+vertex class zeros=48 values=['0', '1/4'] edges=48 new=0 | classes=4
+NS vertex classes: 4
+['0', '1/2'] {'class_tight': 128, 'class_orbit': 648, 'violation': '-1/2'}
+['0', '1/3'] {'class_tight': 128, 'class_orbit': 648, 'violation': '-1/3'}
+['0', '1/4'] {'class_tight': 128, 'class_orbit': 648, 'violation': '-1/2'}
+ALL NONLOCAL NS VERTEX CLASSES VIOLATE A KNOWN FACET: True
+{"problem": "PC-863", "scenario": "(X,Y,A,B)=(2,2,4,4)", "facet_classes": 34, "facets": 11665992, "reps_ok": true, "closure": {"classes_checked": 33, "unknown_neighbours": 0, "methods": ["cdd", "panda"]}, "ns_vertex_classes": 4, "ns_nonlocal_classes_with_known_witness": true, "complete": true, "seconds": 6470}
+
+
+# ====================================================================================================
+# R4 (independent review, 2026-12-10 ET): cross-checks of Step 1 (closure) without PANDA
+# Appended after the R3 replay above; the R3 output is unchanged. Full records: submission/r4_crosscheck.json.
+# Note on R3 above: "same_as_r1": false on every class is a replay artefact (the replay state carries no
+# R1 neighbour lists, so it compares with an empty list). The R4 runs below compare with the R1 lists.
+# ====================================================================================================
+== R4.1 cdd-only (pycddlib 3.0.2, cddlib gmp), code/r4_cdd_direct.py, large classes
+# idx 28, 29: passed in R2 (submission/r2_cdd_check_class28.json, ..._class29.json).
+{"idx": 26, "cls": "69984b2fab", "tight": 128, "method": "cdd (5579 ridges, 51 stabilizer orbits)", "ridges": 5579, "stabilizer_orbits": 51, "r1_panda_ridge_classes": 51, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "cdd_secs": 1321.3, "secs": 1338.2}
+{"idx": 27, "cls": "970644955c", "tight": 128, "method": "cdd (16560 ridges, 21 stabilizer orbits)", "ridges": 16560, "stabilizer_orbits": 21, "r1_panda_ridge_classes": 21, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "cdd_secs": 11122.9, "secs": 11130.3}
+# idx 30, 31, 32: cdd-only runs (27,981 / 87,359 / 64,111 ridges expected) did not finish; stopped by PID at 3.3 h (01:00 ET 2026-12-11). Covered by Normaliz below.
+== R4.2 Normaliz 3.11.1 (exact), code/r4_normaliz.py, all 33 non-positivity classes
+{"idx": 0, "cls": "5474d52ae0", "tight": 55, "method": "normaliz 3.11.1 (82 ridges, 15 stabilizer orbits)", "ridges": 82, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 15, "r1_panda_ridge_classes": 15, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 41.6, "secs": 54.2}
+{"idx": 1, "cls": "1d1c68b98c", "tight": 56, "method": "normaliz 3.11.1 (60 ridges, 34 stabilizer orbits)", "ridges": 60, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 34, "r1_panda_ridge_classes": 34, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 4.7, "secs": 15.3}
+{"idx": 2, "cls": "f5574867bb", "tight": 56, "method": "normaliz 3.11.1 (60 ridges, 11 stabilizer orbits)", "ridges": 60, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 11, "r1_panda_ridge_classes": 11, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 12.5, "secs": 16.5}
+{"idx": 3, "cls": "39209b8518", "tight": 58, "method": "normaliz 3.11.1 (56 ridges, 29 stabilizer orbits)", "ridges": 56, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 29, "r1_panda_ridge_classes": 29, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 5.4, "secs": 14.5}
+{"idx": 4, "cls": "01a18745fc", "tight": 60, "method": "normaliz 3.11.1 (70 ridges, 22 stabilizer orbits)", "ridges": 70, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 22, "r1_panda_ridge_classes": 22, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 3.6, "secs": 10.7}
+{"idx": 5, "cls": "95cb3f72f3", "tight": 64, "method": "normaliz 3.11.1 (81 ridges, 46 stabilizer orbits)", "ridges": 81, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 46, "r1_panda_ridge_classes": 46, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 6.8, "secs": 20.7}
+{"idx": 6, "cls": "e6de4d68f6", "tight": 64, "method": "normaliz 3.11.1 (74 ridges, 39 stabilizer orbits)", "ridges": 74, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 39, "r1_panda_ridge_classes": 39, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 18.4, "secs": 29.9}
+{"idx": 7, "cls": "df0c6d1ac7", "tight": 68, "method": "normaliz 3.11.1 (114 ridges, 65 stabilizer orbits)", "ridges": 114, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 65, "r1_panda_ridge_classes": 65, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 2.8, "secs": 20.9}
+{"idx": 8, "cls": "92249758b8", "tight": 72, "method": "normaliz 3.11.1 (110 ridges, 27 stabilizer orbits)", "ridges": 110, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 27, "r1_panda_ridge_classes": 27, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 5.2, "secs": 13.7}
+{"idx": 9, "cls": "f2d17a4851", "tight": 72, "method": "normaliz 3.11.1 (82 ridges, 34 stabilizer orbits)", "ridges": 82, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 34, "r1_panda_ridge_classes": 34, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 20.4, "secs": 30.7}
+{"idx": 10, "cls": "f7d8669804", "tight": 72, "method": "normaliz 3.11.1 (135 ridges, 46 stabilizer orbits)", "ridges": 135, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 46, "r1_panda_ridge_classes": 46, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 9.6, "secs": 23.2}
+{"idx": 11, "cls": "7d04124717", "tight": 75, "method": "normaliz 3.11.1 (147 ridges, 83 stabilizer orbits)", "ridges": 147, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 83, "r1_panda_ridge_classes": 83, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 11.4, "secs": 35.6}
+{"idx": 12, "cls": "1ff83ac8a0", "tight": 76, "method": "normaliz 3.11.1 (144 ridges, 57 stabilizer orbits)", "ridges": 144, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 57, "r1_panda_ridge_classes": 57, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 10.8, "secs": 27.7}
+{"idx": 13, "cls": "50ddc33f62", "tight": 80, "method": "normaliz 3.11.1 (355 ridges, 24 stabilizer orbits)", "ridges": 355, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 24, "r1_panda_ridge_classes": 24, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 8.7, "secs": 18.0}
+{"idx": 14, "cls": "95df8e0aa6", "tight": 81, "method": "normaliz 3.11.1 (201 ridges, 52 stabilizer orbits)", "ridges": 201, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 52, "r1_panda_ridge_classes": 52, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 2.8, "secs": 18.8}
+{"idx": 15, "cls": "bf8d88381e", "tight": 82, "method": "normaliz 3.11.1 (112 ridges, 10 stabilizer orbits)", "ridges": 112, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 10, "r1_panda_ridge_classes": 10, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 19.4, "secs": 23.3}
+{"idx": 16, "cls": "f5df7c1384", "tight": 82, "method": "normaliz 3.11.1 (407 ridges, 54 stabilizer orbits)", "ridges": 407, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 54, "r1_panda_ridge_classes": 54, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 7.3, "secs": 24.8}
+{"idx": 17, "cls": "ef361ce423", "tight": 88, "method": "normaliz 3.11.1 (272 ridges, 45 stabilizer orbits)", "ridges": 272, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 45, "r1_panda_ridge_classes": 45, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 13.2, "secs": 27.7}
+{"idx": 18, "cls": "271cfa94f7", "tight": 89, "method": "normaliz 3.11.1 (155 ridges, 42 stabilizer orbits)", "ridges": 155, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 42, "r1_panda_ridge_classes": 42, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 8.0, "secs": 21.0}
+{"idx": 19, "cls": "9d2589ebb2", "tight": 91, "method": "normaliz 3.11.1 (227 ridges, 81 stabilizer orbits)", "ridges": 227, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 81, "r1_panda_ridge_classes": 81, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 11.6, "secs": 35.5}
+{"idx": 20, "cls": "001b715b8e", "tight": 96, "method": "normaliz 3.11.1 (93 ridges, 11 stabilizer orbits)", "ridges": 93, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 11, "r1_panda_ridge_classes": 11, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 1, "same_as_r1": true, "normaliz_secs": 3.2, "secs": 7.9}
+{"idx": 21, "cls": "1788ee8880", "tight": 96, "method": "normaliz 3.11.1 (85 ridges, 10 stabilizer orbits)", "ridges": 85, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 10, "r1_panda_ridge_classes": 10, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 1, "same_as_r1": true, "normaliz_secs": 3.6, "secs": 7.9}
+{"idx": 22, "cls": "7b15f8ebcd", "tight": 104, "method": "normaliz 3.11.1 (1494 ridges, 102 stabilizer orbits)", "ridges": 1494, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 102, "r1_panda_ridge_classes": 102, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 13.3, "secs": 52.4}
+{"idx": 23, "cls": "aba218b230", "tight": 104, "method": "normaliz 3.11.1 (1649 ridges, 113 stabilizer orbits)", "ridges": 1649, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 113, "r1_panda_ridge_classes": 113, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 17.5, "secs": 59.8}
+{"idx": 24, "cls": "e6249874c2", "tight": 105, "method": "normaliz 3.11.1 (1382 ridges, 58 stabilizer orbits)", "ridges": 1382, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 58, "r1_panda_ridge_classes": 58, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 17.8, "secs": 44.3}
+{"idx": 25, "cls": "b05d19bfb7", "tight": 112, "method": "normaliz 3.11.1 (436 ridges, 23 stabilizer orbits)", "ridges": 436, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 23, "r1_panda_ridge_classes": 23, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 30.2, "secs": 41.4}
+{"idx": 26, "cls": "69984b2fab", "tight": 128, "method": "normaliz 3.11.1 (5579 ridges, 51 stabilizer orbits)", "ridges": 5579, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 51, "r1_panda_ridge_classes": 51, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 57.5, "secs": 111.0}
+{"idx": 27, "cls": "970644955c", "tight": 128, "method": "normaliz 3.11.1 (16560 ridges, 21 stabilizer orbits)", "ridges": 16560, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 21, "r1_panda_ridge_classes": 21, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 3, "same_as_r1": true, "normaliz_secs": 156.1, "secs": 282.3}
+{"idx": 28, "cls": "d611b946cc", "tight": 128, "method": "normaliz 3.11.1 (2646 ridges, 57 stabilizer orbits)", "ridges": 2646, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 57, "r1_panda_ridge_classes": 57, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 42.2, "secs": 78.5}
+{"idx": 29, "cls": "ee3493b9c1", "tight": 128, "method": "normaliz 3.11.1 (3406 ridges, 41 stabilizer orbits)", "ridges": 3406, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 41, "r1_panda_ridge_classes": 41, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 2, "same_as_r1": true, "normaliz_secs": 35.8, "secs": 74.6}
+{"idx": 30, "cls": "2e9525c653", "tight": 144, "method": "normaliz 3.11.1 (27981 ridges, 93 stabilizer orbits)", "ridges": 27981, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 93, "r1_panda_ridge_classes": 93, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 260.2, "secs": 525.4}
+{"idx": 31, "cls": "b4e1b64cf3", "tight": 160, "method": "normaliz 3.11.1 (87359 ridges, 136 stabilizer orbits)", "ridges": 87359, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 136, "r1_panda_ridge_classes": 136, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 753.3, "secs": 1418.6}
+{"idx": 32, "cls": "e5ff7ce329", "tight": 160, "method": "normaliz 3.11.1 (64111 ridges, 96 stabilizer orbits)", "ridges": 64111, "invalid_hyperplanes": 0, "non_ridge_hyperplanes": 0, "stabilizer_orbits": 96, "r1_panda_ridge_classes": 96, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "max_neighbour_slack": 4, "same_as_r1": true, "normaliz_secs": 599.4, "secs": 1065.9}
+{"r4_normaliz_classes_checked": 33, "unknown_neighbours": 0, "nonfacet_neighbours": 0, "invalid_or_non_ridge_hyperplanes": 0, "orbit_counts_equal_r1": true, "neighbour_sets_equal_r1": true, "max_neighbour_slack": 4}
+# ====================================================================================================
+# R5 (referee follow-up, 2026-12-11 ET): what "same_as_r1": false in the R3 rows (lines 28-60) means
+# code/r2_closure.py line 46 sets same_as_r1 = (R3 neighbour set == c['neighbour_classes'] in adm_state.json).
+# code/replay.py lines 38-39 build adm_state.json from submission/reps_2244.json alone, with no R1 neighbour lists,
+# so R3 compared every set with [] and printed false for all 33 classes. Below, the saved R3 records
+# (replay_work/r2/NN.json) are compared with the R1 lists in submission/r4_crosscheck.json
+# (normaliz.<idx>.r1_neighbour_classes, r1_panda_ridge_classes). Nothing is recomputed; the R3 output is unchanged.
+# ====================================================================================================
+{"idx": 0, "cls": "5474d52ae0", "tight": 55, "r3_ridge_classes": 15, "r1_ridge_classes": 15, "r3_neighbour_classes": 9, "same_as_r1": true}
+{"idx": 1, "cls": "1d1c68b98c", "tight": 56, "r3_ridge_classes": 34, "r1_ridge_classes": 34, "r3_neighbour_classes": 12, "same_as_r1": true}
+{"idx": 2, "cls": "f5574867bb", "tight": 56, "r3_ridge_classes": 11, "r1_ridge_classes": 11, "r3_neighbour_classes": 6, "same_as_r1": true}
+{"idx": 3, "cls": "39209b8518", "tight": 58, "r3_ridge_classes": 29, "r1_ridge_classes": 29, "r3_neighbour_classes": 10, "same_as_r1": true}
+{"idx": 4, "cls": "01a18745fc", "tight": 60, "r3_ridge_classes": 22, "r1_ridge_classes": 22, "r3_neighbour_classes": 10, "same_as_r1": true}
+{"idx": 5, "cls": "95cb3f72f3", "tight": 64, "r3_ridge_classes": 46, "r1_ridge_classes": 46, "r3_neighbour_classes": 16, "same_as_r1": true}
+{"idx": 6, "cls": "e6de4d68f6", "tight": 64, "r3_ridge_classes": 39, "r1_ridge_classes": 39, "r3_neighbour_classes": 14, "same_as_r1": true}
+{"idx": 7, "cls": "df0c6d1ac7", "tight": 68, "r3_ridge_classes": 65, "r1_ridge_classes": 65, "r3_neighbour_classes": 21, "same_as_r1": true}
+{"idx": 8, "cls": "92249758b8", "tight": 72, "r3_ridge_classes": 27, "r1_ridge_classes": 27, "r3_neighbour_classes": 13, "same_as_r1": true}
+{"idx": 9, "cls": "f2d17a4851", "tight": 72, "r3_ridge_classes": 34, "r1_ridge_classes": 34, "r3_neighbour_classes": 14, "same_as_r1": true}
+{"idx": 10, "cls": "f7d8669804", "tight": 72, "r3_ridge_classes": 46, "r1_ridge_classes": 46, "r3_neighbour_classes": 20, "same_as_r1": true}
+{"idx": 11, "cls": "7d04124717", "tight": 75, "r3_ridge_classes": 83, "r1_ridge_classes": 83, "r3_neighbour_classes": 21, "same_as_r1": true}
+{"idx": 12, "cls": "1ff83ac8a0", "tight": 76, "r3_ridge_classes": 57, "r1_ridge_classes": 57, "r3_neighbour_classes": 21, "same_as_r1": true}
+{"idx": 13, "cls": "50ddc33f62", "tight": 80, "r3_ridge_classes": 24, "r1_ridge_classes": 24, "r3_neighbour_classes": 17, "same_as_r1": true}
+{"idx": 14, "cls": "95df8e0aa6", "tight": 81, "r3_ridge_classes": 52, "r1_ridge_classes": 52, "r3_neighbour_classes": 19, "same_as_r1": true}
+{"idx": 15, "cls": "bf8d88381e", "tight": 82, "r3_ridge_classes": 10, "r1_ridge_classes": 10, "r3_neighbour_classes": 7, "same_as_r1": true}
+{"idx": 16, "cls": "f5df7c1384", "tight": 82, "r3_ridge_classes": 54, "r1_ridge_classes": 54, "r3_neighbour_classes": 24, "same_as_r1": true}
+{"idx": 17, "cls": "ef361ce423", "tight": 88, "r3_ridge_classes": 45, "r1_ridge_classes": 45, "r3_neighbour_classes": 17, "same_as_r1": true}
+{"idx": 18, "cls": "271cfa94f7", "tight": 89, "r3_ridge_classes": 42, "r1_ridge_classes": 42, "r3_neighbour_classes": 15, "same_as_r1": true}
+{"idx": 19, "cls": "9d2589ebb2", "tight": 91, "r3_ridge_classes": 81, "r1_ridge_classes": 81, "r3_neighbour_classes": 19, "same_as_r1": true}
+{"idx": 20, "cls": "001b715b8e", "tight": 96, "r3_ridge_classes": 11, "r1_ridge_classes": 11, "r3_neighbour_classes": 5, "same_as_r1": true}
+{"idx": 21, "cls": "1788ee8880", "tight": 96, "r3_ridge_classes": 10, "r1_ridge_classes": 10, "r3_neighbour_classes": 6, "same_as_r1": true}
+{"idx": 22, "cls": "7b15f8ebcd", "tight": 104, "r3_ridge_classes": 102, "r1_ridge_classes": 102, "r3_neighbour_classes": 28, "same_as_r1": true}
+{"idx": 23, "cls": "aba218b230", "tight": 104, "r3_ridge_classes": 113, "r1_ridge_classes": 113, "r3_neighbour_classes": 29, "same_as_r1": true}
+{"idx": 24, "cls": "e6249874c2", "tight": 105, "r3_ridge_classes": 58, "r1_ridge_classes": 58, "r3_neighbour_classes": 27, "same_as_r1": true}
+{"idx": 25, "cls": "b05d19bfb7", "tight": 112, "r3_ridge_classes": 23, "r1_ridge_classes": 23, "r3_neighbour_classes": 12, "same_as_r1": true}
+{"idx": 26, "cls": "69984b2fab", "tight": 128, "r3_ridge_classes": 51, "r1_ridge_classes": 51, "r3_neighbour_classes": 22, "same_as_r1": true}
+{"idx": 27, "cls": "970644955c", "tight": 128, "r3_ridge_classes": 21, "r1_ridge_classes": 21, "r3_neighbour_classes": 15, "same_as_r1": true}
+{"idx": 28, "cls": "d611b946cc", "tight": 128, "r3_ridge_classes": 57, "r1_ridge_classes": 57, "r3_neighbour_classes": 20, "same_as_r1": true}
+{"idx": 29, "cls": "ee3493b9c1", "tight": 128, "r3_ridge_classes": 41, "r1_ridge_classes": 41, "r3_neighbour_classes": 19, "same_as_r1": true}
+{"idx": 30, "cls": "2e9525c653", "tight": 144, "r3_ridge_classes": 93, "r1_ridge_classes": 93, "r3_neighbour_classes": 32, "same_as_r1": true}
+{"idx": 31, "cls": "b4e1b64cf3", "tight": 160, "r3_ridge_classes": 136, "r1_ridge_classes": 136, "r3_neighbour_classes": 32, "same_as_r1": true}
+{"idx": 32, "cls": "e5ff7ce329", "tight": 160, "r3_ridge_classes": 96, "r1_ridge_classes": 96, "r3_neighbour_classes": 34, "same_as_r1": true}
+{"r5_classes_compared": 33, "ridge_class_counts_equal_r1": 33, "neighbour_sets_equal_r1": 33, "r3_unknown_neighbours": 0}
+# R3 replay verdict above, repeated unchanged so that the last line remains the replay verdict:
+{"problem": "PC-863", "scenario": "(X,Y,A,B)=(2,2,4,4)", "facet_classes": 34, "facets": 11665992, "reps_ok": true, "closure": {"classes_checked": 33, "unknown_neighbours": 0, "methods": ["cdd", "panda"]}, "ns_vertex_classes": 4, "ns_nonlocal_classes_with_known_witness": true, "complete": true, "seconds": 6470}
