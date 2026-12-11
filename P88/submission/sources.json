@@ -1,0 +1,121 @@
+{
+  "checked_date": "2026-12-03",
+  "method": "Anonymous HTTP GET. SHA-256 and bytes refer to the response observed on that date. No document bodies are distributed.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2309.15145",
+      "http_status": 200,
+      "bytes": 39399,
+      "sha256": "3dc1d53f267eb7fba8bb6854e96885254f60015123d74c5df1368c530e75ba80"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.13029v4",
+      "http_status": 200,
+      "bytes": 751729,
+      "sha256": "3bcc08be9bb1958e30068d708c70a4038b48bc2ddfbe2cb03a60345634336c4e"
+    },
+    {
+      "url": "https://arxiv.org/html/2501.17222v1",
+      "http_status": 200,
+      "bytes": 655144,
+      "sha256": "69aabe7d20d3c5787c664d6a9e5905fef9aead5a576dd664430bad3e5a50ec53"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1107.2940",
+      "http_status": 200,
+      "bytes": 544782,
+      "sha256": "6746dad4985683f11795aa24e7fa1ac6215428a164cef84f60bb7a1ea50e162c"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1505.07839",
+      "http_status": 200,
+      "bytes": 1380527,
+      "sha256": "e706fc866513514b057c8163c7bcdd9a65ad3316edea99de6d40b888e1df3965"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.04558",
+      "http_status": 200,
+      "bytes": 723087,
+      "sha256": "6e05547a0c42aa8b9a69a26110ec1ff2bbcc2be11c644a97e0ac974f9eeeecd5"
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/OpenPhysics-Bench/frontier-hec-klein-bottle/tree/main/task",
+      "http_status": 200,
+      "bytes": 202,
+      "sha256": "208b99968764f088b4512ff10efde028ff5bdc5907063d40921bb022297975a1",
+      "public_tree_entries": [
+        {
+          "type": "file",
+          "oid": "5308d886789da54a5fb6c9e075e2d2e043ebb855",
+          "size": 48650,
+          "path": "task/check.py"
+        },
+        {
+          "type": "file",
+          "oid": "4ad09103012c7377e899344b43e6852a4a5cb969",
+          "size": 10604,
+          "path": "task/task.md"
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/frontier-hec-klein-bottle",
+      "http_status": 200,
+      "bytes": 128497,
+      "sha256": "41cb263b0dd842f10f14cc4f85158732e9669ca8d1475d5b19ee822236bed597"
+    },
+    {
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/frontier-hec-klein-bottle/resolve/main/task/check.py",
+      "http_status": 401,
+      "error_code": "GatedRepo"
+    },
+    {
+      "url": "https://huggingface.co/datasets/OpenPhysics-Bench/frontier-hec-klein-bottle/resolve/main/task/task.md",
+      "http_status": 401,
+      "error_code": "GatedRepo"
+    },
+    {
+      "url": "https://openrsi.foundation/openrsi-physics/#task-frontier-hec-klein-bottle",
+      "http_status": 200,
+      "bytes": 399545,
+      "sha256": "b0b4fedd16f7432924243d689ed8bfce9f342550c1c76f00f7af2f59f10b3884"
+    },
+    {
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons.json",
+      "http_status": 200,
+      "bytes": 207313,
+      "sha256": "8b5876f657f7b3808e94e22e74572ad799b461150c2de74f8c09cd1b3bd3859c",
+      "verified_page_fragment": "#task-frontier-hec-klein-bottle"
+    },
+    {
+      "url": "https://openrsi.foundation/openrsi-physics/data/tasks.json",
+      "http_status": 200,
+      "bytes": 817117,
+      "sha256": "2a465a2938c4d00f539c3796c307eaa627e9f6900ca317b7184ebd6ccb1b07c5"
+    },
+    {
+      "url": "https://openrsi.foundation/openrsi-physics/join.txt",
+      "http_status": 200,
+      "bytes": 19547,
+      "sha256": "5c89eae6305aee11523a9cf18c9f7065980fe3f966a82a2b8904765d5754109e"
+    },
+    {
+      "url": "https://users.cecs.anu.edu.au/~bdm/data/graph8.g6",
+      "http_status": 200,
+      "bytes": 86422,
+      "sha256": "546a249902101c97d3aa590f93e53366854bd0a6f405aa59bdb32d25c57f845a"
+    },
+    {
+      "url": "https://users.cecs.anu.edu.au/~bdm/data/graphs.html",
+      "http_status": 200,
+      "bytes": 25607,
+      "sha256": "0da081832a6792c23b9764c7dfc8576a52fd848402c7f3a63d258c5d879d29fa"
+    },
+    {
+      "url": "https://www.cis.upenn.edu/~jean/surfclassif-root.pdf",
+      "http_status": 200,
+      "bytes": 3653732,
+      "sha256": "9ed2237db5452d291704ade393e6e1d8456741c739f2bd6afc662f1efae4fca1"
+    }
+  ]
+}

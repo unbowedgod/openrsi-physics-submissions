@@ -1,0 +1,17 @@
+seg  0 N 0 p 6 q 0.50: h = 1.500e-02 (R 3.000e-02), ref steps 2, low-order max rad 3.25e-03, ref max rad 5.91e-26, contains ref: True, max |error| / tail bound = 2.24e-08
+seg  1 N 0 p 6 q 0.50: h = 7.500e-03 (R 1.500e-02), ref steps 2, low-order max rad 3.88e-03, ref max rad 7.05e-26, contains ref: True, max |error| / tail bound = 3.59e-08
+seg  2 N 0 p 6 q 0.50: h = 9.375e-04 (R 1.875e-03), ref steps 3, low-order max rad 1.54e-02, ref max rad 4.19e-25, contains ref: True, max |error| / tail bound = 9.99e-08
+seg  3 N 0 p 6 q 0.50: h = 1.875e-03 (R 3.750e-03), ref steps 2, low-order max rad 5.94e-03, ref max rad 1.08e-25, contains ref: True, max |error| / tail bound = 7.35e-08
+seg  4 N 0 p 6 q 0.50: h = 1.500e-02 (R 3.000e-02), ref steps 3, low-order max rad 4.42e-03, ref max rad 1.17e-25, contains ref: True, max |error| / tail bound = 2.66e-08
+seg  5 N 0 p 6 q 0.50: h = 1.875e-03 (R 3.750e-03), ref steps 2, low-order max rad 5.94e-03, ref max rad 1.08e-25, contains ref: True, max |error| / tail bound = 7.78e-08
+seg  6 N 0 p 6 q 0.50: h = 9.375e-04 (R 1.875e-03), ref steps 2, low-order max rad 1.54e-02, ref max rad 2.82e-25, contains ref: True, max |error| / tail bound = 9.20e-08
+seg  7 N 0 p 6 q 0.50: h = 7.500e-03 (R 1.500e-02), ref steps 3, low-order max rad 3.88e-03, ref max rad 1.08e-25, contains ref: True, max |error| / tail bound = 3.48e-08
+seg  8 N 0 p 6 q 0.50: h = 1.500e-02 (R 3.000e-02), ref steps 2, low-order max rad 3.25e-03, ref max rad 5.91e-26, contains ref: True, max |error| / tail bound = 2.24e-08
+seg  9 N 0 p 6 q 0.50: h = 7.500e-03 (R 1.500e-02), ref steps 2, low-order max rad 6.85e-03, ref max rad 1.25e-25, contains ref: True, max |error| / tail bound = 3.60e-08
+seg 10 N 0 p 6 q 0.50: h = 9.375e-04 (R 1.875e-03), ref steps 3, low-order max rad 7.76e-03, ref max rad 2.11e-25, contains ref: True, max |error| / tail bound = 9.99e-08
+seg 11 N 0 p 6 q 0.50: h = 1.875e-03 (R 3.750e-03), ref steps 2, low-order max rad 3.09e-03, ref max rad 5.61e-26, contains ref: True, max |error| / tail bound = 7.34e-08
+seg 12 N 0 p 6 q 0.50: h = 1.500e-02 (R 3.000e-02), ref steps 3, low-order max rad 7.29e-03, ref max rad 1.88e-25, contains ref: True, max |error| / tail bound = 2.65e-08
+seg 13 N 0 p 6 q 0.50: h = 1.875e-03 (R 3.750e-03), ref steps 2, low-order max rad 3.09e-03, ref max rad 5.62e-26, contains ref: True, max |error| / tail bound = 7.78e-08
+seg 14 N 0 p 6 q 0.50: h = 9.375e-04 (R 1.875e-03), ref steps 2, low-order max rad 7.76e-03, ref max rad 1.42e-25, contains ref: True, max |error| / tail bound = 9.20e-08
+seg 15 N 0 p 6 q 0.50: h = 7.500e-03 (R 1.500e-02), ref steps 3, low-order max rad 6.85e-03, ref max rad 1.90e-25, contains ref: True, max |error| / tail bound = 3.49e-08
+all contained; largest error/bound ratio 9.99e-08

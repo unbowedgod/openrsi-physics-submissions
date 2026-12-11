@@ -1,0 +1,449 @@
+PC-657 | Round 4 local partial-result checks | 2026-12-03
+Official verification: unavailable. The five official file requests returned HTTP 401.
+This transcript records the standalone Python checks and ten Lean sublemmas. The probabilistic proofs are in submission/proof.md.
+
+Run 1 | Packaged directory | Windows single logical CPU
+The README PowerShell command set the shell affinity, checked inheritance, and restored the original mask on exit.
+Child process affinity mask 0x1
+The local host name, package root and interpreter path have been normalized. All component stdout, exits, hashes, Lean versions and axiom reports follow.
+
+PC-657 R3 offline exact replay 2026-12-03T21:43:54.022158+00:00
+host <host> system Windows-10-10.0.26200-SP0
+cwd submission scratch .verify
+driver command "python" -I -B -X utf8 submission/r3_replay.py --output .verify
+Pure Python, no numerical library, solver process or worker pool. Lean uses -j1.
+Python 3.11.15 (main, Jun  2 2026, 22:29:49) [MSC v.1944 64 bit (AMD64)] executable python
+SHA256 b8e4896d02a0f447c00ed2009d67732be4b8648ae8b4ed6cbbc30ce5e6016287 r3_strips.py
+$ "python" -I -B -X utf8 "submission\r3_strips.py"
+{
+  "cross_ratios": {
+    "h1 caps 0,0": "9/4",
+    "h1 caps 0,1": "4",
+    "h1 caps 0,5": "9/4",
+    "h1 caps 5,5": "16/9",
+    "h2 caps 0,0": "49/4",
+    "h2 caps 0,1": "49/4",
+    "h2 caps 0,5": "25/4",
+    "h2 caps 5,5": "169/36",
+    "h3 caps 0,0": "21",
+    "h3 caps 0,1": "25"
+  },
+  "clipped_conditional_counts": {
+    "four_column_fixtures": 512,
+    "endpoint_pairs": 8713,
+    "legal_fillings": 90825
+  },
+  "fixed_free_seams": {
+    "columns": 11,
+    "radius": 1,
+    "guard": 4,
+    "Z_fixed_mixed_free": [
+      [
+        12600700250,
+        23218623442,
+        35099021941
+      ],
+      [
+        12593142572,
+        23207215151,
+        35099021941
+      ]
+    ],
+    "TV_left_right_both_by_wall": [
+      [
+        "700313698839305261/146285457105132630250",
+        "1306700239343956866/407475486815287470461",
+        "2379432802336087089/442272254546714185250"
+      ],
+      [
+        "1324114613923701649/292251769095621508372",
+        "2875217571036283125/814550553774456628091",
+        "1181169028558382291/221003493720384586126"
+      ]
+    ]
+  },
+  "surface": {
+    "B": "7",
+    "K_coarse": "16",
+    "one_end_wall_excess": "120592841777/311040000",
+    "L": 33554432,
+    "A": 67108864,
+    "S_ceiling": "209714108544/3125",
+    "unweighted_margin_at_least": "1091456/3125",
+    "weighted_margin_at_least": "13777217054/48828125"
+  }
+}
+exit 0
+SHA256 c678910f6141721de2206f3adcaaa8aa1e2bee0011dccbd44f9ffa519a74ea8e r3_holes.py
+$ "python" -I -B -X utf8 "submission\r3_holes.py"
+{
+  "mixed_shell_cases": [
+    {
+      "y": 0,
+      "sampled_shell_color": 0,
+      "Z_filled": 241840,
+      "Z_pinned": 21832,
+      "target_counts": [
+        5916,
+        7072,
+        0,
+        2520,
+        6324
+      ],
+      "P_fix": "2729/30230"
+    },
+    {
+      "y": 0,
+      "sampled_shell_color": 1,
+      "Z_filled": 161644,
+      "Z_pinned": 10916,
+      "target_counts": [
+        2958,
+        3536,
+        0,
+        1260,
+        3162
+      ],
+      "P_fix": "2729/40411"
+    },
+    {
+      "y": 1,
+      "sampled_shell_color": 0,
+      "Z_filled": 164857,
+      "Z_pinned": 12030,
+      "target_counts": [
+        3630,
+        3240,
+        0,
+        1539,
+        3621
+      ],
+      "P_fix": "12030/164857"
+    },
+    {
+      "y": 1,
+      "sampled_shell_color": 1,
+      "Z_filled": 241698,
+      "Z_pinned": 24060,
+      "target_counts": [
+        7260,
+        6480,
+        0,
+        3078,
+        7242
+      ],
+      "P_fix": "4010/40283"
+    }
+  ],
+  "adjacent_incompatible_holes": [
+    {
+      "wall_color": 0,
+      "simultaneous_pin_probability": "0",
+      "Z_filled": 225325,
+      "Z_clipped": 5918,
+      "E_weight": "5918/225325",
+      "clipped_target_counts": [
+        1785,
+        0,
+        0,
+        1494,
+        2639
+      ]
+    },
+    {
+      "wall_color": 1,
+      "simultaneous_pin_probability": "0",
+      "Z_filled": 218199,
+      "Z_clipped": 5264,
+      "E_weight": "5264/218199",
+      "clipped_target_counts": [
+        1623,
+        0,
+        0,
+        1314,
+        2327
+      ]
+    }
+  ],
+  "forced_arm_Hamming_costs": [
+    1,
+    3,
+    4
+  ]
+}
+exit 0
+SHA256 f3b7f53a42d86d6a849e4c57b33b7ba9f1019471454d1f64c41ea3bbd3fccb73 r3_plaquette.py
+$ "python" -I -B -X utf8 "submission\r3_plaquette.py"
+{
+  "normalized_rims": 78125,
+  "proper_pairs": 24000,
+  "distinct_local_restrictions": 16875,
+  "transport_problems": 989,
+  "proper_orbits": 757,
+  "maximum": "13/16",
+  "maximizing_raw_pairs": 48,
+  "maximizing_proper_pairs": 12,
+  "witness_supports": [
+    32,
+    32
+  ],
+  "witness_clockwise_site_TV": [
+    "1/2",
+    "1/8",
+    "1/16",
+    "1/8"
+  ]
+}
+exit 0
+SHA256 ed935bbedfb1d2131807b39656fec638e4d0b22e51ff98e880d755308aad2611 r3_joint.py
+$ "python" -I -B -X utf8 "submission\r3_joint.py"
+{
+  "anchors": 1152,
+  "contain_origin": 12,
+  "unaffected_rim": 1124,
+  "rim_sees_origin": 16,
+  "pair_intersections_zero_one_two": [
+    21,
+    4,
+    7
+  ],
+  "columns": [
+    "x",
+    "y",
+    "Z0",
+    "sum0",
+    "Z1",
+    "sum1"
+  ],
+  "blocks": [
+    [
+      -6,
+      -1,
+      276973,
+      1975156,
+      217201,
+      1392748
+    ],
+    [
+      -6,
+      0,
+      400962,
+      2210891,
+      316507,
+      1520737
+    ],
+    [
+      -5,
+      -2,
+      177756,
+      941581,
+      171765,
+      792954
+    ],
+    [
+      -5,
+      1,
+      146174,
+      822057,
+      140925,
+      687781
+    ],
+    [
+      -4,
+      -2,
+      214930,
+      1274706,
+      213352,
+      1105129
+    ],
+    [
+      -4,
+      1,
+      197138,
+      1160417,
+      196232,
+      1006724
+    ],
+    [
+      -3,
+      -2,
+      291636,
+      1847095,
+      268032,
+      1497413
+    ],
+    [
+      -3,
+      1,
+      180795,
+      1066250,
+      169120,
+      869801
+    ],
+    [
+      -2,
+      -2,
+      199182,
+      1339955,
+      181799,
+      1085399
+    ],
+    [
+      -2,
+      1,
+      116945,
+      745021,
+      108478,
+      607769
+    ],
+    [
+      -1,
+      -2,
+      322860,
+      2420807,
+      279317,
+      1886112
+    ],
+    [
+      -1,
+      1,
+      218164,
+      1436191,
+      189345,
+      1103914
+    ],
+    [
+      0,
+      -2,
+      253888,
+      1546323,
+      234881,
+      1246857
+    ],
+    [
+      0,
+      1,
+      241691,
+      1609488,
+      224088,
+      1314983
+    ],
+    [
+      1,
+      -1,
+      116821,
+      788196,
+      151233,
+      902542
+    ],
+    [
+      1,
+      0,
+      121812,
+      864577,
+      156202,
+      989085
+    ]
+  ],
+  "fillings_represented": 6696204,
+  "J": "59534678560316276211688694620327027729335320486003045164088421108733943967696823952882006490977872211507842406300414873686013686692618997044479/4960549366256889330977190753413975021972931395884248540413774431690697161781705897906596491114781986350965568657129012823174863391583764268800",
+  "dual_lower_bound": "5714560956093170113525686153512258552778477111794046381235791273236128708398841547566402006361829336651608590675427489492105357953098110263476479/5714552869927936509285723747932899225312816968058654318556668145307683130372525194388399157764228848276312335093012622772297442627104496437657600",
+  "excess_above_threshold": "3732156189830425821051853846627640624676128966197036461647233871822771437561214154951080367618102952350937625382834684956155304682294901223/142863821748198412732143093698322480632820424201466357963916703632692078259313129859709978944105721206907808377325315569307436065677612410941440000"
+}
+exit 0
+The sixteen Lean row literals equal the independent block counts and observable sums.
+SHA256 e3bf95d8ffb43b6f5bceaa9b9efd7a5ceae5cc230d4f9f20e884d782cf12e397 r3_cert.lean
+$ elan run leanprover/lean4:v4.33.1 lean --version
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+exit 0
+$ elan run leanprover/lean4:v4.33.1 lean -j1 r3_cert.lean
+'PC657R3.sharpMinor' does not depend on any axioms
+'PC657R3.chordBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.telescopingCoefficient' depends on axioms: [propext, Quot.sound]
+'PC657R3.tailCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.endValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.surfaceValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.ordinaryMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.weightedMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.validCounts' does not depend on any axioms
+'PC657R3.strictDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ elan run leanprover/lean4:v4.36.0 lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+$ elan run leanprover/lean4:v4.36.0 lean -j1 r3_cert.lean
+'PC657R3.sharpMinor' does not depend on any axioms
+'PC657R3.chordBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.telescopingCoefficient' depends on axioms: [propext, Quot.sound]
+'PC657R3.tailCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.endValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.surfaceValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.ordinaryMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.weightedMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC657R3.validCounts' does not depend on any axioms
+'PC657R3.strictDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+Lean axioms printed for 10 declarations on each toolchain.
+SHA256 feab890ee098323bbb7561798ed6cb8b205791849959e2d282999be2e94039b7 r3_exact.json
+PASS elapsed seconds 111.766
+Driver exit 0
+Exact JSON SHA-256 feab890ee098323bbb7561798ed6cb8b205791849959e2d282999be2e94039b7
+
+Run 2 | Clean directory with the six packaged core files only
+Inputs: r3_cert.lean, r3_holes.py, r3_joint.py, r3_plaquette.py, r3_replay.py, r3_strips.py
+The copy matched the six input files byte for byte. All outputs went to a separate, initially empty directory.
+Child process affinity mask 0x1
+$ python -I -B -X utf8 ./r3_replay.py --output ../clean-output
+Driver exit 0
+PASS elapsed seconds 50.625
+8 subprocess exits 0; both sets of 10 axiom reports exactly match Run 1.
+All four exact component outputs and aggregate JSON match Run 1 and the Round 3 deterministic result byte for byte.
+Exact JSON SHA-256 feab890ee098323bbb7561798ed6cb8b205791849959e2d282999be2e94039b7
+
+Package review
+Witness patch, all 56 masks, both score tables and all 16 printed rows matched the executable data.
+The 16 computed rows also matched the earlier direct depth-first enumeration.
+Prior work inventory: 137 files, SHA-256 08ebd7cf3f27d0baf15bad5977bd218755886afea1948477c23f2f1a2f93cda2.
+Local Markdown links: 33 occurrences; package destinations resolved.
+Public source URLs: 17 distinct destinations, each HTTP 200. The catalog confirms the PC-657 client-side card route.
+The following SHA-256 values are for the fetched response bytes.
+# HTTP  SHA-256  URL
+200 e5b86eba94ad2d61b8c9850867e8221226bbfc8c14963cf4c66ecdc5f9be44a7 https://arxiv.org/html/2001.11566v2
+200 a1f1a9a1db621ddef30065ea418eb6f970f7bd3698c3518826629de6be516a3a https://arxiv.org/html/2611.35288v1
+200 a1f1a9a1db621ddef30065ea418eb6f970f7bd3698c3518826629de6be516a3a https://arxiv.org/html/2611.35288v1#S3.SS1
+200 a4439b10f28471c3469cd064ed043744d09eb0e101530079e9c3ca07300066fa https://arxiv.org/pdf/cond-mat/0508737
+200 9d1cf2dce92cae7fe3f5be836c5f123a4c2fd1327edf911565d09673540447ed https://arxiv.org/pdf/math-ph/0507067
+200 7f852c2d581a92cb1d4c226bb8f74961a65281f2ebe1c83639788d479e8d9e06 https://arxiv.org/src/2611.35288v1/anc/README.txt
+200 a540575e42fa029b56533411b047e8840d5d3a92360469f1cb85b728313c6c27 https://arxiv.org/src/2611.35288v1/anc/SHA256SUMS
+200 f8f1da91f39c2fcca9308d6442189ee5388ffb273838805e4633ffab8caa98c4 https://arxiv.org/src/2611.35288v1/anc/center.cpp
+200 e56cf884b56e531d79a40c9d410f752153a0aa1431d9c827ec6066c3fc7fb72f https://arxiv.org/src/2611.35288v1/anc/check.sh
+200 9c5dc6ef6e67418214d72bcd2fe8a3d0c515814d15d6bd40806ea9aeac8cc97d https://arxiv.org/src/2611.35288v1/anc/half_strip.cpp
+200 9d9d5a8dbece7d3323fe2d400a1d0f71f3ef80b83a5e7417ffd2c9d0c9a1dbff https://arxiv.org/src/2611.35288v1/anc/transfer.hpp
+200 bb26fffaa46a4a63de940b6bbc0648c2a4b8bb5c9948aeda9d396a5eb9b83577 https://github.com/OpenRSI-Foundation/physics-commons/issues/100
+200 d9e400bb437b213793c4774990901eadebbbc8f012625f1f523d597b69144fda https://huggingface.co/api/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/d7cc5a3a65a28bb5ae9d34a018a42f370c3436a9/tasks/PC-000657?recursive=true
+200 b0b4fedd16f7432924243d689ed8bfce9f342550c1c76f00f7af2f59f10b3884 https://openrsi.foundation/openrsi-physics/#commons/p/PC-657
+200 d5bd607d2f938cf8ac7a25a85cf09226b6332c53a5d40a205154ed3797c3b679 https://openrsi.foundation/openrsi-physics/data/commons_founding.json
+200 5c89eae6305aee11523a9cf18c9f7065980fe3f966a82a2b8904765d5754109e https://openrsi.foundation/openrsi-physics/join.txt
+200 77acdf9054b2036b394420355c216cc5563ae2123c7f08d8dc976b4dcb12fa00 https://www.ias.edu/sites/default/files/math/csdm/04-05/dweitz_combinatorial_criteria_for_uniqueness.pdf
+
+Round 4 official access checks at pinned tree revision d7cc5a3a65a28bb5ae9d34a018a42f370c3436a9
+HTTP 401 environment/task/task.md
+HTTP 401 environment/task/files/lean/Challenge.lean
+HTTP 401 tests/verifier/lean/Challenge.lean
+HTTP 401 tests/verifier/statement.md
+HTTP 401 tests/verifier/check.py
+
+Package SHA-256 manifest (all files except this receipt)
+BEGIN SHA256SUMS
+f89df69c6ad3d3517d759e0c3ad6f054b2dd2f252b6835d8f994885abc7226a9  README.md
+49b770e9d5d6dff74e046a0a7c36dfafad67855747a1b23c4d0326d97e5126c8  issue_draft.md
+6f8221a2d91e6a54af16cd7fd740fcaf2d3ec09c84734a5d0f7e575f6ffd2df5  log.md
+5f0091df86f39ee6e87712c65dc53973d833a90255df7895b9d1c05d6146b2bb  submission/proof.md
+e3bf95d8ffb43b6f5bceaa9b9efd7a5ceae5cc230d4f9f20e884d782cf12e397  submission/r3_cert.lean
+c678910f6141721de2206f3adcaaa8aa1e2bee0011dccbd44f9ffa519a74ea8e  submission/r3_holes.py
+ed935bbedfb1d2131807b39656fec638e4d0b22e51ff98e880d755308aad2611  submission/r3_joint.py
+f3b7f53a42d86d6a849e4c57b33b7ba9f1019471454d1f64c41ea3bbd3fccb73  submission/r3_plaquette.py
+5dababb2198b43316f1979ea78f3d5300edf3ba5291614bfd2c4e8f79606f9f7  submission/r3_replay.py
+b8e4896d02a0f447c00ed2009d67732be4b8648ae8b4ed6cbbc30ce5e6016287  submission/r3_strips.py
+END SHA256SUMS
+Local package checks: PASS.

@@ -1,0 +1,2 @@
+R1 (192 bit, p 40, q 1/4) vs R3 (160 bit, p 32, q 0.18) jets: all 16x4x35 coefficients overlap: True; max |mid diff|/(rad sum) = 0.000
+R1 (p 64, q 1/4) vs R3 (p 72, q 0.2) point images overlap: True

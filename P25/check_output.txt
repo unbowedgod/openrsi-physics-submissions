@@ -1,0 +1,57 @@
+P25 clean replay 2026-12-11T04:53:33Z  Python 3.11.15 numpy 2.4.6 scipy 1.17.1 mpmath 1.3.0 numba 0.65.1
+$ python -I code/replay.py
+input ff3c365bba7e2b4a896b64c6e89bedf4b19dc1cfa0976101f8e6eee997d6b5e3  inputs/cohn_3_72.txt
+input 2fe4b39d65c13c5fbd1c5e30eb10e39bf85761d43eb08142178b0f71a233ea57  inputs/cohn_3_85.txt
+input 424f97037e9d08b3e04f61efe399f79ba31417d0ee34db25e2343ce1cdb0f9d6  inputs/cohn_3_100.txt
+input 9d5ad28c912bc26cc2de4d7fea496eefc0fc9eb8ef4fdf58e477ee8fe0c490a3  inputs/cohn_3_110.txt
+input dfab02a80d9517b1d5da7c5cf4011790b136a31e0e1039493c16166975d1018f  inputs/cohn_3_130.txt
+input 52b0459930f45393f5790f184ec29b93fed89afdfcd698ac74b7924ee6e513d4  inputs/cohn_3_150.txt
+input a94a42fbb3e887c5ca6185f82073a6fcd6e0b5aaeb28898183340211f37a142d  inputs/cohn_3_161.txt
+input 665ff35354ee36ceb973b9f1b90851fb208b037b6dec36e524b70c5b762ef589  inputs/cohn_3_218.txt
+input 4fe70d312c607907bf484853b6fa869e50d185c428c7a1e6057b2c072728bb9a  inputs/cohn_3_250.txt
+input fcb97ca6529f21f191bc3c99dc96e6c6c86d8d3e6c197d9d4c1d11fad0cb799d  inputs/cohn_3_400.txt
+$ python opt.py 400 mbh 1e9 51 inputs/cohn_3_400.txt 250 replay_400.txt
+N=400 mbh start maxcos=0.9828827912808881 table=0.982882791368
+  ** k=4 loc0.1/3.0 maxcos 0.9828827562518815 gain_vs_table=+3.512e-08 t=6s
+  ** k=5 loc0.01/3.0 maxcos 0.9828827537023133 gain_vs_table=+3.767e-08 t=9s
+  ** k=7 glob0.003 maxcos 0.9828827537015362 gain_vs_table=+3.767e-08 t=13s
+  ** k=20 glob0.001 maxcos 0.9828827537014742 gain_vs_table=+3.767e-08 t=28s
+  ** k=24 loc0.1/3.0 maxcos 0.9828826622148615 gain_vs_table=+1.292e-07 t=39s
+  ** k=26 loc0.03/2.0 maxcos 0.9828826610447201 gain_vs_table=+1.303e-07 t=45s
+  ** k=30 loc0.03/2.0 maxcos 0.9828826587373778 gain_vs_table=+1.326e-07 t=53s
+  ** k=34 glob0.001 maxcos 0.9828826587371561 gain_vs_table=+1.326e-07 t=60s
+  ** k=64 loc0.03/2.0 maxcos 0.9828826587371330 gain_vs_table=+1.326e-07 t=100s
+  it=100 slp=34 best=0.9828826587371330 t=152s glob0.001:2/8 glob0.003:1/11 loc0.01/3.0:1/5 loc0.03/2.0:3/6 loc0.1/3.0:2/4
+  ** k=109 loc0.2/2.0 maxcos 0.9828826423451698 gain_vs_table=+1.490e-07 t=166s
+  ** k=111 glob0.001 maxcos 0.9828826423448167 gain_vs_table=+1.490e-07 t=169s
+  ** k=184 loc0.03/2.0 maxcos 0.9828826423448148 gain_vs_table=+1.490e-07 t=285s
+  it=200 slp=70 best=0.9828826423448148 t=313s glob0.001:3/18 glob0.003:1/24 loc0.01/3.0:1/7 loc0.03/2.0:4/9 loc0.1/3.0:2/10 loc0.2/2.0:1/17
+  ** k=243 glob0.003 maxcos 0.9828826423447604 gain_vs_table=+1.490e-07 t=380s
+N=400 mbh done it=250 best=0.9828826423447604 gain_vs_table=+1.490e-07
+N=72..250 in submission/tammes.json are the table codes verbatim
+N=400 regenerated vs submitted: max |coordinate difference| = 0.000e+00
+N= 72 maxcos 0.90684928544443993988  angle 0.435049253067474777 rad  live 0.906849285445 (cos diff 5.601e-13, angle diff 1.329e-12 rad)  frozen 0.906849285445 (cos diff 5.601e-13)  -> matches live table (within rounding)
+N= 85 maxcos 0.92200402634177031482  angle 0.397571378988901908 rad  live 0.922004026342 (cos diff 2.297e-13, angle diff 5.932e-13 rad)  frozen 0.922004026342 (cos diff 2.297e-13)  -> matches live table (within rounding)
+N=100 maxcos 0.93338512890256899072  angle 0.367063720554680644 rad  live 0.933385128903 (cos diff 4.31e-13, angle diff 1.201e-12 rad)  frozen 0.933385128903 (cos diff 4.31e-13)  -> matches live table (within rounding)
+N=110 maxcos 0.93902629086282471044  angle 0.351008883601246361 rad  live 0.939026290863 (cos diff 1.753e-13, angle diff 5.098e-13 rad)  frozen 0.939026290863 (cos diff 1.753e-13)  -> matches live table (within rounding)
+N=130 maxcos 0.94826630931409099391  angle 0.323066591014066652 rad  live 0.948266309315 (cos diff 9.09e-13, angle diff 2.863e-12 rad)  frozen 0.948266309315 (cos diff 9.09e-13)  -> matches live table (within rounding)
+N=150 maxcos 0.95502089389951013066  angle 0.30106609423510449 rad  live 0.955020893900 (cos diff 4.899e-13, angle diff 1.652e-12 rad)  frozen 0.955020893900 (cos diff 4.899e-13)  -> matches live table (within rounding)
+N=161 maxcos 0.95812715988111140289  angle 0.290407886047290351 rad  live 0.958127159882 (cos diff 8.886e-13, angle diff 3.103e-12 rad)  frozen 0.958127174616 (cos diff 1.473e-8)  -> matches live table (within rounding)
+N=218 maxcos 0.96888199514470257187  angle 0.250122953740451498 rad  live 0.968881995145 (cos diff 2.974e-13, angle diff 1.202e-12 rad)  frozen 0.968881995145 (cos diff 2.974e-13)  -> matches live table (within rounding)
+N=250 maxcos 0.97280086199935865604  angle 0.233766289469542643 rad  live 0.972800862000 (cos diff 6.413e-13, angle diff 2.769e-12 rad)  frozen 0.972802667761 (cos diff 1.806e-6)  -> matches live table (within rounding)
+N=400 maxcos 0.9828826423447604259  angle 0.185291207492837493 rad  live 0.982882791368 (cos diff 1.49e-7, angle diff 8.089e-7 rad)  frozen 0.982905526758 (cos diff 2.288e-5)  -> BEATS live table
+
+$ python -I code/r2.py replay_400.txt inputs/cohn_3_400.txt
+candidate maxcos 0.9828826423447604   table code maxcos 0.9828827913678508   diff 1.4902e-07
+alignment to table code (same point order, global rotation 7.961e-03 rad removed): per-point displacement max 8.227e-03 rad, median 4.597e-04, >1e-3 rad: 28 points (min angle ~0.1853 rad)
+contact graphs: candidate 790, table 787, common 770, only candidate 20, only table 17
+candidate: tol 1e-12: contacts 790, rattlers (deg 0) 4, max deg 5
+candidate: tol 1e-10: contacts 790, rattlers (deg 0) 4, max deg 5
+candidate: tol 1e-08: contacts 790, rattlers (deg 0) 4, max deg 5
+candidate: KKT LP over 790 contacts: min ||sum lam grad||_1 = 0.000e+00 with sum lam = 1, 790 positive multipliers, lam range [1.23e-06, 4.57e-03]
+table: tol 1e-12: contacts 787, rattlers (deg 0) 5, max deg 5
+table: tol 1e-10: contacts 787, rattlers (deg 0) 5, max deg 5
+table: tol 1e-08: contacts 787, rattlers (deg 0) 5, max deg 5
+table: KKT LP over 787 contacts: min ||sum lam grad||_1 = 3.346e-07 with sum lam = 1, 787 positive multipliers, lam range [1.02e-06, 4.92e-03]
+SLSQP from candidate+N(0,1e-07): maxcos 0.9828826423446969 (candidate 0.9828826423447604) [Positive directional derivative for linesearch]
+SLSQP from candidate+N(0,1e-06): maxcos 0.9828826423446969 (candidate 0.9828826423447604) [Positive directional derivative for linesearch]

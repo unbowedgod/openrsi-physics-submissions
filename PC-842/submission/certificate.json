@@ -1,0 +1,20 @@
+{
+  "problem": "PC-842 kagome bond percolation threshold",
+  "claim": "p_c(kagome, bond) < 21019/40000 = 0.525475",
+  "method": "two-terminal substitution comparison of a 2-cell kagome block with the matching 2-cell block of the (s,t) martini lattice (cells of Wierman-Yu-Huang 2015 fig. 3; two-terminal criterion of Napoles-Duarte, Physics Commons #221)",
+  "martini_critical_polynomial": "F(s,t) = 2s^3t^3 - 3s^3t^2 - 3s^2t^3 + 3s^2t^2 + 3s^2t - 1 (F>0 supercritical)",
+  "rows": [
+    {"name": "main: 2-cell upper witness", "cells": 2, "side": "upper",
+     "p": "21019/40000", "s": "64597/80000", "t": "524989/1000000", "exterior": "all", "expected_valid": true},
+    {"name": "control: #221 upper witness, 1 cell", "cells": 1, "side": "upper",
+     "p": "525533999/1000000000", "s": "101/125", "t": "262139/500000", "exterior": "all", "expected_valid": true},
+    {"name": "control: #221 lower witness, 1 cell", "cells": 1, "side": "lower",
+     "p": "5236801/10000000", "s": "20199/25000", "t": "52433/100000", "exterior": "all", "expected_valid": true},
+    {"name": "negative: main witness with 1 cell only", "cells": 1, "side": "upper",
+     "p": "21019/40000", "s": "64597/80000", "t": "524989/1000000", "exterior": "all", "expected_valid": false},
+    {"name": "negative: 2 cells at p=0.52546 (best s on the critical curve)", "cells": 2, "side": "upper",
+     "p": "26273/50000", "s": "8073569/10000000", "t": "5251289/10000000", "exterior": "noncrossing", "expected_valid": false},
+    {"name": "info: 2 cells at the #221 lower witness (still valid; the lower frontier does not move, PROOF section 6)", "cells": 2, "side": "lower",
+     "p": "5236801/10000000", "s": "20199/25000", "t": "52433/100000", "exterior": "noncrossing", "expected_valid": true}
+  ]
+}

@@ -1,0 +1,73 @@
+P88 local restricted proof | CPython 3.11.15 | one logical CPU confirmed
+sha256 verify.py cc32b49cf27492a6274b8ce011b080b35f1e8d0b57a4e61aa33c34e9327f11e8
+sha256 pair_graphs.json fd95fa498eb25738438f4fb1afa1da8122a04977ed10c09bed4ac68dbf0a1b27
+sha256 profile_controls.json 44ab353a99675733f546c0d2f5c92bfbb88c533ae0019a1885c9eb5230d09dc0
+sha256 seven_party_example.json 56223fbde43abd2f5996a2e14c1d526cffcaccae758bb9a43000c1afcfbbfe10
+sha256 witnesses.json af669bae50ec7c88685031015a06770438374c54f65fb9876756158581a753e7
+sha256 r3_six_witnesses.json 80d738be2706d5d9f8ee4ea32137c48b9d9b2735f93141f29015367b2ddf8586
+distinct CMI quartets: block 10206, elementary 868
+example VEF (20, 40, 20) unique block cycles 20 coefficient histogram [(-5, 6), (-4, 8), (-3, 6), (4, 20)] ranks [34, 53] ambient 127 tight even stars [3, 5, 17, 18, 33, 36, 48, 54, 130, 144, 163]
+pair graph classes 50 sorted degree realizations 47079 labeled orbit and DP totals 65823
+pair-only face rank 3 Euler-zero surfaces [(('torus', (3,)), 2)]
+pair-only face rank 4 Euler-zero surfaces [(('torus', (4,)), 4)]
+singleton/pair 1 3 Euler-zero surfaces []
+singleton/pair 2 2 Euler-zero surfaces []
+singleton/pair 2 3 Euler-zero surfaces []
+singleton/pair 3 1 Euler-zero surfaces []
+singleton/pair 3 2 Euler-zero surfaces []
+singleton/pair 4 0 Euler-zero surfaces []
+singleton/pair 4 1 Euler-zero surfaces []
+singleton/pair 4 2 Euler-zero surfaces []
+singleton/pair 5 0 Euler-zero surfaces []
+singleton/pair 5 1 Euler-zero surfaces []
+singleton/pair 6 0 Euler-zero surfaces []
+singleton/pair 6 1 Euler-zero surfaces []
+singleton/pair 7 0 Euler-zero surfaces []
+singleton/pair 8 0 Euler-zero surfaces []
+singleton cases 14 total []
+all 28 earlier profiles agree on every closed surface
+R1 pinched control rejected by disconnected vertex link
+elementary root DFS states (rank,maximum size) [((2, 4), 1), ((3, 4), 1511), ((3, 6), 66), ((4, 4), 16915), ((4, 6), 2067753), ((4, 8), 1117256)]
+nonempty surface profile 3 () [('nonorientable_chi_1', 204), ('orientable_chi_2', 496), ('torus', 12)]
+nonempty surface profile 4 () [('klein', 192), ('nonorientable_chi_-2', 84), ('nonorientable_chi_1', 84), ('orientable_chi_2', 253), ('torus', 252)]
+nonempty surface profile 4 (6, 6) [('klein', 24), ('nonorientable_chi_1', 42), ('orientable_chi_2', 17), ('torus', 36)]
+nonempty surface profile 4 (6, 6, 6, 6) [('klein', 84), ('nonorientable_chi_-2', 9), ('nonorientable_chi_1', 84), ('orientable_chi_-2', 6), ('orientable_chi_2', 15), ('torus', 54)]
+nonempty surface profile 4 (6, 6, 6, 6, 6, 6) [('klein', 45), ('nonorientable_chi_-2', 63), ('nonorientable_chi_-3', 12), ('nonorientable_chi_-4', 18), ('nonorientable_chi_-6', 3), ('nonorientable_chi_1', 18), ('torus', 174)]
+nonempty surface profile 4 (8,) [('nonorientable_chi_1', 1)]
+nonempty surface profile 4 (8, 6, 6, 6, 6) [('klein', 16), ('nonorientable_chi_-1', 4), ('nonorientable_chi_1', 4), ('torus', 16)]
+nonempty surface profile 4 (8, 8, 6, 6) [('torus', 16)]
+nonempty surface profile 4 (8, 8, 6, 6, 6, 6) [('klein', 12), ('nonorientable_chi_-1', 8), ('nonorientable_chi_-2', 16)]
+nonempty surface profile 4 (8, 8, 8, 8) [('klein', 4)]
+nonempty surface profile 4 (8, 8, 8, 8, 6, 6) [('nonorientable_chi_-2', 8)]
+large faces 0 rooted Klein maps 192
+large faces 1 rooted Klein maps 0
+large faces 2 rooted Klein maps 24
+large faces 3 rooted Klein maps 0
+large faces 4 rooted Klein maps 88
+large faces 5 rooted Klein maps 16
+large faces 6 rooted Klein maps 57
+square Klein counts by F [(20, 160), (24, 32)]
+witness 1 orbit 32 optional, strict, signed sum (13, 4, -24) local choices [('klein', 1)] unused quartets [0] improper face contacts [0]
+witness 2 orbit 160 optional, strict, signed sum (19, 5, -10) local choices [('klein', 1)] unused quartets [0] improper face contacts [0]
+witness 3 orbit 12 optional, strict, signed sum (17, 5, -10) local choices [('klein', 1)] unused quartets [1] improper face contacts [1]
+witness 4 orbit 12 optional, strict, signed sum (21, 4, -8) local choices [('klein', 1)] unused quartets [1] improper face contacts [1]
+witness 5 orbit 24 optional, strict, signed sum (21, 4, -8) local choices [('klein', 1)] unused quartets [2] improper face contacts [2]
+witness 6 orbit 24 optional, strict, signed sum (22, 3, -6) local choices [('klein', 1)] unused quartets [1] improper face contacts [1]
+witness 7 orbit 24 optional, strict, signed sum (23, 12, -68) local choices [('klein', 1)] unused quartets [2] improper face contacts [2]
+witness 8 orbit 6 optional, strict, signed sum (23, 2, -8) local choices [('klein', 1)] unused quartets [2] improper face contacts [2]
+witness 9 orbit 6 optional, strict, signed sum (23, 2, -8) local choices [('klein', 1)] unused quartets [2] improper face contacts [2]
+witness 10 orbit 4 optional, strict, signed sum (19, 3, -6) local choices [('klein', 1)] unused quartets [4] improper face contacts [4]
+witness 11 orbit 8 optional, strict, signed sum (23, 2, -4) local choices [('klein', 1), ('open', 1)] unused quartets [2] improper face contacts [2]
+ambiguous face menus [(27, [(11, 91, 19, 31, 26, 100), (11, 31, 26, 100, 19, 91)])]
+closure: nonclosed incidence histograms [(((1, 4), (2, 36)), 1)]
+witness 12 orbit 8 optional, strict, signed sum (23, 2, -4) local choices [('klein', 1), ('open', 1)] unused quartets [2] improper face contacts [2]
+ambiguous face menus [(27, [(11, 91, 19, 31, 26, 100), (11, 31, 26, 100, 19, 91)])]
+closure: nonclosed incidence histograms [(((1, 4), (2, 36)), 1)]
+witness 13 orbit 4 optional, strict, signed sum (23, 10, -40) local choices [('klein', 1)] unused quartets [4] improper face contacts [4]
+witness 14 orbit 8 optional, strict, signed sum (23, 7, -14) local choices [('klein', 1)] unused quartets [2] improper face contacts [2]
+witness 15 orbit 9 optional, strict, signed sum (26, 7, -632) local choices [('klein', 1), ('open', 35)] unused quartets [5] improper face contacts [5]
+ambiguous face menus [(15, [(11, 47, 13, 79, 14, 112), (11, 47, 13, 112, 14, 79), (11, 79, 13, 47, 14, 112), (11, 47, 14, 112, 13, 79), (11, 47, 14, 79, 13, 112), (11, 79, 14, 47, 13, 112)]), (114, [(13, 50, 118, 112, 115, 82), (13, 50, 115, 112, 118, 82), (13, 82, 115, 50, 118, 112), (13, 50, 115, 82, 118, 112), (13, 50, 118, 82, 115, 112), (13, 82, 118, 50, 115, 112)])]
+closure: nonclosed incidence histograms [(((1, 4), (2, 36)), 6), (((1, 6), (2, 35)), 8), (((1, 8), (2, 34)), 13), (((1, 10), (2, 33)), 8)]
+witness 16 orbit 36 optional, strict, signed sum (23, 2, -8) local choices [('klein', 1)] unused quartets [3] improper face contacts [3]
+rooted support partition [32, 160, 12, 12, 24, 24, 24, 6, 6, 4, 8, 8, 4, 8, 9, 36]
+PASS | 320 + 57 rooted Klein maps | 12 + 4 exact exclusions | small vertices: 6 tori, 0 Klein | example: ranks 34, 53; saturation dimension <= 74 of 127

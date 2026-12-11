@@ -1,0 +1,68 @@
+P4: exact SymPy X(X+3)(X+5)(X+6)/2520 == closed form sqrt(b b b b)/C(8,s): OK; projector, trace 9: OK
+open: n=3 ring=False weights=1 dimSz0=19  exact kernel>=10 (rank mod p = 10)  eps_float=0.500000000000
+    block F+1 R+1: dim    7  #neg(d)=   4  float kernel=   4  float first nonzero=1.014285714286  e=5.58e-14
+    block F+1 R-1: dim    3  #neg(d)=   1  float kernel=   1  float first nonzero=0.785714285714  e=3.03e-14
+    block F-1 R+1: dim    4  #neg(d)=   2  float kernel=   2  float first nonzero=0.500000000000  e=3.21e-14
+    block F-1 R-1: dim    5  #neg(d)=   3  float kernel=   3  float first nonzero=1.071428571429  e=4.20e-14
+    g=0.4999999998  sum #neg=10  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 499999999/1000000000 = 0.499999999  [0.0s]
+open: n=4 ring=False weights=1 dimSz0=85  exact kernel>=28 (rank mod p = 28)  eps_float=0.418759448391
+    block F+1 R+1: dim   29  #neg(d)=  10  float kernel=  10  float first nonzero=0.418759448391  e=2.91e-13
+    block F+1 R-1: dim   14  #neg(d)=   4  float kernel=   4  float first nonzero=0.526196458521  e=1.62e-13
+    block F-1 R+1: dim   16  #neg(d)=   4  float kernel=   4  float first nonzero=0.504750777230  e=1.87e-13
+    block F-1 R-1: dim   26  #neg(d)=  10  float kernel=  10  float first nonzero=0.445721463091  e=2.53e-13
+    g=0.4187594481  sum #neg=28  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 52344931/125000000 = 0.418759448  [0.0s]
+open: n=5 ring=False weights=1 dimSz0=381  exact kernel>=78 (rank mod p = 78)  eps_float=0.378303588047
+    block F+1 R+1: dim  105  #neg(d)=  24  float kernel=  24  float first nonzero=0.417027294651  e=4.36e-12
+    block F+1 R-1: dim   86  #neg(d)=  15  float kernel=  15  float first nonzero=0.398702569659  e=3.16e-12
+    block F-1 R+1: dim   92  #neg(d)=  18  float kernel=  18  float first nonzero=0.378303588047  e=3.73e-12
+    block F-1 R-1: dim   98  #neg(d)=  21  float kernel=  21  float first nonzero=0.419472456535  e=3.88e-12
+    g=0.3783035878  sum #neg=78  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 378303587/1000000000 = 0.378303587  [0.1s]
+open: n=6 ring=False weights=1 dimSz0=1751  exact kernel>=220 (rank mod p = 220)  eps_float=0.357648175692
+    block F+1 R+1: dim  474  #neg(d)=  64  float kernel=  64  float first nonzero=0.357648175692  e=6.99e-11
+    block F+1 R-1: dim  402  #neg(d)=  46  float kernel=  46  float first nonzero=0.379206602828  e=4.61e-11
+    block F-1 R+1: dim  411  #neg(d)=  46  float kernel=  46  float first nonzero=0.378615954469  e=4.74e-11
+    block F-1 R-1: dim  464  #neg(d)=  64  float kernel=  64  float first nonzero=0.366982154814  e=5.88e-11
+    g=0.3576481754  sum #neg=220  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 14305927/40000000 = 0.357648175  [0.6s]
+open: n=7 ring=False weights=1 dimSz0=8135  exact kernel>=624 (rank mod p = 624)  eps_float=0.343932736254
+    block F+1 R+1: dim 2079  #neg(d)= 169  float kernel= 169  float first nonzero=0.356557827772  e=1.29e-09
+    block F+1 R-1: dim 1989  #neg(d)= 143  float kernel= 143  float first nonzero=0.350216292011  e=1.36e-09
+    block F-1 R+1: dim 2016  #neg(d)= 151  float kernel= 151  float first nonzero=0.343932736254  e=1.34e-09
+    block F-1 R-1: dim 2051  #neg(d)= 161  float kernel= 161  float first nonzero=0.357632372434  e=1.39e-09
+    g=0.343932736  sum #neg=624  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 171966367/500000000 = 0.343932734  [10.8s]
+ring: n=3 ring=True weights=1 dimSz0=19  exact kernel>=7 (rank mod p = 7)  eps_float=0.785714285714
+    block F+1 R+1: dim    7  #neg(d)=   2  float kernel=   2  float first nonzero=0.785714285714  e=7.86e-14
+    block F+1 R-1: dim    3  #neg(d)=   1  float kernel=   1  float first nonzero=0.785714285714  e=4.89e-14
+    block F-1 R+1: dim    4  #neg(d)=   1  float kernel=   1  float first nonzero=0.857142857143  e=5.24e-14
+    block F-1 R-1: dim    5  #neg(d)=   3  float kernel=   3  float first nonzero=1.071428571429  e=6.10e-14
+    g=0.7857142855  sum #neg=7  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 157142857/200000000 = 0.785714285  [0.0s]
+ring: n=4 ring=True weights=1 dimSz0=85  exact kernel>=19 (rank mod p = 19)  eps_float=0.285714285714
+    block F+1 R+1: dim   26  #neg(d)=   7  float kernel=   7  float first nonzero=0.433053290486  e=4.57e-13
+    block F+1 R-1: dim   17  #neg(d)=   3  float kernel=   3  float first nonzero=0.433053290486  e=2.81e-13
+    block F-1 R+1: dim   23  #neg(d)=   5  float kernel=   5  float first nonzero=0.285714285714  e=3.95e-13
+    block F-1 R-1: dim   19  #neg(d)=   4  float kernel=   4  float first nonzero=0.513971000913  e=3.14e-13
+    g=0.2857142855  sum #neg=19  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 57142857/200000000 = 0.285714285  [0.0s]
+ring: n=5 ring=True weights=1 dimSz0=381  exact kernel>=51 (rank mod p = 51)  eps_float=0.403337079053
+    block F+1 R+1: dim  105  #neg(d)=  14  float kernel=  14  float first nonzero=0.414280092019  e=7.80e-12
+    block F+1 R-1: dim   86  #neg(d)=  11  float kernel=  11  float first nonzero=0.414666097870  e=4.85e-12
+    block F-1 R+1: dim   92  #neg(d)=  10  float kernel=  10  float first nonzero=0.403337079053  e=4.75e-12
+    block F-1 R-1: dim   98  #neg(d)=  16  float kernel=  16  float first nonzero=0.403337079053  e=6.55e-12
+    g=0.4033370788  sum #neg=51  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 201668539/500000000 = 0.403337078  [0.1s]
+ring: n=6 ring=True weights=1 dimSz0=1751  exact kernel>=141 (rank mod p = 141)  eps_float=0.298690733308
+    block F+1 R+1: dim  458  #neg(d)=  41  float kernel=  41  float first nonzero=0.333138804458  e=1.06e-10
+    block F+1 R-1: dim  418  #neg(d)=  30  float kernel=  30  float first nonzero=0.333138804458  e=1.52e-10
+    block F-1 R+1: dim  445  #neg(d)=  36  float kernel=  36  float first nonzero=0.298690733308  e=8.06e-11
+    block F-1 R-1: dim  430  #neg(d)=  34  float kernel=  34  float first nonzero=0.363624631483  e=1.11e-10
+    g=0.2986907331  sum #neg=141  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 74672683/250000000 = 0.298690732  [0.6s]
+ring: n=7 ring=True weights=1 dimSz0=8135  exact kernel>=393 (rank mod p = 393)  eps_float=0.350317289043
+    block F+1 R+1: dim 2079  #neg(d)= 103  float kernel= 103  float first nonzero=0.355987998126  e=2.38e-09
+    block F+1 R-1: dim 1989  #neg(d)=  93  float kernel=  93  float first nonzero=0.357598296377  e=1.43e-09
+    block F-1 R+1: dim 2016  #neg(d)=  90  float kernel=  90  float first nonzero=0.350317289043  e=1.72e-09
+    block F-1 R-1: dim 2051  #neg(d)= 107  float kernel= 107  float first nonzero=0.350317289043  e=2.36e-09
+    g=0.3503172888  sum #neg=393  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 175158643/500000000 = 0.350317286  [9.1s]
+weighted7 (#482): n=7 ring=False weights=[10, 14, 16, 16, 14, 10] dimSz0=8135  exact kernel>=624 (rank mod p = 624)  eps_float=4.722518979201
+    block F+1 R+1: dim 2079  #neg(d)= 169  float kernel= 169  float first nonzero=4.953788875668  e=1.45e-08
+    block F+1 R-1: dim 1989  #neg(d)= 143  float kernel= 143  float first nonzero=4.820917935811  e=1.16e-08
+    block F-1 R+1: dim 2016  #neg(d)= 151  float kernel= 151  float first nonzero=4.722518979201  e=1.15e-08
+    block F-1 R-1: dim 2051  #neg(d)= 161  float kernel= 161  float first nonzero=4.984365442310  e=1.77e-08
+    g=4.722518979  sum #neg=624  -> CERTIFIED: smallest nonzero eigenvalue >= g - e_max >= 4722518961/1000000000 = 4.722518961  [10.5s]
+RESULTS {"('open', 3)": ('499999999/1000000000', 0.5), "('open', 4)": ('52344931/125000000', 0.41875944839121115), "('open', 5)": ('378303587/1000000000', 0.3783035880470733), "('open', 6)": ('14305927/40000000', 0.35764817569244195), "('open', 7)": ('171966367/500000000', 0.3439327362543091), "('ring', 3)": ('157142857/200000000', 0.7857142857142853), "('ring', 4)": ('57142857/200000000', 0.2857142857142856), "('ring', 5)": ('201668539/500000000', 0.4033370790533719), "('ring', 6)": ('74672683/250000000', 0.2986907333079696), "('ring', 7)": ('175158643/500000000', 0.3503172890426796), 'w482': ('4722518961/1000000000', 4.722518979201418)}

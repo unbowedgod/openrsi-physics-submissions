@@ -1,0 +1,28 @@
+{
+ "orbit": "Moth I (Suvakov-Dmitrasinovic 2013; Hristov-Hristova-Tanikawa 2025 catalogue entry #2)",
+ "family": "collinear symmetric start: bodies 1,2,3 at (-1,0),(0,0),(1,0); v1 = v3 = (vx,vy), v2 = -2(vx,vy); G = m = 1",
+ "vx": "0.4644451728180666818221407827174957590921026810331404377187071283939023083899322825525595227706927263e0",
+ "vy": "0.3960600146528147819278081482379949101131736379238601856985657586685028312946474485615563179401316028e0",
+ "vx_vy_source": "https://db2.fmi.uni-sofia.bg/3bodystab971/ (100 digits, as published)",
+ "energy_exact_dyadic": [
+  "-4338360608883600671215335051307965441902027843095914372507",
+  "-191",
+  "0",
+  "0"
+ ],
+ "energy_decimal": "-1.382281438717624942217270745259803994150",
+ "k": 3,
+ "tau_half_period": "[7.447152587521061861 +/- 6.68e-19]",
+ "T": "[14.894305175042123723 +/- 3.36e-19]",
+ "syzygy_word": "2132123123123213",
+ "root": "2132123123123213",
+ "root_is_power_of_123": false,
+ "section": "q3 = 0, dq3/dt > 0, middle body 2; coordinates (q1, q2, p1, p2)",
+ "fixed_point_enclosure": [
+  "[2.000000000000000000000000000000000 +/- 7.20e-34]",
+  "[1.0000000000000000000000000000000 +/- 7.46e-33]",
+  "[-0.4644451728180666818221407827175 +/- 1.30e-32]",
+  "[0.92889034563613336364428156543499 +/- 2.16e-33]"
+ ],
+ "note": "Certified by our own Arb verifier (prove.py); the official gated checker schema could not be inspected."
+}

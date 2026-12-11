@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "r2_tails.py", line 20, in <module>
+    r = K.segment_map(js, K.section_jets(js, z, radius=eps), E, mid, sgn, p=p, q=q)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "kam3b.py", line 552, in segment_map
+    res = final_crossing(js, st, target[0])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "kam3b.py", line 461, in final_crossing
+    assert I.contains(tc)
+           ^^^^^^^^^^^^^^
+AssertionError

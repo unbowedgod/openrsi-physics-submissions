@@ -1,0 +1,111 @@
+CPython 3.11.15 | SymPy 1.14.0 | mpmath 1.3.0 | psutil 7.2.2
+One logical CPU | sequential isolated Python processes
+
+--- verify.py ---
+profile [1, 76274/154529 + 10370*I/154529, 480/3769 + 104*I/3769, 8432/154529 + 2832*I/154529] v = 150567/618116 b = 196009/618116
+edge power fraction 154529/196009 circulating current per photon -75664/196009
+real-space derivative and Fourier blocks agree in all four sectors
+tracking pump: sat=rho
+  q=0*pi/2: 0 admissible axis frequencies
+  q=1*pi/2: 0 admissible axis frequencies
+  q=2*pi/2: 2 admissible axis frequencies
+  rho=1/4: right-half-plane counts (0, paired +/-pi/2, pi) = [0, 0, 2]
+  rho=1/2: right-half-plane counts (0, paired +/-pi/2, pi) = [0, 0, 0]
+  critical rho in ('0.394181621174', '0.394181621175'), abs frequency in ('4.920614126154', '4.920614126155')
+fixed pump: sat=1-rho
+  q=0*pi/2: 0 admissible axis frequencies
+  q=1*pi/2: 0 admissible axis frequencies
+  q=2*pi/2: 2 admissible axis frequencies
+  rho=1/2: right-half-plane counts (0, paired +/-pi/2, pi) = [0, 0, 0]
+  rho=3/4: right-half-plane counts (0, paired +/-pi/2, pi) = [0, 0, 2]
+  critical rho in ('0.618769524604', '0.618769524605'), abs frequency in ('4.919065505166', '4.919065505167')
+phase eigenvalue: q coefficient 11336247440*I/36328825937 q^2 coefficient 16098335951350187232655900661799/47946188459511783452809166931953 + (rho/S) * 1105058718802458827193749980160/47946188459511783452809166931953
+additive optical quadrature phase projection, squared norm 1850358049671449802770/1319783593960843927969
+L=12 q=5*pi/6: one growing root, disk center 3395983/1000000000 - 7156141*I/1562500 radius 1/100000000
+  Taylor remainder / linear lower bound < 1/10
+PASS local finite-cylinder certificate
+
+--- r2_replay.py ---
+Site ODE: zero residual for all rho,S; all 12 x 36 real derivative entries agree.
+Wave a = [1, 76274/154529 + 10370*I/154529, 480/3769 + 104*I/3769, 8432/154529 + 2832*I/154529] chi = 150567/618116 + 196009*I/618116
+N0 = 196009/309058 g_R = 150567/392018 power on edge = 154529/196009 current = -75664/196009
+Passive strip polynomial = x**4 - 7*x**2 - 2*x + 1 ; truncated half-plane squared overlap > 0.997
+normalized w = 1 resultant degree 15 real root multiplicities [3] physical rates 0
+normalized w = I resultant degree 17 real root multiplicities [1] physical rates 0
+normalized w = -1 resultant degree 17 real root multiplicities [2, 1, 2] physical rates 1
+  irreducible rate factor, descending integer coefficients = [1184155060350749752739895633683861799315622969304323421832577765376, 3655245060355914311205228595237227180177661768341156050011445999616, 5706615810822225789142550479003353860517550362180840573115256467200, 10074459070800325291881336085370466402462603020817171915141909414656, 4559161703627108877849359627363922218563364143795625073688753739312, 5225911698274722728017829377879452452403777404741064032802117194296, -1298366122173465854185839492078587038781160388609934537393515780135, -327737669117375451940706696050438414145653954660722376783288547586, -222594579083638173878777240413516721990593812295997615432299944960]
+  rho in ('0.394181621174', '0.394181621175') positive frequency in ('4.920614126154', '4.920614126155') d Re(lambda)/d rho in ('-0.05439', '-0.05437')
+absolute w = 1 resultant degree 13 real root multiplicities [1] physical rates 0
+absolute w = I resultant degree 15 real root multiplicities [1, 1, 1] physical rates 0
+absolute w = -1 resultant degree 15 real root multiplicities [1, 2] physical rates 1
+  irreducible rate factor, descending integer coefficients = [357045117644044627389641883859493030315291879089779747753984, -18182719413776402787488284115380716967398404236741752232607744, 366349103368023275243223546211245269332893741559935793081076480, -699382534158123594672943787421650865675807952166250210219229440, -37781897400193532203350942871576696382889991025829614954592987216, -69776284960410021351105757199898099244162444646093320677042727584, 11300463474018374068105047579510063756346148755600215546335558244121, -6956645484920530691683414585539187245574779619230200073471309192361]
+  rho in ('0.618769524604', '0.618769524605') positive frequency in ('4.919065505166', '4.919065505167') d Re(lambda)/d rho in ('0.04956', '0.04959')
+normalized rho = 1/4 RHP per q=0,pi/2,pi (one block each) [0, 0, 2]
+normalized rho = 1/2 RHP per q=0,pi/2,pi (one block each) [0, 0, 0]
+absolute rho = 1/2 RHP per q=0,pi/2,pi (one block each) [0, 0, 0]
+absolute rho = 3/4 RHP per q=0,pi/2,pi (one block each) [0, 0, 2]
+common point, counts right of -2941/500000 [0, 0, 2]
+common point, counts right of -5881/1000000 [0, 0, 0]
+At N=N0 on the pumped row and S=0, vacuum q=pi optical RHP count = 2
+L=4 first vacuum instability at P/(rho*N0) in (0.931555278928, 0.931555278929); k0+pi.
+D_lambda(0,0)/S = 36328825937/158237696 analytic phase root simple for every rho,S>0
+lambda'(0) = 11336247440*I/36328825937 ; [q^2]lambda = 16098335951350187232655900661799/47946188459511783452809166931953 + 1105058718802458827193749980160/47946188459511783452809166931953 *rho/S
+M(-q)=conj M(q) in real quadratures: real part remainder O(q^4) at fixed rho,S.
+full 12x12 common-point phase covector (interleaved Re,Im; then carriers) = [23266967943/36328825937, 30289074761/36328825937, 13516960688/36328825937, 13389010676/36328825937, 3798940936/36328825937, 189143496/2136989761, 1824678432/36328825937, 1226342144/36328825937, 0, 18393574256200/412167626173353, 809129817600/139248389816521, 555308981760/331321029535201]
+optical squared norm C = 1850358049671449802770/1319783593960843927969 ; D_phi/D = C/(4S) = 925179024835724901385/1319783593960843927969 at L=4,S=1/2
+L = 4 RHP counts at q=2*pi*j/L, j=0..L/2: [0, 0, 0]
+L = 8 RHP counts at q=2*pi*j/L, j=0..L/2: [0, 0, 0, 0, 0]
+L = 12 RHP counts at q=2*pi*j/L, j=0..L/2: [0, 0, 0, 0, 0, 1, 0]
+L=12 q=5pi/6: four Bernstein face signs; one zero in square, center 3395983/1000000000 - 7156141*I/1562500 half-side 1/200000000 ; exactly one RHP root in entire sector.
+Common-point log derivative: numerator/u^2 has degree 16 in u^2; Bernstein signs on [0,1/25] = [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+At rho=S=1/2 the fundamental grows for every compatible L>=16; first unstable L=12.
+PASS independent PC-430 R2 local replay
+
+--- r3_verify.py ---
+Python 3.11.15 SymPy 1.14.0 exact integer/rational and outward dyadic arithmetic
+Site residual zero; full 12x12 Laurent Jacobian identity at symbolic w, rho, S.
+a = [1, 76274/154529 + 10370*I/154529, 480/3769 + 104*I/3769, 8432/154529 + 2832*I/154529] chi = 150567/618116 + 196009*I/618116 N0 = 196009/309058 g_R = 150567/392018
+Pumped-row fraction = 154529/196009 normalized bond current = -75664/196009
+Dispersion D=A(z,cos q)+i sin(q) B(z,cos q); three affine coefficient checks at three momenta.
+normalized cos q = 1 Orlando gate degree 8 interior real roots 0 Schur counts [0, 0] at (1/4, 1/2)
+normalized cos q = 0 Orlando gate degree 35 interior real roots 0 Schur counts [0, 0] at (1/4, 1/2)
+normalized cos q = -1 Orlando gate degree 9 interior real roots 1 Schur counts [2, 0] at (1/4, 1/2)
+  rho_c [0.394181621174, 0.394181621175] |Im lambda| [4.920614126154, 4.920614126155] d Re(lambda)/d rho [-0.054382, -0.054381]
+absolute cos q = 1 Orlando gate degree 7 interior real roots 0 Schur counts [0, 0] at (1/2, 3/4)
+absolute cos q = 0 Orlando gate degree 31 interior real roots 0 Schur counts [0, 0] at (1/2, 3/4)
+absolute cos q = -1 Orlando gate degree 8 interior real roots 1 Schur counts [0, 2] at (1/2, 3/4)
+  rho_c [0.618769524604, 0.618769524605] |Im lambda| [4.919065505166, 4.919065505167] d Re(lambda)/d rho [0.049571, 0.049572]
+vacuum (cos q,sin q) = (1, 0) candidates in (0,1) 0 optical counts at .93,.94 [0, 0] clamp [1.000000000000, 1.000000000000] rotating-frame frequency [0.000000000000, 0.000000000000]
+vacuum (cos q,sin q) = (0, 1) candidates in (0,1) 0 optical counts at .93,.94 [0, 0] clamp [1.079521495783, 1.079521495784] rotating-frame frequency [-2.972620461765, -2.972620461764]
+vacuum (cos q,sin q) = (-1, 0) candidates in (0,1) 1 optical counts at .93,.94 [0, 1] clamp [0.931555278928, 0.931555278929] rotating-frame frequency [-4.887830552337, -4.887830552336]
+vacuum (cos q,sin q) = (0, -1) candidates in (0,1) 0 optical counts at .93,.94 [0, 0] clamp [1.667816189792, 1.667816189793] rotating-frame frequency [-2.591232236394, -2.591232236393]
+First vacuum transition n=P/(rho*N0) [0.931555278928, 0.931555278929] at k=-pi/2.
+common competitor (0, 1) positive S [0.426336, 0.426337] RHP counts at disturbance q=0,pi/2,pi [0, 1, 0]
+common competitor (-1, 0) positive S [0.573473, 0.573474] RHP counts at disturbance q=0,pi/2,pi [0, 0, 0]
+common competitor (0, -1) positive S [0.099586, 0.099587] RHP counts at disturbance q=0,pi/2,pi [0, 2, 2]
+normalized crossing competitor (0, 1) positive S [0.336107, 0.336108] RHP counts at disturbance q=0,pi/2,pi [0, 1, 0]
+normalized crossing competitor (-1, 0) positive S [0.452105, 0.452106] RHP counts at disturbance q=0,pi/2,pi [0, 0, 0]
+normalized crossing competitor (0, -1) positive S [0.078510, 0.078511] RHP counts at disturbance q=0,pi/2,pi [0, 2, 2]
+absolute crossing competitor (0, 1) positive S [0.307566, 0.307567] RHP counts at disturbance q=0,pi/2,pi [0, 1, 0]
+absolute crossing competitor (-1, 0) positive S [0.454704, 0.454705] RHP counts at disturbance q=0,pi/2,pi [0, 0, 0]
+absolute crossing competitor (0, -1) below its clamped onset
+Angular resultant: interpolation degree bound 136 endpoint multiplicities [32, 33] remaining degree 63 interior cos(q) candidates [('[-0.987554408047, -0.987554408046]', 1), ('[-0.792475241902, -0.792475241901]', 1), ('[0.880122487148, 0.880122487149]', 1)]
+  primitive interior polynomial SHA256 (descending comma-delimited integers) = c015026a3f675c6d7ee9e47145035a83fc63c1a37911c4e7fec1eb88f93c524a
+  rational circle witness (-255/257, 32/257) RHP roots 0
+  rational circle witness (-15/17, 8/17) RHP roots 1
+  rational circle witness (0, 1) RHP roots 0
+  rational circle witness (12/13, 5/13) RHP roots 1
+L = 4 counts in sectors j=0..L/2 (phase removed): [0, 0, 0]
+L = 8 counts in sectors j=0..L/2 (phase removed): [0, 0, 0, 0, 0]
+L = 12 counts in sectors j=0..L/2 (phase removed): [0, 0, 0, 0, 0, 1, 0]
+For every 4|L >= 16, cos(2*pi/L) lies in the growing interval adjacent to 1.
+L=12 fundamental spectral abscissa in [-0.007707918, -0.007707917]
+L=12 q=5pi/6: one root |lambda-(.003395983-4.579930240i)| < 1e-9; Rouche remainder/linear bound [0.47459, 0.47460]
+D_z(0,0)/S = 36328825937/158237696 ; lambda'(0) = 11336247440*I/36328825937 ; [q^2] lambda = 16098335951350187232655900661799/47946188459511783452809166931953 + 1105058718802458827193749980160*rho/(47946188459511783452809166931953*S)
+Real optical phase covector = [23266967943/36328825937, 30289074761/36328825937, 13516960688/36328825937, 13389010676/36328825937, 3798940936/36328825937, 189143496/2136989761, 1824678432/36328825937, 1226342144/36328825937]
+Carrier covector at rho=S=1/2 = [0, 18393574256200/412167626173353, 809129817600/139248389816521, 555308981760/331321029535201]
+C = 1850358049671449802770/1319783593960843927969 D_phi/D at L=4, S=1/2 = 925179024835724901385/1319783593960843927969
+normalized two phase sections, right critical carrier component = 1: l1 ['[0.06742991, 0.06742992]', '[0.06742991, 0.06742992]'] subcritical
+absolute two phase sections, right critical carrier component = 1: l1 ['[0.10995984, 0.10995985]', '[0.10995984, 0.10995985]'] subcritical
+PASS independent PC-430 Round 3 local certificate
+PASS PC-430 local package replay

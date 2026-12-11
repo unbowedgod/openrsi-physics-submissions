@@ -1,0 +1,79 @@
+{
+  "algorithm": "SHA-256",
+  "path_base": "package root",
+  "omitted": "submission/manifest.json (self) and SHA256SUMS",
+  "files": {
+    "check_output.txt": {
+      "bytes": 6872,
+      "sha256": "919c54b113487d0e086c4f3022d71e039bb173f49478ee39a3269951e4f912eb"
+    },
+    "ISSUE.md": {
+      "bytes": 4806,
+      "sha256": "af883cb8bde6b627f0f3660bad4613f11821b728cac3be1daa659feb2651ec9a"
+    },
+    "log.md": {
+      "bytes": 7887,
+      "sha256": "df2e036116ecee46a9d6343dd0e30aeb22887d8380fb1910be9235d2b2d7824c"
+    },
+    "README.md": {
+      "bytes": 5137,
+      "sha256": "02492ebda9cb497bf43b4cf1070a87f610ebeb57ad87f9ed61240070ba812e7b"
+    },
+    "submission/generate_graphs.py": {
+      "bytes": 3028,
+      "sha256": "938f284f2596cfcf112888a3a3a29e6b4461433c495aefe9d799c5aba075eab0"
+    },
+    "submission/pair_graphs.json": {
+      "bytes": 2450,
+      "sha256": "fd95fa498eb25738438f4fb1afa1da8122a04977ed10c09bed4ac68dbf0a1b27"
+    },
+    "submission/profile_controls.json": {
+      "bytes": 5197,
+      "sha256": "44ab353a99675733f546c0d2f5c92bfbb88c533ae0019a1885c9eb5230d09dc0"
+    },
+    "submission/proof.md": {
+      "bytes": 17861,
+      "sha256": "12e2f0f980ee85924faa87d68648cb220a725db153178047406839b6fa51fd83"
+    },
+    "submission/r3_six_witnesses.json": {
+      "bytes": 3859,
+      "sha256": "80d738be2706d5d9f8ee4ea32137c48b9d9b2735f93141f29015367b2ddf8586"
+    },
+    "submission/seven_party_example.json": {
+      "bytes": 5354,
+      "sha256": "56223fbde43abd2f5996a2e14c1d526cffcaccae758bb9a43000c1afcfbbfe10"
+    },
+    "submission/sources.json": {
+      "bytes": 4192,
+      "sha256": "60fff5762b84ee3a1a6af59bf02b72c4a10da804e32bba36ff3c47978c6dd15f"
+    },
+    "submission/verify.py": {
+      "bytes": 30853,
+      "sha256": "cc32b49cf27492a6274b8ce011b080b35f1e8d0b57a4e61aa33c34e9327f11e8"
+    },
+    "submission/witnesses.json": {
+      "bytes": 12455,
+      "sha256": "af669bae50ec7c88685031015a06770438374c54f65fb9876756158581a753e7"
+    },
+    "trace/codex-r4package-2026-12-03T19-10-50.jsonl.gz": {
+      "bytes": 119769,
+      "sha256": "90aab42b0d92996a82c668b390e7bcaa427bc63d0be6330f63d3353b741f7dc9"
+    },
+    "trace/codex-r4research-2026-12-03T17-51-01.jsonl.gz": {
+      "bytes": 103289,
+      "sha256": "bb5d10237d5282b0a27ca0e2433476934a2478d823eead4ca5221d246f3ad19b"
+    },
+    "trace/codex-r4review-2026-12-03T18-14-55.jsonl.gz": {
+      "bytes": 129021,
+      "sha256": "f0faa189fbb9074a04e9f34d05df96800a8e299e25e1e50bd080c0df3b021fac"
+    },
+    "trace/codex-r4revision-2026-12-03T18-44-42.jsonl.gz": {
+      "bytes": 114506,
+      "sha256": "049fdb1f21b298496c374cc74b64bc2fdafce989ea640234a2344c82084496a4"
+    },
+    "trace/README.md": {
+      "bytes": 906,
+      "sha256": "24c70167a65e92975564e40bd1973030afddb76c8970dbe50b238ef4f12582e4"
+    }
+  }
+}

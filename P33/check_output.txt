@@ -1,0 +1,127 @@
+P33 (three-body-periodic-orbits-v2): check output
+===================================================
+
+Official checker: none available. The task package (task.md, native CAPD checker, submission schema) at
+https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench/tree/main/three-body-periodic-orbits-v2
+is gated (HTTP 401; no access token). site.json notes that the published fixed-step verifier (step 1/64)
+failed on Moth I with interval division by zero. The checks below are our own (Arb ball arithmetic).
+
+Environment: Python 3.11.15 | python-flint 0.9.0 | numpy 2.4.6 | scipy 1.17.1, Windows 11, 1 core per process
+
+=== 1. prove.py 192 on the main run data (submission/data/r1), replayed from a fresh copy of submission/ ===
+(segments: prec 192, order 40, q 1/4, eps 2^-96; point images prec 256, order 64, q 1/4)
+syzygy word 2132123123123213 period enclosure (over X) [14.894305175042123723 +/- 3.35e-19]
+Krawczyk: |K(X)-Zc| <= 4.994e-32, eps = 1.262e-29, inclusion in int X: True
+  max |F(Zc)| = 2.167e-34
+fixed point z1* in ['[2.00000000000000000000000000000 +/- 8e-34]', '[1.00000000000000000000000000000 +/- 7.48e-33]', '[-0.464445172818066681822140782717 +/- 5.05e-31]', '[0.928890345636133363644281565435 +/- 9.14e-33]']
+composite jet degree 1: max|c| 9.358e+00  max rad 4.330e-15   (crude chain err rad 5.378e-09)
+composite jet degree 2: max|c| 1.327e+02  max rad 1.361e-11   (crude chain err rad 1.310e-05)
+composite jet degree 3: max|c| 6.000e+03  max rad 5.037e-08   (crude chain err rad 2.489e-02)
+DP =
+   ['[-0.25534717702763 +/- 3.97e-15]', '[-0.02636710958525 +/- 5.10e-15]', '[-0.057527494152375 +/- 8.94e-16]', '[0.56749498434944 +/- 3.89e-15]']
+   ['[-7.62872192841463 +/- 4.76e-15]', '[-0.20229914699088 +/- 3.26e-15]', '[-0.62502247850182 +/- 4.82e-15]', '[-6.23730784276766 +/- 4.80e-15]']
+   ['[9.35827532345981 +/- 3.33e-15]', '[-1.03747229291574 +/- 6.33e-15]', '[-0.28171428661289 +/- 5.06e-15]', '[7.54930678879262 +/- 7.25e-15]']
+   ['[0.94533283304725 +/- 1.57e-15]', '[0.09213945986849 +/- 5.48e-15]', '[0.02636710958525 +/- 5.28e-15]', '[-0.17593203740562 +/- 6.12e-15]']
+symplectic defect (should contain 0): max |.| <= 6.06e-14, all contain 0: True
+trace [-0.9152926480370 +/- 2.93e-14]  s2 [-0.1613963446554 +/- 5.75e-14]
+mu1 [-1.9973984152796 +/- 6.09e-14]  mu2 [1.0821057672426 +/- 3.88e-14]  two distinct elliptic pairs: True
+nu1 [0.4918813053660 +/- 6.96e-14]  nu2 [0.15901293890376 +/- 5.79e-15]
+nonresonant to order 4; min distance to Z: 0.014842 at k=(-1,3)
+eigenbasis: max |off-diagonal linear| <= 3.08e-09 (true value 0)
+after quadratic normalisation: max |quadratic coeff| <= 2.13e-06 (true value 0)
+c11 = [0.1868216 +/- 5.41e-8] + [3.6591832 +/- 6.93e-8]j   d11 = c/lambda = [+/- 2.38e-8] + [-3.6639493 +/- 5.85e-8]j
+c12 = [1943.760 +/- 2.63e-4] + [38071.466 +/- 4.07e-4]j   d12 = c/lambda = [+/- 1.19e-4] + [-38121.054 +/- 3.20e-4]j
+c21 = [12.6460945 +/- 9.12e-8] + [-8.1359083 +/- 9.43e-8]j   d21 = c/lambda = [+/- 1.22e-7] + [-15.037178 +/- 5.35e-7]j
+c22 = [34292.847 +/- 5.53e-4] + [-22062.421 +/- 6.13e-4]j   d22 = c/lambda = [+/- 2.43e-4] + [-40776.828 +/- 5.93e-4]j
+Re d_jl contain 0 (consistency with symplecticity): True
+twist matrix Im(d) = [['[-3.6639493 +/- 5.85e-8]', '[-38121.054 +/- 3.20e-4]'], ['[-15.037178 +/- 5.35e-7]', '[-40776.828 +/- 5.93e-4]']]
+det = [-423828.8 +/- 0.0348]   nonzero: True
+normalised twist tau_jl/kappa_l = [['[-62.445559 +/- 8.53e-7]', '[-256.28219 +/- 4.22e-6]'], ['[-256.28219 +/- 5.25e-6]', '[-274.13657 +/- 3.15e-6]']]
+normalised twist symmetric (tau12/k2 - tau21/k1 contains 0): True, difference [+/- 3.10e-6]
+normalised det = [-48561.95 +/- 2.22e-3]  (Krein signs ['+', '+'])
+KAM criterion satisfied: True
+exit 0
+proof_report.json identical to packaged r1 report
+
+=== 2. prove.py 192 on the R3 clean-replay data (submission/data/r3), fresh copy ===
+(segments: prec 160, order 32, q 0.18, eps 2^-96; point images prec 256, order 72, q 0.2)
+syzygy word 2132123123123213 period enclosure (over X) [14.894305175042123723 +/- 3.36e-19]
+Krawczyk: |K(X)-Zc| <= 5.588e-42, eps = 1.262e-29, inclusion in int X: True
+  max |F(Zc)| = 3.131e-43
+fixed point z1* in ['[2.00000000000000000000000000000 +/- 3e-34]', '[1.00000000000000000000000000000 +/- 3e-35]', '[-0.464445172818066681822140782717 +/- 4.96e-31]', '[0.928890345636133363644281565435 +/- 8.51e-33]']
+composite jet degree 1: max|c| 9.358e+00  max rad 6.849e-15   (crude chain err rad 8.512e-09)
+composite jet degree 2: max|c| 1.327e+02  max rad 2.139e-11   (crude chain err rad 2.070e-05)
+composite jet degree 3: max|c| 6.000e+03  max rad 7.970e-08   (crude chain err rad 3.993e-02)
+DP =
+   ['[-0.25534717702763 +/- 4.87e-15]', '[-0.02636710958525 +/- 5.52e-15]', '[-0.05752749415238 +/- 6.02e-15]', '[0.56749498434944 +/- 4.91e-15]']
+   ['[-7.62872192841463 +/- 6.71e-15]', '[-0.20229914699088 +/- 4.35e-15]', '[-0.62502247850182 +/- 6.04e-15]', '[-6.23730784276766 +/- 7.32e-15]']
+   ['[9.35827532345981 +/- 5.19e-15]', '[-1.03747229291574 +/- 7.31e-15]', '[-0.28171428661289 +/- 6.15e-15]', '[7.5493067887926 +/- 2.96e-14]']
+   ['[0.94533283304725 +/- 2.48e-15]', '[0.09213945986849 +/- 5.96e-15]', '[0.02636710958525 +/- 5.79e-15]', '[-0.17593203740562 +/- 7.22e-15]']
+symplectic defect (should contain 0): max |.| <= 9.59e-14, all contain 0: True
+trace [-0.9152926480370 +/- 3.35e-14]  s2 [-0.1613963446554 +/- 7.83e-14]
+mu1 [-1.9973984152796 +/- 7.04e-14]  mu2 [1.0821057672426 +/- 4.83e-14]  two distinct elliptic pairs: True
+nu1 [0.4918813053660 +/- 8.44e-14]  nu2 [0.15901293890376 +/- 6.69e-15]
+nonresonant to order 4; min distance to Z: 0.014842 at k=(-1,3)
+eigenbasis: max |off-diagonal linear| <= 4.88e-09 (true value 0)
+after quadratic normalisation: max |quadratic coeff| <= 3.37e-06 (true value 0)
+c11 = [0.1868216 +/- 6.69e-8] + [3.6591832 +/- 8.78e-8]j   d11 = c/lambda = [+/- 3.76e-8] + [-3.6639493 +/- 7.77e-8]j
+c12 = [1943.760 +/- 3.27e-4] + [38071.466 +/- 4.92e-4]j   d12 = c/lambda = [+/- 1.87e-4] + [-38121.054 +/- 4.08e-4]j
+c21 = [12.646094 +/- 6.32e-7] + [-8.135908 +/- 4.35e-7]j   d21 = c/lambda = [+/- 1.92e-7] + [-15.037178 +/- 6.05e-7]j
+c22 = [34292.847 +/- 6.53e-4] + [-22062.421 +/- 7.16e-4]j   d22 = c/lambda = [+/- 3.84e-4] + [-40776.828 +/- 7.33e-4]j
+Re d_jl contain 0 (consistency with symplecticity): True
+twist matrix Im(d) = [['[-3.6639493 +/- 7.77e-8]', '[-38121.054 +/- 4.08e-4]'], ['[-15.037178 +/- 6.05e-7]', '[-40776.828 +/- 7.33e-4]']]
+det = [-423828.8 +/- 0.0401]   nonzero: True
+normalised twist tau_jl/kappa_l = [['[-62.44556 +/- 2.19e-6]', '[-256.28219 +/- 4.81e-6]'], ['[-256.28219 +/- 6.44e-6]', '[-274.13657 +/- 4.09e-6]']]
+normalised twist symmetric (tau12/k2 - tau21/k1 contains 0): True, difference [+/- 4.88e-6]
+normalised det = [-48561.95 +/- 2.83e-3]  (Krein signs ['+', '+'])
+KAM criterion satisfied: True
+exit 0
+proof_report.json identical to packaged r3 report
+
+=== 3. R1 vs R3 segment data ===
+R1 (192 bit, p 40, q 1/4) vs R3 (160 bit, p 32, q 0.18) jets: all 16x4x35 coefficients overlap: True; max |mid diff|/(rad sum) = 0.000
+R1 (p 64, q 1/4) vs R3 (p 72, q 0.2) point images overlap: True
+
+=== 4. R2 independent float re-derivation: r2_float.py 1e-3 700 (fresh copy) ===
+Newton 0 |F| = 1.169e-12  steps 1002  |g| 0.0e+00
+Newton 1 |F| = 1.821e-13  steps 1002  |g| 0.0e+00
+Newton 2 |F| = 1.052e-13  steps 1002  |g| 0.0e+00
+Newton 3 |F| = 5.707e-14  steps 1002  |g| 0.0e+00
+fixed point array([ 2.        ,  1.        , -0.46444517,  0.92889035])
+cloud: 700 points, h = 1.0e-03, steps 1007, |g| 1.7e-18
+fit: rank 210/210, cond 2.3e+02, max residual 1.45e-12, constant term 3.96e-13
+DP =
+ [[-0.25534718 -0.02636711 -0.05752749  0.56749499]
+ [-7.62872193 -0.20229915 -0.62502248 -6.23730784]
+ [ 9.35827532 -1.03747229 -0.28171429  7.54930679]
+ [ 0.94533283  0.09213946  0.02636711 -0.17593204]]
+symplectic defect 8.30e-09
+|lambda| - 1: [ 3.04778425e-11 -3.36304806e-09]  nu = [0.49188131 0.15901294]
+min |k.nu - n| over |k| <= 4: 0.014842 at (-1, 3)
+off-diagonal linear part in eigenbasis 4.3e-15
+d11 = (-0.00023441865617708865-41.40173617465145j)
+d12 = (0.00022933376564635794-27.647988224281054j)
+d21 = (-0.00029967368877786274-169.91518153708623j)
+d22 = (0.0016562359603293885-29.572070154509074j)
+normalised twist tau_jl/kappa_l =
+ [[ -62.44568087 -256.28878995]
+ [-256.28077904 -274.12446847]]
+normalised det = -4.8564001672e+04   Krein signs ['+', '+']
+exit 0
+
+(earlier run with h = 2e-3: logs/r2_float_2e-3.log; normalised det -4.8593e4)
+
+=== 5. R2 single-step tail tests (r2_steptail.py; summary lines, full logs in submission/logs) ===
+-- steptail_n0_p6: seg  0 N 0 p 6 q 0.50: h = 1.500e-02 (R 3.000e-02), ref step...
+all contained; largest error/bound ratio 9.99e-08
+-- steptail_n0_p4: seg  0 N 0 p 4 q 0.80: h = 2.400e-02 (R 3.000e-02), ref step...
+all contained; largest error/bound ratio 8.06e-06
+-- steptail_n3_p8: seg  0 N 3 p 8 q 0.50: h = 1.500e-02 (R 3.000e-02), ref step...
+all contained; largest error/bound ratio 4.94e-09
+
+=== 6. R2 whole-segment low-order runs (r2_tails.py) ===
+seg 2 p 16 q 0.33 N 3 steps 173: low-order radii by degree 2.8e-05 1.3e-02 2.4e+00 1.3e+03; all overlap R1: True; max |mid diff| / (rad sum) = 0.001
+-- tails_fail_seg1_N3_p12_q0.4.log: stops with AssertionError  (refusal to certify, no enclosure produced)
+-- tails_fail_seg2_N3_p12_q0.4.log: stops with RuntimeError: interval Newton for crossing failed  (refusal to certify, no enclosure produced)
+-- tails_fail_seg6_N1_p12_q0.4.log: stops with AssertionError  (refusal to certify, no enclosure produced)
+-- tails_fail_seg6_N1_p8_q0.5.log: stops with RuntimeError: apriori failed  (refusal to certify, no enclosure produced)

@@ -1,0 +1,74 @@
+PC-2119 check output (local replay, 2026-12-11)
+
+Official checker: the catalog lists a Lean checker for a scoped milestone (affirmative resolution for all n >= 3).
+This partial result does not target that milestone, and the Hugging Face task package is gated (no token available), so the official checker was NOT run.
+Everything below is the output of the local replay script submission/r3_replay.sh (run from submission/).
+
+== exact_n2.py (Theorem A: EB_2 = L_2, exact)
+negative controls passed
+L_2: 60 vertices, 1280 facets (cddlib GMP)
+certified by a single CP/PPT row: 32; by the Sym^2 quadratic bound: 1248; uncertified: 0
+RESULT: EB_2 ⊆ L_2 (hence EB_2 = L_2)
+
+== exact_n3.py verify (Theorem B: explicit EB_3 channel outside K_3 ⊇ L_3, exact)
+max_v g.v over L_3 vertices = 1 ; max |g_Q| = 5/7
+g.lambda = 8603969609127/7003262366471 = 1.2285659395
+RESULT: lambda = a∘b ∈ EB_3 is outside K_3 ⊇ L_3
+
+== r2_reformulation.py (output = a∘b∘c, decoder form)
+n=1: max |deviation| channel-vs-product = 2.22e-16; decoder form deviation = 2.22e-16
+n=2: max |deviation| channel-vs-product = 4.44e-16; decoder form deviation = 4.97e-17
+n=3: max |deviation| channel-vs-product = 4.44e-16; decoder form deviation = nan
+R2 reformulation checks PASSED
+
+== ppt2_in_L2.py (PPT_1 = L_1; PPT_2 ⊄ L_2, exact)
+n=1: PPT_1 has 6 vertices
+n=1: L_1 has 6 vertices and 8 facets
+n=1: PPT vertices outside L: 0; min facet slack over PPT vertices = 0
+n=2: PPT_2 has 252 vertices
+n=2: L_2 has 60 vertices and 1280 facets
+n=2: PPT vertices outside L: 192; min facet slack over PPT vertices = -4/3
+
+== p2_lp.py (PPT_2 ∩ C_2 does not suffice, exact LP)
+orbit size    16: h = 1, max over P_2 = 1  OK
+orbit size    96: h = 1, max over P_2 = 1  OK
+orbit size    16: h = 1, max over P_2 = 1  OK
+orbit size  1152: h = 2, max over P_2 = 5/2  FAIL
+not certified by P_2
+
+== l1_ceiling_test.py (PPT_2 ∩ C_2 ∩ l1-ceiling does not suffice)
+orbit    16 h=1  max over PPT∩l1 = 1.000000
+orbit    16 h=1  max over PPT∩C∩l1 = 1.000000
+orbit    96 h=1  max over PPT∩l1 = 1.666667
+orbit    96 h=1  max over PPT∩C∩l1 = 1.000000
+orbit    16 h=1  max over PPT∩l1 = 1.000000
+orbit    16 h=1  max over PPT∩C∩l1 = 1.000000
+orbit  1152 h=2  max over PPT∩l1 = 2.666667
+orbit  1152 h=2  max over PPT∩C∩l1 = 2.500000
+
+== r2_redteam.py (independent numpy re-implementation)
+[1] EB_2 ⊆ L_2 sampling (20000 pairs): min facet slack = 4.887e-06  (OK)
+[2] numpy rebuild: |L_3| = 1080, max g.v = 1.000000000000, max|g_Q| = 0.714286, g.lambda = 1.2285659395
+    measure-and-prepare realisation: max|lambda_phys - a∘b| = 5.55e-16, min eig Choi = 4.20e-07, TP error = 4.44e-16, max off-diagonal PTM = 6.94e-17
+    => obstruction confirmed by independent implementation
+
+== sdp_ppt.py 1 (tripartite PPT relaxation gap at n=1)
+orbit 0: b=1  PPT bound=1.73205081  seesaw lb=1.00000000  gap=7.32e-01  (0.4s, optimal)
+
+== n3_search.py 3 15 1 (conjecture numerics at n=3; L_3 test)
+RESULT n=3: max gauge STAB (conjecture) = 1.0000000000; max gauge L (EB ⊆ L) = 1.1251150951; 2s
+
+== n3_obstruction_numerics.py
+n=3: |STAB vertices|=1080, |L vertices|=1080
+(i) tight L_3 vertices: 225  affine rank: 63 (63 = facet: the tight set lies on a hyperplane off the origin; exact check in n3_facet_rank.py)
+(ii) obstruction channel: max over 300 seesaw inputs of gauge_STAB(lambda∘c) = 0.739733  (<1 means output in STAB_3)
+(iii) witness max over EB_3 (seesaw, 200 starts) = 8.60000000   vs L_3 bound 7
+
+== extra n=3 adversarial sweeps (n3_search.py 3 150 11 / 3 150 12)
+RESULT n=3: max gauge STAB (conjecture) = 1.0000000000; max gauge L (EB ⊆ L) = 1.2285714286; 21s
+RESULT n=3: max gauge STAB (conjecture) = 1.0000000000; max gauge L (EB ⊆ L) = 1.2285714286; 21s
+
+== n3_facet_rank.py (exact FLINT ranks: the n = 3 witness defines a facet of L_3; added 2026-12-11 after the referee review)
+L_3: 1080 vertices, exact rank of [1 v] = 64 (64 = full-dimensional in R^63)
+witness: max g.v = 7 (bound 7); tight vertices: 225, exact rank of [1 v] on them = 63
+RESULT: the n = 3 witness defines a facet of L_3

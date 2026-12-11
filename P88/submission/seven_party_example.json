@@ -1,0 +1,375 @@
+{
+  "labels": "bits A,B,C,D,E,F,G,O from low to high; entropy coordinates omit O",
+  "face_cycles": {
+    "15": [
+      7,
+      112,
+      11,
+      176
+    ],
+    "29": [
+      25,
+      98,
+      28,
+      162
+    ],
+    "30": [
+      22,
+      161,
+      28,
+      193
+    ],
+    "43": [
+      11,
+      84,
+      42,
+      148
+    ],
+    "46": [
+      38,
+      81,
+      42,
+      193
+    ],
+    "54": [
+      22,
+      137,
+      38,
+      193
+    ],
+    "58": [
+      42,
+      133,
+      56,
+      193
+    ],
+    "60": [
+      28,
+      67,
+      56,
+      193
+    ],
+    "71": [
+      7,
+      56,
+      67,
+      176
+    ],
+    "75": [
+      11,
+      148,
+      67,
+      176
+    ],
+    "85": [
+      81,
+      42,
+      84,
+      162
+    ],
+    "86": [
+      22,
+      137,
+      84,
+      161
+    ],
+    "89": [
+      25,
+      38,
+      81,
+      162
+    ],
+    "92": [
+      28,
+      161,
+      84,
+      162
+    ],
+    "99": [
+      67,
+      28,
+      98,
+      148
+    ],
+    "102": [
+      38,
+      25,
+      98,
+      137
+    ],
+    "106": [
+      42,
+      133,
+      98,
+      148
+    ],
+    "114": [
+      98,
+      133,
+      112,
+      137
+    ],
+    "116": [
+      84,
+      11,
+      112,
+      137
+    ],
+    "120": [
+      56,
+      7,
+      112,
+      133
+    ]
+  },
+  "normal": {
+    "7": -3,
+    "11": -4,
+    "15": 4,
+    "22": -3,
+    "25": -3,
+    "28": -5,
+    "29": 4,
+    "30": 4,
+    "38": -4,
+    "42": -5,
+    "43": 4,
+    "46": 4,
+    "54": 4,
+    "56": -4,
+    "58": 4,
+    "60": 4,
+    "62": -5,
+    "67": -4,
+    "71": 4,
+    "75": 4,
+    "79": -3,
+    "81": -3,
+    "84": -5,
+    "85": 4,
+    "86": 4,
+    "89": 4,
+    "92": 4,
+    "93": -4,
+    "94": -3,
+    "98": -5,
+    "99": 4,
+    "102": 4,
+    "106": 4,
+    "107": -4,
+    "112": -4,
+    "114": 4,
+    "116": 4,
+    "118": -5,
+    "120": 4,
+    "122": -4
+  },
+  "cmi_summands": [
+    {
+      "condition": 7,
+      "first": 64,
+      "second": 128
+    },
+    {
+      "condition": 7,
+      "first": 8,
+      "second": 128
+    },
+    {
+      "condition": 7,
+      "first": 8,
+      "second": 64
+    },
+    {
+      "condition": 11,
+      "first": 32,
+      "second": 128
+    },
+    {
+      "condition": 11,
+      "first": 4,
+      "second": 128
+    },
+    {
+      "condition": 11,
+      "first": 32,
+      "second": 64
+    },
+    {
+      "condition": 11,
+      "first": 4,
+      "second": 64
+    },
+    {
+      "condition": 22,
+      "first": 32,
+      "second": 64
+    },
+    {
+      "condition": 22,
+      "first": 8,
+      "second": 64
+    },
+    {
+      "condition": 22,
+      "first": 8,
+      "second": 32
+    },
+    {
+      "condition": 25,
+      "first": 64,
+      "second": 128
+    },
+    {
+      "condition": 25,
+      "first": 4,
+      "second": 128
+    },
+    {
+      "condition": 25,
+      "first": 4,
+      "second": 64
+    },
+    {
+      "condition": 28,
+      "first": 32,
+      "second": 128
+    },
+    {
+      "condition": 28,
+      "first": 1,
+      "second": 128
+    },
+    {
+      "condition": 28,
+      "first": 2,
+      "second": 64
+    },
+    {
+      "condition": 28,
+      "first": 1,
+      "second": 64
+    },
+    {
+      "condition": 28,
+      "first": 2,
+      "second": 32
+    },
+    {
+      "condition": 38,
+      "first": 8,
+      "second": 128
+    },
+    {
+      "condition": 38,
+      "first": 16,
+      "second": 64
+    },
+    {
+      "condition": 38,
+      "first": 8,
+      "second": 16
+    },
+    {
+      "condition": 42,
+      "first": 4,
+      "second": 128
+    },
+    {
+      "condition": 42,
+      "first": 1,
+      "second": 128
+    },
+    {
+      "condition": 42,
+      "first": 16,
+      "second": 64
+    },
+    {
+      "condition": 42,
+      "first": 1,
+      "second": 64
+    },
+    {
+      "condition": 42,
+      "first": 4,
+      "second": 16
+    },
+    {
+      "condition": 56,
+      "first": 4,
+      "second": 128
+    },
+    {
+      "condition": 56,
+      "first": 2,
+      "second": 64
+    },
+    {
+      "condition": 56,
+      "first": 2,
+      "second": 4
+    },
+    {
+      "condition": 67,
+      "first": 8,
+      "second": 32
+    },
+    {
+      "condition": 67,
+      "first": 4,
+      "second": 8
+    },
+    {
+      "condition": 81,
+      "first": 4,
+      "second": 8
+    },
+    {
+      "condition": 84,
+      "first": 2,
+      "second": 32
+    },
+    {
+      "condition": 84,
+      "first": 2,
+      "second": 8
+    },
+    {
+      "condition": 84,
+      "first": 1,
+      "second": 8
+    },
+    {
+      "condition": 98,
+      "first": 8,
+      "second": 16
+    },
+    {
+      "condition": 98,
+      "first": 4,
+      "second": 16
+    },
+    {
+      "condition": 98,
+      "first": 1,
+      "second": 8
+    },
+    {
+      "condition": 112,
+      "first": 2,
+      "second": 8
+    },
+    {
+      "condition": 112,
+      "first": 2,
+      "second": 4
+    }
+  ],
+  "vertices": 20,
+  "edges": 40,
+  "faces": 20,
+  "distinct_exchanged_pairs": 19,
+  "rational_rank_of_CMI_normals": 34,
+  "saturation_span_upper_bound": 93
+}

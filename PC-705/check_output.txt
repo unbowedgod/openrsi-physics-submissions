@@ -1,0 +1,122 @@
+replay input 535c9a9fba765066f94fe1942666831cbf914e4c2c0b775f051ad7b624b5233c  audit_r1.py
+replay input 63e86c4e96957d20e5921915efae24f61d845be2031065c11cd722f62d071978  band_records.py
+replay input 0f02bfbb095817700eddae0d3470fc8cd63ba90c006acea7a9c9716e07e45643  check_r1.py
+replay input 61f243930c5e63a322858e9dbd52c4f0fa4ed2b9c7277e33d9d3702e660a0939  middle.csv
+replay input cfa5cae661e26d0cda1a8d9fd59f8b3d4da70f9de3a28729581747ed7a5ad9e7  outer.csv
+replay input 5f45a966bd97ca290d9714a2ea2f73452030cf0295fab4603bc20b41ce362701  r2_inner.py
+replay input cbbd2743acea31d2ea89c6c2c7874e3e70cbc7c5c133a108546cb75ec7149e54  r2_kernel.py
+replay input c4cc7b67876a570791468ca01beab176d7a7bae54461d83161e51a6baa85b66c  r2_replay.py
+replay input 4b3e5d633ed4b0470e4297a96a67286974f39dfbfe50327fed9d3c859bd2a98d  r3_bridges.lean
+replay input 9c5d864c50e85adb8b025fb967319ba9fb90d900bc6d0abcb1d5ca4e22b96d80  r3_inner.py
+replay input e2a806910a31e9621e28b31c5fb61ee48868fb612daea56324e53990dd8556b6  replay.py
+replay input 2b3211d962456b5b77cce989320266ae2dddde079a1effbc2b834caa9d2aa861  source_access.py
+staged 12 inputs in a fresh directory; one logical CPU 6
+PC-705 clean package replay UTC 2026-12-04T00:08:14.730256+00:00
+section all one logical CPU 6 Python 3.13.3 system Windows 11 AMD64
+NumPy 2.4.4
+
+Public source and official access inspection
+$ python -B -u -X utf8 source_access.py
+GET 200 https://openrsi.foundation/openrsi-physics/join.txt bytes=19547 sha256=5c89eae6305aee11523a9cf18c9f7065980fe3f966a82a2b8904765d5754109e
+GET 200 https://openrsi.foundation/openrsi-physics/data/commons_founding.json bytes=1520129 sha256=d5bd607d2f938cf8ac7a25a85cf09226b6332c53a5d40a205154ed3797c3b679
+catalog Global attraction for delayed feedback with negative Schwarzian derivative 2026-11-29 partially_resolved lean Lean statement
+catalog statement UTF-8 sha256=49307b413bcb6002bace40dede15b6c714c355bdfa546528eedf32741b522ca6
+GET 200 https://api.github.com/repos/MColbrook/AIM/pulls/218 bytes=17722 sha256=f9bbbb4865626e231bea5d0fcc3d66d06f93ea0ad4615c2e0023b31bf48b02e6
+PR 218 created 2026-12-03T15:49:03Z state open merged False head e4aec6e0a078b2211ce7d2594467c0128870aa30
+GET 200 https://huggingface.co/api/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/d7cc5a3a65a28bb5ae9d34a018a42f370c3436a9/tasks/PC-000705?recursive=true bytes=3322 sha256=5f341320b12b066dae3842ace91e40b9e3e0bf9d6f980831cda46c004460d77e
+anonymous GET 401 environment/task/files/lean/Challenge.lean code=GatedRepo git_blob=39d17f1743401b2cdbcc1f12bfbbd67bd20888ab
+anonymous GET 401 environment/task/task.md code=GatedRepo git_blob=a38dbbc4582a90e938f65e5425a14aef46fff656
+anonymous GET 401 task.toml code=GatedRepo git_blob=f6d8185be76697b8e80be877f37084e1e1146e5e
+anonymous GET 401 tests/README.md code=GatedRepo git_blob=7de2342eab475ceb68b3efc5157c277761ebd674
+anonymous GET 401 tests/run_check.py code=GatedRepo git_blob=cb74ddc8266f8e21b88b76315d532bb702ebf1fa
+anonymous GET 401 tests/verifier/check.py code=GatedRepo git_blob=5c10d2b5699046ae835d7bfebcd0f38007c70276
+anonymous GET 401 tests/verifier/lean/Challenge.lean code=GatedRepo git_blob=39d17f1743401b2cdbcc1f12bfbbd67bd20888ab
+anonymous GET 401 tests/verifier/lean/lean-toolchain code=GatedRepo git_blob=d87704efd3de81b2ecd0f3ba0a7f033001da5b36
+anonymous GET 401 tests/verifier/problem.yaml code=GatedRepo git_blob=b504bdce44dd3d4f60057e4063ef0ac99f78baca
+anonymous GET 401 tests/verifier/statement.md code=GatedRepo git_blob=604425eb7db138a1070bbe72c74960ad235d287e
+official access statuses [401, 401, 401, 401, 401, 401, 401, 401, 401, 401]
+Official checker not run; whole-theorem Lean verdict, milestone and score unavailable.
+exit=0 elapsed_s=2.015
+
+Independent local computations
+$ python -B -u -X utf8 audit_r1.py
+PASS direct Fraction audit: 4 charts, 400 radial cells
+exit=0 elapsed_s=0.344
+$ python -B -u -X utf8 r2_kernel.py
+PASS CPU=6 exact_chart_cells=136 gain_endings=['cell contact', 'partial cell', 'plateau'] strict_cost_probes=8 overflow_rejected=True
+y=0 n=4096 result=None
+y=1/200 n=4096 result=None
+y=3/200 n=4096 result=None
+y=0 n=16384 result=(5, Fraction(15902087710461, 288230376151711744))
+y=1/200 n=16384 result=(5, Fraction(5088107386443, 72057594037927936))
+y=3/200 n=16384 result=(4, Fraction(19318105806381, 288230376151711744))
+y=[0,1/8192] n=24576 result=None
+y=[0,1/16384] n=24576 result=(5, Fraction(457843275929, 36028797018963968))
+exit=0 elapsed_s=3.843
+$ python -B -u -X utf8 r2_inner.py
+grid=4111 dyadic_bits=39 iterations=30 y=[0,1/100]
+Z_abs_upper ['1016990280535/549755813888', '3027836959227/549755813888', '601389798209/274877906944', '227111323483/549755813888']
+negative_cost_residual [['55288807747/274877906944', '912817648233/274877906944'], ['-127865001859/274877906944', '7404559931941/549755813888'], ['-16442832703/137438953472', '2446432212315/549755813888'], ['-1363014476563/549755813888', '329397536481/274877906944']]
+gain_quadratic [['-193088251173/549755813888', '-191499768595/549755813888'], ['-193098517849/549755813888', '-95745226297/274877906944']]
+gain_cubic_upper_bound [['2024375995437/137438953472', '10477102144801/549755813888'], ['7718535874401/549755813888', '4989000484109/274877906944']]
+time_excess_per_depth [['34998542109/68719476736', '71206335481/137438953472'], ['-280467947869/549755813888', '-275323926551/549755813888']]
+gain_minus_target_over_y_squared_upper ['-8672874714699/54975581388800', '-4585522145591/27487790694400']
+PASS both gain differences < -(3/20)*y^2 for 0<y<=1/100, using analytic transfer
+logical_cpu=6 wall_s=5.227 cpu_s=5.219 peak_working_set_bytes=64729088
+exit=0 elapsed_s=5.591
+$ python -B -u -X utf8 r3_inner.py
+counterchecks: suffix, shifted, naive costs 1/16 17/192 5/48 moving-limit contribution 8/25 inverse-root identities=3
+whole-cell fixed-point defect <= 93533889369445/18014398509481984 certified supremum error <= 93533889369445/9007199254740992
+abs Z upper ['33424458181960257/18014398509481984', '24722427032609971/4503599627370496', '38369555742343687/18014398509481984', '1848525571425349/4503599627370496']
+Machin b enclosure ('14148475504056877/9007199254740992', '7074237752028441/4503599627370496') depth upper at outer slope 15421329/22317500
+negative smooth residual [('548601699355303/1125899906842624', '30050183278046665/9007199254740992'), ('-7449944593760131/18014398509481984', '240897193976330325/18014398509481984'), ('-1775817732577721/18014398509481984', '75423363819313091/18014398509481984'), ('-19410241255739457/9007199254740992', '21727207887518065/18014398509481984')]
+Q [('-3171573652314121/9007199254740992', '-782375287011803/2251799813685248'), ('-6343977826094655/18014398509481984', '-6258187355072573/18014398509481984')]
+corrected cubic [('265668848463275009/18014398509481984', '343226257251868307/18014398509481984'), ('126546331996733893/9007199254740992', '163527896019790657/9007199254740992')]
+raw excess time / y [('9084140939006711/18014398509481984', '4696728092609803/9007199254740992'), ('-9179388858481393/18014398509481984', '-9022008198434375/18014398509481984')]
+upper (gain-target)/y^2 ['-282673972357574093/1801439850948198400', '-149381471733837993/900719925474099200']
+PASS exact inner certificate for all 0 < y <= 1/100 N=4096 lattice=18014398509481984 mesh=3u^2-2u^3
+exit=0 elapsed_s=6.795
+$ python -B -u -X utf8 band_records.py
+logical_cpu=6 Machin_pi_half_upper=8175621285271083018613850582566528/5204762161592759090489959716796875
+middle slope=157079633/100000000 y=[1/100,1/50] tested=208 leaves=204
+minimum_positive_gap=173775317983/288230376151711744 box=[1/99,4/395] radial_cells=65536
+minimum_negative_gap=3405976406031/36244969801077751808 box=[1/99,4/395] radial_cells=65536
+data_rows_sha256=a6a8d239dd90bf9836282188663e6a870766823befc9f73307d179564a163313
+PASS middle.csv bytes=19132 sha256=61f243930c5e63a322858e9dbd52c4f0fa4ed2b9c7277e33d9d3702e660a0939
+outer slope=3927/2500 y=[1/50,7/10] tested=373 leaves=187
+minimum_positive_gap=144879597101/288230376151711744 box=[15/512,1517/51200] radial_cells=12288
+data_rows_sha256=410943a3e4990f94d2f8f0b8f7e6f3de081ad943f73295e7bf0764ac1669e94c
+PASS outer.csv bytes=11979 sha256=cfa5cae661e26d0cda1a8d9fd59f8b3d4da70f9de3a28729581747ed7a5ad9e7
+exit=0 elapsed_s=194.821
+$ lean --version
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+exit=0 elapsed_s=0.093
+$ git -C <mathlib> rev-parse HEAD
+0df444a360eaa60ab8c11dca51a86af692955474
+exit=0 elapsed_s=0.019
+$ git -C <mathlib> status --porcelain --untracked-files=no
+exit=0 elapsed_s=0.118
+$ lean -j1 -M1280 r3_bridges.lean
+'PC705.shiftedCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC705.dilationCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC705.positiveDriver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC705.transportedGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC705.movingEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC705.suffixLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC705.leftCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 elapsed_s=85.988
+PASS seven local Lean declarations and their exact axiom reports
+
+Kaiwen Jin's upstream calculation (pinned in-memory retrieval)
+$ python -B -u -X utf8 r2_replay.py --part all
+commit=e4aec6e0a078b2211ce7d2594467c0128870aa30 manifest_sha256=a9d835a71a7aae0385f76b402cf51620c6f5c57ac9ef250075912e41a7dc88a2 verified_files=13 python=3.13.3 numpy=2.4.4 logical_cpu=6
+{"depth_interval": ["0", "1/100"], "fixed_point_iterations": 26, "gain_quadratic_enclosures": [["-5895575/16777216", "-2920561/8388608"], ["-5894813/16777216", "-5841919/16777216"]], "gain_upper_remainder_cubic_enclosures": [["61694157/4194304", "159929679/8388608"], ["14702901/1048576", "76144453/4194304"]], "hitting_time_excess_per_depth_enclosures": [["8544565/16777216", "543277/1048576"], ["-4279619/8388608", "-8402175/16777216"]], "profile_v_absolute_bounds": ["31040003/16777216", "23101455/4194304", "36710225/16777216", "3387/8192"], "radial_cells": 4096, "smooth_cost_error_cubic_enclosures": [["1393341/8388608", "13968199/4194304"], ["-1058955/2097152", "225984511/16777216"], ["-2154733/16777216", "37482707/8388608"], ["-21348459/8388608", "20218737/16777216"]]}
+{"amplitude_lower_endpoint": "1/100", "amplitude_upper_endpoint": "3/200", "arc_grid_bits": 48, "examined": 709, "grid": 32768, "max_depth_used": 11, "profile_steps": 60, "slope_upper_bound": "157079633/100000000", "smallest_certified_gap": "95517380923800864631/18889465931478580854784000000", "verified_leaf_intervals": 355, "wall_seconds": 212.76918419997673}
+{"amplitude_lower_endpoint": "3/200", "amplitude_upper_endpoint": "1/50", "arc_grid_bits": 47, "examined": 231, "excursion_refinements": 14, "grid": 16384, "max_depth_used": 8, "negative_arc_bound": "suffix-minimum", "profile_steps": 55, "slope_upper_bound": "157079633/100000000", "smallest_certified_gap": "3831761989152175/151115727451828646838272", "verified_leaf_intervals": 116, "wall_seconds": 203.70650880003814}
+{"amplitude_lower_endpoint": "1/50", "amplitude_upper_endpoint": "1/25", "arc_grid_bits": 46, "examined": 323, "excursion_refinements": 14, "grid": 8192, "max_depth_used": 10, "negative_arc_bound": "suffix-minimum", "profile_steps": 55, "slope_upper_bound": "157079633/100000000", "smallest_certified_gap": "170609379708736501/1208925819614629174706176", "verified_leaf_intervals": 162, "wall_seconds": 127.32785540004261}
+{"amplitude_lower_endpoint": "1/25", "amplitude_upper_endpoint": "3/50", "arc_grid_bits": 40, "examined": 63, "excursion_refinements": 12, "grid": 4096, "max_depth_used": 6, "negative_arc_bound": "suffix-minimum", "profile_steps": 45, "slope_upper_bound": "157079633/100000000", "smallest_certified_gap": "588970847618933291/1208925819614629174706176", "verified_leaf_intervals": 32, "wall_seconds": 11.079031999921426}
+{"amplitude_lower_endpoint": "3/50", "amplitude_upper_endpoint": "7/10", "arc_grid_bits": 40, "examined": 115, "excursion_refinements": 11, "grid": 1024, "max_depth_used": 11, "negative_arc_bound": "suffix-minimum", "profile_steps": 35, "slope_upper_bound": "157079633/100000000", "smallest_certified_gap": "723888927898763727/604462909807314587353088", "verified_leaf_intervals": 58, "wall_seconds": 5.48655430006329}
+PASS part=all matching_records=6 wall_s=560.545 cpu_s=557.500 peak_working_set_bytes=59420672
+exit=0 elapsed_s=562.934
+PASS requested section all
+PASS clean replay part=all inputs_unchanged=12 elapsed_s=863.321

@@ -1,0 +1,79 @@
+PC-432 | local checks | CPython 3.11.15 | Windows AMD64
+NumPy 2.4.6 | psutil 7.2.2 | logical CPUs allowed=1 | sequential workers
+
+--- verify.py | sha256=62e71d885d11d72d349451b1cb7e40e03ad8b1dc27eaaa56046808068ee9cd3b ---
+Python 3.11.15 NumPy 2.4.6 thread_limit=1
+collision n=2 bath_N=9 recoil=(0, 0, 0) E_free=22 W_good=1 W_bad=0
+contact n=2 dim=165 pole=-10.954600477430 multiplicity=2 reference_C4=-1i
+  Z_plus=0.314448292839 Z_minus=2.791e-31 W=0.769315940026 tagged_W=0.769315940026
+  W_bin_interval=[0.613931609775, 0.875834106273] Z_phase_interval=[0.000000000000, 0.343054162057]
+  max_probability_difference=0.000e+00 pole_residual_inf=1.268e-14 max_sum_rule_error=6.661e-16
+  rotated_readout_Z=(0.314448292839, 1.325e-16) reference_support=44 max_settings_per_pair=7 max_coherence_error=1.094e-16
+collision n=3 bath_N=10 recoil=(0, 0, 0) E_free=24 W_good=1 W_bad=0
+contact n=3 dim=330 pole=3.205735588002 multiplicity=2 reference_C4=-1i
+  Z_plus=0.405842317316 Z_minus=5.701e-31 W=0.811010226479 tagged_W=0.811010226479
+  W_bin_interval=[0.035926648275, 0.923860741088] Z_phase_interval=[0.000000000000, 0.578895639626]
+  max_probability_difference=0.000e+00 pole_residual_inf=1.150e-14 max_sum_rule_error=1.110e-16
+  rotated_readout_Z=(0.405842317316, 1.304e-16) reference_support=64 max_settings_per_pair=9 max_coherence_error=1.737e-16
+PASS | local model and algebra checks | no official checker
+--- exit=0 | stdout_sha256_lf=d7b2413d161b6c1a41e71238313a4048a9e2719f80ddfb5c323937240f8bb545 ---
+
+--- r2_verify.py | sha256=4c39d3bf87a9d008e249147ca7963435eb5f1d9fa7ede86a32a707e469aa9127 ---
+Python 3.11.15 NumPy 2.4.6 numerical_thread_limit=1
+count n=2 equal_all_singles=True common_(p,Ef)=((0, 0, -1), 33) free_RF_detuning=0 W_even=1/2 W_odd=0 loss_false_positive=3/8
+contact n=2 dim=165 chiral_dim=44 multiplicity=2 E=-10.954600477430 Z=(0.314448292839,3.081e-33) W=0.769315940026 residual=7.420e-15 Z_after_Ef_dephasing=0.083131514992 unblocked_vacuum_trial_variance=242816/1089
+channel support=44 pairs=946 Z_one_phase=(0.314448292839,-5.632e-18) mixed_Z=0.066573335031 mixed_error=1.185e-16 max_two_phase_coherence_error=5.746e-17
+matching n=2 all_no_hole_pairs=990 d_hist=[(2, 374), (3, 616)] default_contaminated=0 max_default_interior=0 repaired_contaminated=0
+count n=3 equal_all_singles=True common_(p,Ef)=((0, 0, 1), 37) free_RF_detuning=0 W_even=1/2 W_odd=0 loss_false_positive=1/4
+contact n=3 dim=330 chiral_dim=84 multiplicity=2 E=3.205735588002 Z=(0.405842317316,1.204e-35) W=0.811010226479 residual=6.166e-15 Z_after_Ef_dephasing=0.200504577654 unblocked_vacuum_trial_variance=244976/1089
+channel support=64 pairs=2016 Z_one_phase=(0.405842317316,1.337e-17) mixed_Z=0.082275326044 mixed_error=1.089e-15 max_two_phase_coherence_error=4.313e-17
+matching n=3 all_no_hole_pairs=7140 d_hist=[(2, 1344), (3, 3706), (4, 2090)] default_contaminated=171 max_default_interior=4 repaired_contaminated=0
+slater_minor equal_impurity d=2 sign=+1 full/fixed_ranks=3/2 DFT_settings=5 fixed_K_parity_test=True max_error=3.331e-16
+slater_minor trimer d=3 sign=-1 full/fixed_ranks=3/2 DFT_settings=7 fixed_K_parity_test=True max_error=5.594e-16
+slater_minor tetramer_naive d=4 sign=+1 full/fixed_ranks=3/3 DFT_settings=9 fixed_K_parity_test=False max_error=1.119e-16
+slater_minor tetramer_rematched d=4 sign=-1 full/fixed_ranks=3/3 DFT_settings=9 fixed_K_parity_test=True max_error=2.273e-16
+bad_matching exact_ab=0 |naive_parity|=1.000000000000 |repaired_parity|=0.000e+00
+cross_K exact_ab=0 |coherent_parity|=1.000000000000 |K_diagonal_parity|=0.000e+00
+PASS | independent local finite-volume and identifiability tests
+--- exit=0 | stdout_sha256_lf=d27cbd99a69d0bceace1880c522111550a6a97552fc65b5085f9f9c503e4b906 ---
+
+--- r3_verify.py | sha256=2627cfc0c4dea6496de2cbd3dd89cdfad944a798d1747a9f3cdbe434bcda56c3 ---
+CPython 3.11.15 | stdlib exact integer/rational certificate | single compute thread
+count n=0 sea/config pairs=3432 counts by holes=[(0, 128), (1, 1344), (2, 1680), (3, 280)]
+count n=1 sea/config pairs=3003 counts by holes=[(0, 448), (1, 1680), (2, 840), (3, 35)]
+count n=2 sea/config pairs=2002 counts by holes=[(0, 672), (1, 1120), (2, 210)]
+count n=3 sea/config pairs=1001 counts by holes=[(0, 560), (1, 420), (2, 21)]
+vacuum n=2 dim=55 norm2=132 first=-76 second=29476 Gram=3885056 variance=242816/1089 extremal Hf/f=-20,31
+medium n=2 dim=165 support=44 D_phi=10/11 cyclic_degree=32 R(u+iv)=-i(u+iv) p(H)u=0
+  E=[-10.95460047744,-10.95460047743] Z_plus=[0.31444829283,0.31444829284] Z_conjugate=0 W_both=[0.76931594002,0.76931594003]
+  all 32 source lines isolated; largest area strictly separated; runner_up=[0.25324144129,0.25324144130] rank_p(H)_mod1009>=101 full multiplicity=2
+vacuum n=3 dim=165 norm2=264 first=1792 second=71552 Gram=15678464 variance=244976/1089 extremal Hf/f=-9,42
+medium n=3 dim=330 support=64 D_phi=10/11 cyclic_degree=32 R(u+iv)=-i(u+iv) p(H)u=0
+  E=[3.20573558800,3.20573558801] Z_plus=[0.40584231731,0.40584231732] Z_conjugate=0 W_both=[0.81101022647,0.81101022648]
+  all 32 source lines isolated; largest area strictly separated; runner_up=[0.38575755137,0.38575755138] rank_p(H)_mod1009>=266 full multiplicity=2
+symbolic r=0 identical endpoints, diagonal occupation only
+symbolic r=1 proper labelled subsets certified=2
+symbolic r=2 proper labelled subsets certified=8
+symbolic r=3 proper labelled subsets certified=20
+forbidden-edge patterns on 3 x 3 verified=34 (all partial injections)
+grid=line r=1 oriented matchings=72 coincident_impurity=0 repeated_kicks=0 unsafe_before=0 unsafe_after=0
+grid=line r=2 oriented matchings=1512 coincident_impurity=136 repeated_kicks=264 unsafe_before=0 unsafe_after=0
+grid=line r=3 oriented matchings=10080 coincident_impurity=456 repeated_kicks=3238 unsafe_before=2402 unsafe_after=0
+grid=3D r=1 oriented matchings=72 coincident_impurity=0 repeated_kicks=0 unsafe_before=0 unsafe_after=0
+grid=3D r=2 oriented matchings=1512 coincident_impurity=48 repeated_kicks=60 unsafe_before=0 unsafe_after=0
+grid=3D r=3 oriented matchings=10080 coincident_impurity=108 repeated_kicks=972 unsafe_before=924 unsafe_after=0
+minors species_overlap d=2 s=-1 full/fixed_K/block_diagonal oriented parity terms=4/2/2
+minors same_p_r2 d=2 s=-1 full/fixed_K/block_diagonal oriented parity terms=4/2/2
+minors repeated_bath d=3 s=+1 full/fixed_K/block_diagonal oriented parity terms=8/2/2
+minors same_p_r3_repeated d=3 s=+1 full/fixed_K/block_diagonal oriented parity terms=8/2/2
+minors all_bath_kicks_equal d=4 s=+1 full/fixed_K/block_diagonal oriented parity terms=16/2/2
+minors unsafe d=4 s=+1 full/fixed_K/block_diagonal oriented parity terms=16/6/6
+minors safe d=4 s=-1 full/fixed_K/block_diagonal oriented parity terms=16/2/2
+selected n=2 fixed_K mixed state diagonal=313/1320 one-setting pair terms=1/165,7/110,-1/30 reconstructed=direct=361/1320
+selected n=3 fixed_K mixed state diagonal=313/1320 one-setting pair terms=1/165,7/110,-1/30 reconstructed=direct=361/1320
+unsafe tetramer fixed_K interior masks=5,10 rho_ab=0 Q_naive=-1 Q_repaired=0
+mixed momentum control interior K=+2,-2 rho_ab=0 Q_coherent=1 Q_K_dephased=0 Q_dephased_mod4=1
+PASS | PC-432 Round 3 local exact certificate
+--- exit=0 | stdout_sha256_lf=40434c43cadee3eceb7037f6406db010d6faa846808686599311d8b282ba076a ---
+
+PASS | three local checkers | catalog verification: expert

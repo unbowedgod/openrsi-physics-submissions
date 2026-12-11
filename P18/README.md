@@ -1,5 +1,7 @@
 # Problem 18 · p_c^site(Z^2) ≥ 0.5612 by an exact invariant-cone certificate
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/519
+
 **Result.** For independent nearest-neighbour site percolation on the square lattice,
 **p_c ≥ 1403/2500 = 0.5612.** The proof is computer-assisted. A finite certificate (`submission/certificate.json`) is
 verified in exact rational arithmetic by a standard-library checker (`submission/check_exact.py`). The written
