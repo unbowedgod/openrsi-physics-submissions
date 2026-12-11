@@ -1,5 +1,7 @@
 # PC-90003: partial independent audit of Marshall's heptagon packing proof (Zenodo v1.0.1)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/537
+
 **Result.** I found no gap in L. Marshall's computer-assisted proof that regular heptagon packings have density at
 most delta_DL = 2(-111 + 492u - 356u^2)/97 = 0.892690686... (u = cos(pi/7); Zenodo 10.5281/zenodo.24451168, v1.0.1).
 This is a **partial** re-verification, not a full one.
