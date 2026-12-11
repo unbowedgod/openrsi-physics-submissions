@@ -1,0 +1,41 @@
+# Round-3 clean replay of the standalone verifier (fresh copy of submission/, python -I, stdlib only)
+# 2026-12-10 13:05 EST  Python 3.14.10
+
+$ python3 -I verify_cert.py certificates/K44_disjoint.cert.json 5
+forest classes A,B,C,D = 6688 3756 3756 1945 | Delta terms 221612 | negative coefficients in Delta 33667
+certificate blocks 710 | residual: negative 0 positive 15419 zero 207813
+  random point 0: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 1: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 2: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 3: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 4: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+VERIFIED
+
+$ python3 -I verify_cert.py certificates/K44_incident_left.cert.json 5
+forest classes A,B,C,D = 6458 3986 3986 1715 | Delta terms 495757 | negative coefficients in Delta 0
+certificate blocks 0 | residual: negative 0 positive 495757 zero 0
+  random point 0: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 1: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 2: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 3: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 4: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+VERIFIED
+
+$ python3 -I verify_cert.py certificates/K44_incident_right.cert.json 5
+forest classes A,B,C,D = 6458 3986 3986 1715 | Delta terms 495757 | negative coefficients in Delta 0
+certificate blocks 0 | residual: negative 0 positive 495757 zero 0
+  random point 0: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 1: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 2: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 3: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+  random point 4: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+VERIFIED
+
+# Same disjoint certificate with the system Python 3.9 (different interpreter)
+$ python3 -I verify_cert.py certificates/K44_disjoint.cert.json 1
+forest classes A,B,C,D = 6688 3756 3756 1945 | Delta terms 221612 | negative coefficients in Delta 33667
+certificate blocks 710 | residual: negative 0 positive 15419 zero 207813
+  random point 0: cov numerator < 0: True; equals -y_e y_f Delta(x): True
+VERIFIED
+
+# Official checking program: not run. task/check.py of the gated Hugging Face package returns HTTP 401 without an access token (re-checked 2026-12-10). This is a partial result (a proof of negative correlation on one graph), not a counterexample, so the official checker could only return L0/score 0 for it.

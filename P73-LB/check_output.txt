@@ -1,0 +1,33 @@
+== R3 clean replay: fresh directory containing only verify_xi.py and the unpacked certificate ==
+$ python3 -I v/verify_xi.py c/certificate.json
+sha256 bd00b09ebdd69d9daf9dd8fe6febff0d4a8bd546e35e039bd491a11a7dfee366
+cells 12 knots ['0', '1/40', '1/10', '3/10', '3/5', '6/5', '9/5', '12/5', '3', '33/10', '7/2', '143/40', '18/5']
+V terms per cell [989, 989, 989, 989, 989, 989, 989, 989, 989, 989, 989, 989] gram blocks 1548
+min certified PD margin ~ 2.328e-07
+drift, terminal and continuity identities: exact OK
+certified value min(U, -n - V_1(0,x0)) = 18/5 ~ 3.600000000000
+VERDICT: certified lower bound 18/5 ~ 3.600000000000
+(time: about 36 s wall, 1 core)
+
+== Negative controls: python3 -I verify/negative_xi.py certificate.json ==
+bound numerator +1                                           -> rejected (good): AssertionError: ('claimed bound exceeds certified value', 3.6, 3.6)
+n numerator -1 (raises -n - V(x0))                           -> rejected (good): AssertionError: ('terminal identity fails', 1, [()])
+Gram entry (cell 4, block 6, [0,0]) +1/den                   -> rejected (good): AssertionError: ('drift identity fails', 4, 6, [(2, 3), (2, 2, 3, 3, 10, 10, 11, 11), (2, 
+delete one localized Gram block (cell 3)                     -> rejected (good): AssertionError: ('drift identity fails', 3, 14, [(2, 3, 9, 10, 13, 16), (2, 3, 9, 10, 10, 
+V_1 first coefficient +1/den (breaks reality)                -> rejected (good): AssertionError: ('not real', (0, 0, 0, 0, 0, 0, 9, 9))
+move one knot by 0.1%                                        -> rejected (good): AssertionError: ('drift identity fails', 4, 771, [(0, 0, 0, 0, 2, 3, 5, 5), (0, 0, 0, 0, 5
+
+== Float trajectory test: python3 verify/trajcheck.py certificate.json ==
+max increase of V(h,x)-h over one step: -8.423367825471928e-08  (must be <= ~1e-9)   max |Im V|: 2.7115211605662648e-14
+V_1(0,x0) = -1.8521560045762726  -n = 1.7478439954237275   (sum 3.6000000000)
+
+== Two-atom sanity (numeric, same method): run2.py 2 4 2.94 g12 7 9 90 7, EPS 1e-6 ==
+ 0    0.03   0.0000000000  0.0000000000   mu 1.6e-03 err 1.0e+00 st 0.00,0.00,0.00 [1.5e-01 1.0e+00 6.6e-01]
+49   17.57   2.9109289457  2.9107556641   mu 1.8e-08 err 2.0e-05 st 0.65,0.56,0.08 [1.7e-11 1.1e-10 2.0e-05]
+51   18.26   2.9109215368  2.9108772212   mu 1.5e-09 err 2.3e-05 st 0.76,0.75,0.02 [1.4e-12 4.5e-11 2.3e-05]
+60   21.31   2.9109207533  2.9108884133   mu 1.3e-12 err 2.2e-04 st 0.29,0.27,0.85 [3.3e-16 1.9e-12 2.2e-04]
+stopped on Matrix is not positive definite; best iterate 49: err 2.0e-05 dual 2.9107556641
+proven two-atom floor (Zhao et al. v2): 2.931287735220  -> relaxation stays below it
+
+== Official checker ==
+not run: the gated HF task package (check.py, task.md) returns HTTP 401 without an access token.

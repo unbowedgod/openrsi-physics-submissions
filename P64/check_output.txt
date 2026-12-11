@@ -1,0 +1,120 @@
+== moments sanity (expect 1/n, 1/n^2, 3/(n(n+2)))
+3 1/3 1/9 1/5
+4 1/4 1/16 1/8
+5 1/5 1/25 3/35
+== CGKS2 exact screens on K4
+n=3 |a|,|b|<=2 |g|<=2: checked 10584, negative 0, zero 9492, 0.9s
+n=4 |a|,|b|<=2 |g|<=2: checked 10584, negative 0, zero 9492, 0.9s
+n=3 |a|,|b|<=3 |g|<=3: checked 292824, negative 0, zero 258439, 40.7s
+n=5 |a|,|b|<=3 |g|<=3: checked 292824, negative 0, zero 258439, 39.7s
+n=3 |a|,|b|<=2 |v|<=3 k<=2: checked 58212, negative 0, 4.0s
+n=4 |a|,|b|<=2 |v|<=3 k<=2: checked 58212, negative 0, 3.9s
+== real-n scan
+n= 1/4 negatives 402 worst -421.9259259259259 ((1, 1, 0, 0, 0, 0), (1, 1, 0, 0, 0, 0), (0, 0, 0, 2, 0, 0))
+n= 1/2 negatives 402 worst -18.56 ((1, 1, 0, 0, 0, 0), (1, 1, 0, 0, 0, 0), (0, 0, 0, 2, 0, 0))
+n= 3/4 negatives 402 worst -1.8936843179267422 ((1, 1, 0, 0, 0, 0), (1, 1, 0, 0, 0, 0), (0, 0, 0, 2, 0, 0))
+n= 1 negatives 0 worst 0.0 None
+n= 5/4 negatives 0 worst 0.0 None
+n= 3/2 negatives 0 worst 0.0 None
+n= 7/4 negatives 0 worst 0.0 None
+n= 2 negatives 0 worst 0.0 None
+n= 9/4 negatives 0 worst 0.0 None
+n= 5/2 negatives 0 worst 0.0 None
+n= 11/4 negatives 0 worst 0.0 None
+n= 3 negatives 0 worst 0.0 None
+14.550797700881958
+== Lemma 1 (two-edge path kernel)
+3 (0.5, 3) first zeros t_k: ['-6.3732015', '-16.242806', '-32.692147'] |K(t_k)| max 5.79e-42
+3 (2, 2) first zeros t_k: ['-2.2337006', '-5.9348022', '-12.103305'] |K(t_k)| max 5.13e-42
+3 (5, 1) first zeros t_k: ['-3.5869604', '-6.5478418', '-11.482644'] |K(t_k)| max 6.12e-42
+3 (7, 6) first zeros t_k: ['-1.1294001', '-1.4818859', '-2.0693624'] |K(t_k)| max 7.13e-41
+4 (0.5, 3) first zeros t_k: ['-7.9773235', '-19.489485', '-37.583151'] |K(t_k)| max 1.9e-42
+4 (2, 2) first zeros t_k: ['-2.8352463', '-7.152307', '-13.937432'] |K(t_k)| max 1.9e-42
+4 (5, 1) first zeros t_k: ['-4.0681971', '-7.5218456', '-12.949945'] |K(t_k)| max 1.9e-42
+4 (7, 6) first zeros t_k: ['-1.1866901', '-1.5978388', '-2.2440411'] |K(t_k)| max 2.14e-41
+5 (0.5, 3) first zeros t_k: ['-9.8135762', '-22.976505', '-42.716623'] |K(t_k)| max 8.0e-42
+5 (2, 2) first zeros t_k: ['-3.5238411', '-8.4599395', '-15.862484'] |K(t_k)| max 8.0e-42
+5 (5, 1) first zeros t_k: ['-4.6190729', '-8.5679516', '-14.489987'] |K(t_k)| max 8.0e-42
+5 (7, 6) first zeros t_k: ['-1.2522706', '-1.7223752', '-2.4273794'] |K(t_k)| max 8.0e-42
+6 (0.5, 3) first zeros t_k: ['-11.874872', '-26.7', '-48.090236'] |K(t_k)| max 2.23e-42
+6 (2, 2) first zeros t_k: ['-4.2968271', '-9.8562499', '-17.877589'] |K(t_k)| max 2.23e-42
+6 (5, 1) first zeros t_k: ['-5.2374616', '-9.6849999', '-16.102071'] |K(t_k)| max 2.23e-42
+6 (7, 6) first zeros t_k: ['-1.3258883', '-1.8553571', '-2.6192942'] |K(t_k)| max 2.23e-42
+7 (0.5, 3) first zeros t_k: ['-14.155821', '-30.65641', '-53.701625'] |K(t_k)| max 3.44e-42
+7 (2, 2) first zeros t_k: ['-5.1521827', '-11.339904', '-19.981859'] |K(t_k)| max 3.44e-42
+7 (5, 1) first zeros t_k: ['-5.9217462', '-10.871923', '-17.785487'] |K(t_k)| max 3.44e-42
+7 (7, 6) first zeros t_k: ['-1.4073507', '-1.9966575', '-2.8197009'] |K(t_k)| max 3.44e-42
+9 (0.5, 3) first zeros t_k: ['-19.360398', '-39.255453', '-65.628613'] |K(t_k)| max 9.24e-43
+9 (2, 2) first zeros t_k: ['-7.1038992', '-14.564545', '-24.45448'] |K(t_k)| max 3.97e-43
+9 (5, 1) first zeros t_k: ['-7.4831194', '-13.451636', '-21.363584'] |K(t_k)| max 9.24e-43
+9 (7, 6) first zeros t_k: ['-1.5932285', '-2.3037662', '-3.2456647'] |K(t_k)| max 4.73e-42
+11 (0.5, 3) first zeros t_k: ['-25.401437', '-48.751617', '-78.480505'] |K(t_k)| max 1.97e-42
+11 (2, 2) first zeros t_k: ['-9.369289', '-18.125606', '-29.273939'] |K(t_k)| max 1.97e-42
+11 (5, 1) first zeros t_k: ['-9.2954312', '-16.300485', '-25.219151'] |K(t_k)| max 1.97e-42
+11 (7, 6) first zeros t_k: ['-1.8089799', '-2.6429149', '-3.7046609'] |K(t_k)| max 1.97e-42
+max relative |closed form - Gegenbauer series| = 2.61e-37
+== TN consistency of bundle kernels
+3 edge J=3 min scaled minor of order 1,2,3: ['1.0', '0.002859', '1.909e-5']
+3 2-path (1,6) min scaled minor of order 1,2,3: ['1.0', '5.618e-7', '1.558e-10']
+3 2-path (4,4)+2-path (2,7) min scaled minor of order 1,2,3: ['1.0', '0.002899', '3.511e-5']
+3 edge 2 + 2-path (3,5) + 2-path (6,6) min scaled minor of order 1,2,3: ['1.0', '0.01911', '0.0001319']
+5 edge J=3 min scaled minor of order 1,2,3: ['1.0', '0.00257', '1.615e-5']
+5 2-path (1,6) min scaled minor of order 1,2,3: ['1.0', '1.936e-7', '3.0e-11']
+5 2-path (4,4)+2-path (2,7) min scaled minor of order 1,2,3: ['1.0', '0.001571', '1.432e-5']
+5 edge 2 + 2-path (3,5) + 2-path (6,6) min scaled minor of order 1,2,3: ['1.0', '0.01971', '0.0002284']
+7 edge J=3 min scaled minor of order 1,2,3: ['1.0', '0.001752', '9.403e-6']
+7 2-path (1,6) min scaled minor of order 1,2,3: ['1.0', '6.058e-8', '4.94e-12']
+7 2-path (4,4)+2-path (2,7) min scaled minor of order 1,2,3: ['1.0', '0.0006284', '3.7e-6']
+7 edge 2 + 2-path (3,5) + 2-path (6,6) min scaled minor of order 1,2,3: ['1.0', '0.01198', '0.0001305']
+== Theorem 2 instances: two evaluations
+N=5 K_{2,3}: e,f share terminal u: Cov direct = 0.0058182261808425730307  label formula = 0.0058182261808425730307  |diff| = 3.34e-52
+N=5 K_{2,3}: e at u, f at v: Cov direct = 0.02452284679402044529  label formula = 0.02452284679402044529  |diff| = 6.68e-52
+N=7 K_{2,3}+uv: Cov direct = 0.00016745942549508230331  label formula = 0.00016745942549508230331  |diff| = 6.68e-52
+N=5 K_{2,4} strong coupling: Cov direct = 0.0010414680012449667558  label formula = 0.0010414680012449667558  |diff| = 2.41e-50
+N=9 K_{2,3} weak coupling: Cov direct = 0.0001091859386678310288  label formula = 0.0001091859386678310288  |diff| = 4.57e-54
+N=7 theta(1,2,2,2): Cov direct = 0.005222216712107139484  label formula = 0.005222216712107139484  |diff| = 5.68e-51
+== exact rational Taylor cross-check (orders 8,10,12)
+order 8: Cov ~ 1.091859430245282e-04
+order 10: Cov ~ 1.091859386885598e-04
+order 12: Cov ~ 1.091859386679108e-04
+== Proposition 4 (interval certificate)
+R(3)  in [0.671636489980355837759817909494669520484317703, 0.671636489980355837759817909494669520484421018]
+R'(3) in [0.101146765339963480511708373015826702932376773, 0.101146765339963480511708373015826702932381078]
+g'(-1) = 6R'(3) - R(3) in [-0.064755897940574954689567671399709302890163249, -0.0647558979405749546895676713997093028900254958]
+t = -1.0  g closed = 0.671636489980356  g quad = 0.671636489980356
+t = -0.99  g closed = 0.671037919693678  g quad = 0.671037919693678
+t = -0.9  g closed = 0.669301417844892  g quad = 0.669301417844892
+t = 0.0  g closed = 0.761096523934173  g quad = 0.761096523934173
+t = 1.0  g closed = 0.888888919348849  g quad = 0.888888919348849
+== evidence beyond the theorem (numerical only)
+3 [1, 1, 1] 6 smallest roots: max|Im| 0.0 max Re -14.2817 ['-14.2817', '-78.6317', '-235.01']
+3 [3, 3, 3] 6 smallest roots: max|Im| 0.0 max Re -1.7638 ['-1.7638', '-4.97181', '-11.7511']
+3 [9, 2, 9] 6 smallest roots: max|Im| 0.0 max Re -1.92138 ['-1.92138', '-3.19591', '-5.16477']
+3 [5, 5, 5, 5] 6 smallest roots: max|Im| 0.0 max Re -1.33525 ['-1.33525', '-2.92686', '-6.54505']
+3 [0.5, 9, 0.5] 6 smallest roots: max|Im| 0.0 max Re -21.4715 ['-21.4715', '-85.2837', '-199.35']
+3 [2, 2] 6 smallest roots: max|Im| 0.0 max Re -2.2337 ['-2.2337', '-5.9348', '-12.1033']
+5 [1, 1, 1] 6 smallest roots: max|Im| 0.0 max Re -41.1836 ['-41.1836', '-158.981', '-397.017']
+5 [3, 3, 3] 6 smallest roots: max|Im| 0.0 max Re -3.06251 ['-3.06251', '-8.34622', '-18.1734']
+5 [9, 2, 9] 6 smallest roots: max|Im| 0.0 max Re -2.38618 ['-2.38618', '-4.08088', '-6.60517']
+5 [5, 5, 5, 5] 6 smallest roots: max|Im| 0.0 max Re -2.00203 ['-2.00203', '-4.82028', '-10.5543']
+5 [0.5, 9, 0.5] 6 smallest roots: max|Im| 0.0 max Re -45.917 ['-45.917', '-138.755', '-290.29']
+5 [2, 2] 6 smallest roots: max|Im| 0.0 max Re -3.52384 ['-3.52384', '-8.45994', '-15.8625']
+8 [1, 1, 1] 6 smallest roots: max|Im| 0.0 max Re -120.558 ['-120.558', '-348.325', '-738.349']
+8 [3, 3, 3] 6 smallest roots: max|Im| 0.0 max Re -6.48043 ['-6.48043', '-15.9329', '-31.4221']
+8 [9, 2, 9] 6 smallest roots: max|Im| 0.0 max Re -3.35413 ['-3.35413', '-5.83751', '-9.36168']
+8 [5, 5, 5, 5] 6 smallest roots: max|Im| 0.0 max Re -3.96487 ['-3.96487', '-9.6784', '-20.081']
+8 [0.5, 9, 0.5] 6 smallest roots: max|Im| 0.0 max Re -101.713 ['-101.713', '-248.431', '-468.447']
+8 [2, 2] 6 smallest roots: max|Im| 0.0 max Re -6.08831 ['-6.08831', '-12.9097', '-22.1744']
+3 1 worst rel 2x2 minor 0.0077519 [9.0] (0, 1, 0, 1)
+3 2 worst rel 2x2 minor 0.11057 [5.0, 5.0] (0, 1, 7, 8)
+3 3 worst rel 2x2 minor 0.16228 [9.0, 0.3, 5.0] (0, 1, 7, 8)
+3 4 worst rel 2x2 minor 0.21411 [9.0, 1.0, 5.0, 5.0] (0, 1, 7, 8)
+5 1 worst rel 2x2 minor 0.051363 [5.0] (0, 1, 7, 8)
+5 2 worst rel 2x2 minor 0.097885 [5.0, 9.0] (0, 1, 7, 8)
+5 3 worst rel 2x2 minor 0.14887 [5.0, 9.0, 5.0] (0, 1, 7, 8)
+5 4 worst rel 2x2 minor 0.2013 [9.0, 5.0, 2.5, 5.0] (0, 1, 7, 8)
+8 1 worst rel 2x2 minor 0.053598 [5.0] (0, 1, 7, 8)
+8 2 worst rel 2x2 minor 0.087646 [9.0, 9.0] (0, 1, 7, 8)
+8 3 worst rel 2x2 minor 0.13851 [9.0, 2.5, 9.0] (0, 1, 7, 8)
+8 4 worst rel 2x2 minor 0.17556 [9.0, 1.0, 9.0, 9.0] (0, 1, 7, 8)
+PASS: all assertions held.

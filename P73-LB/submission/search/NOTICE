@@ -1,0 +1,15 @@
+This directory contains code adapted from
+
+  D. Titov, physics-commons-research, https://github.com/DTitovAI/physics-commons-research
+  commit 5bd8ae1, directory problem-73-rydberg (files rebuild.py and kernel.cpp)
+  Licensed under the Apache License, Version 2.0 (copy in LICENSE-APACHE-2.0.txt).
+
+Changes made here:
+- kernel1.cpp: single-threaded variant of the Schur-complement kernel that accumulates directly into H.
+- blocklean.py: the NT-scaled primal-dual interior-point method of rebuild.py, restructured to be
+  block-diagonal per measure, with an exact saddle solve for Gram-free columns, iterative refinement
+  of the linear solves and best-iterate selection.
+- split2.py: the monomial algebra (conjugation, canonical form, sphere reduction, Lie derivative)
+  follows rebuild.py; the cumulative-exposure cell construction (xi-polynomial storages, localizing
+  xi(1-xi) blocks, continuity by substitution, univariate terminal SOS, ceiling U) is new.
+- run2.py, recover2.py and the files in ../verify are new.

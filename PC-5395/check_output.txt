@@ -1,0 +1,120 @@
+# PC-5395 check output (2026-12-10 13:22 EST)
+
+## Official checker
+Not run: Hugging Face package tasks/PC-005395 is gated (HTTP 401 without token).
+The scoped milestone asks for realizations; this package proves them impossible.
+
+## python3 -I replay.py certificates.json
+[targets] ray 333: NOT ENTROPIC (certified)
+    step 0 premise I(5;2|34)=0 on the ray
+    step 0 premise I(5;34|2)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[targets] ray 419: NOT ENTROPIC (certified)
+    step 0 premise I(2;1|45)=0 on the ray
+    step 0 premise I(2;45|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[targets] ray 612: NOT ENTROPIC (certified)
+    step 0 premise I(3;1|25)=0 on the ray
+    step 0 premise I(3;25|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[targets] ray 874: NOT ENTROPIC (certified)
+    step 0 premise I(2;1|45)=0 on the ray
+    step 0 premise I(2;45|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[targets] ray 1313: NOT ENTROPIC (certified)
+    step 0 premise I(1;2|35)=0 on the ray
+    step 0 premise I(1;3|25)=0 on the ray
+    step 1 premise I(4;2|5W)=0 forced (exact certificate, 6+8 terms)
+    step 1 premise I(4;5W|2)=0 forced (exact certificate, 3+5 terms)
+    infeasibility certificate verified (17 inequality terms, 13 equality multipliers, ground 7)
+[other_undecided] ray 277: NOT ENTROPIC (certified)
+    step 0 premise I(2;1|45)=0 on the ray
+    step 0 premise I(2;45|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 373: NOT ENTROPIC (certified)
+    step 0 premise I(2;3|14)=0 on the ray
+    step 0 premise I(2;4|13)=0 on the ray
+    infeasibility certificate verified (10 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 421: NOT ENTROPIC (certified)
+    step 0 premise I(3;1|24)=0 on the ray
+    step 0 premise I(3;4|12)=0 on the ray
+    infeasibility certificate verified (10 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 590: NOT ENTROPIC (certified)
+    step 0 premise I(2;1|35)=0 on the ray
+    step 0 premise I(2;3|15)=0 on the ray
+    infeasibility certificate verified (10 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 879: NOT ENTROPIC (certified)
+    step 0 premise I(3;1|2)=0 on the ray
+    step 0 premise I(3;2|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 910: NOT ENTROPIC (certified)
+    step 0 premise I(5;1|3)=0 on the ray
+    step 0 premise I(5;3|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 918: NOT ENTROPIC (certified)
+    step 0 premise I(2;1|45)=0 on the ray
+    step 0 premise I(2;45|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 940: NOT ENTROPIC (certified)
+    step 0 premise I(5;1|24)=0 on the ray
+    step 0 premise I(5;2|14)=0 on the ray
+    infeasibility certificate verified (10 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 1138: NOT ENTROPIC (certified)
+    step 0 premise I(4;1|2)=0 on the ray
+    step 0 premise I(4;2|1)=0 on the ray
+    infeasibility certificate verified (11 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 1185: NOT ENTROPIC (certified)
+    step 0 premise I(5;1|24)=0 on the ray
+    step 0 premise I(5;2|14)=0 on the ray
+    infeasibility certificate verified (10 inequality terms, 11 equality multipliers, ground 6)
+[other_undecided] ray 1198: NOT ENTROPIC (certified)
+    step 0 premise I(2;1|34)=0 on the ray
+    step 0 premise I(2;3|14)=0 on the ray
+    infeasibility certificate verified (10 inequality terms, 11 equality multipliers, ground 6)
+{"all_targets_certified_non_entropic": true, "targets": {"333": true, "419": true, "612": true, "874": true, "1313": true}, "other_undecided_certified": 11, "other_undecided_total": 11}
+
+## python3 -I cdm_identity.py
+LHS (after lemma relations) - RHS = 0
+IDENTITY_OK
+
+## python3 -I check_numbering.py doc-vectors-all.nb   (fresh download from cinet.link; sha256 below)
+59f0b5090af04f70db84ae22e82d3a8e8642c485b5453d432ce4e6312e4978db
+catalogue entries parsed: 1319
+targets 333 matches catalogue
+targets 419 matches catalogue
+targets 612 matches catalogue
+targets 874 matches catalogue
+targets 1313 matches catalogue
+other_undecided 277 matches catalogue
+other_undecided 373 matches catalogue
+other_undecided 421 matches catalogue
+other_undecided 590 matches catalogue
+other_undecided 879 matches catalogue
+other_undecided 910 matches catalogue
+other_undecided 918 matches catalogue
+other_undecided 940 matches catalogue
+other_undecided 1138 matches catalogue
+other_undecided 1185 matches catalogue
+other_undecided 1198 matches catalogue
+{"numbering_ok": true, "catalogue_size": 1319}
+
+## Control: one-step double-Markov LP on all 138 linear types
+8638 nontrivial instances, 0 infeasible (see log.md)
+
+## Control: two-step search on 12 random linear types (search/code/control_dm2_linear.py)
+linear type 386 2-step instances 5286 bad so far 0 80s
+linear type 899 2-step instances 6330 bad so far 0 78s
+linear type 356 2-step instances 5993 bad so far 0 77s
+linear type 909 2-step instances 14496 bad so far 0 180s
+linear type 1299 2-step instances 16452 bad so far 0 209s
+linear type 1301 2-step instances 11160 bad so far 0 160s
+linear type 1177 2-step instances 7483 bad so far 0 97s
+linear type 391 2-step instances 7140 bad so far 0 116s
+linear type 1140 2-step instances 23868 bad so far 0 382s
+linear type 1206 2-step instances 23940 bad so far 0 346s
+linear type 1215 2-step instances 9996 bad so far 0 149s
+linear type 1264 2-step instances 2967 bad so far 0 59s
+TOTAL 2-step instances on linear types: 135111 infeasible: 0 []
+
+## Lemma 8 random test (search/code/lemma8_test.py)
+300 random double-Markov distributions: H(W|BD)=0 True  H(W|CD)=0 True  I(A;BCD|W)=0 True

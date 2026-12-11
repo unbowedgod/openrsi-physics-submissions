@@ -1,0 +1,58 @@
+### environment
+python 3.9.6 python-flint 0.6.0 numpy 2.0.2
+
+### verify_runs.py
+files: ['runs/main_a.jsonl', 'runs/main_b.jsonl']
+  slabs: 47  sigma range: [2.6, 7.25]  contiguous: True  covers [2.6,7.25]: True  all ok: True
+  total boxes evaluated: 14275   min certified lower bound: 1.790e-05   local radii: [0.005]
+  min local mu: 3.110   max local M: 2023.0
+files: ['runs/replay_a.jsonl', 'runs/replay_b.jsonl']
+  slabs: 38  sigma range: [2.6, 7.25]  contiguous: True  covers [2.6,7.25]: True  all ok: True
+  total boxes evaluated: 17512   min certified lower bound: 8.326e-06   local radii: [0.004]
+  min local mu: 4.803   max local M: 1883.4
+VERDICT: Phi > 0 on (D minus rho) x [2.6, 7.25] certified by main run: True  and by replay: True
+
+### largey.py 2.0 2.6 7.25  (ok, #slabs, worst lower bound)
+(True, 465, (2.220846294250829, 2.6, 2.61))
+
+### counterex.py
+s=14.9 z=0.3531+0.935586i  F_s(z)-F_s(A2) = [-0.000556621 +/- 3.27e-10]  negative: True
+s=15 z=0.3383+0.941038i  F_s(z)-F_s(A2) = [-0.005631798 +/- 4.36e-10]  negative: True
+s=16 z=0.2600+0.965609i  F_s(z)-F_s(A2) = [-0.082349164 +/- 8.87e-11]  negative: True
+s=18 z=0.1800+0.983667i  F_s(z)-F_s(A2) = [-0.30614045 +/- 3.10e-9]  negative: True
+s=20 z=0.1200+0.992774i  F_s(z)-F_s(A2) = [-0.56703667 +/- 4.57e-9]  negative: True
+s=24 z=0.0600+0.998198i  F_s(z)-F_s(A2) = [-1.098948 +/- 6.19e-7]  negative: True
+s=30 z=0.0200+0.999800i  F_s(z)-F_s(A2) = [-1.8113 +/- 1.39e-5]  negative: True
+s=16 square  F_s(Z2)-F_s(A2) = [-0.016713302 +/- 2.63e-10] negative: True
+s=20 square  F_s(Z2)-F_s(A2) = [-0.55882982 +/- 5.07e-9] negative: True
+s=30 square  F_s(Z2)-F_s(A2) = [-1.81126 +/- 8.62e-6] negative: True
+Hessian of F_s at rho (xx, xy, yy):
+s=14  hxx=[9.55781 +/- 1.49e-6] hxy=[+/- 3.96e-9] hyy=[9.55781 +/- 1.49e-6]
+s=15  hxx=[4.81028 +/- 4.36e-6] hxy=[+/- 3.60e-8] hyy=[4.81028 +/- 4.36e-6]
+s=15.8  hxx=[0.483584 +/- 1.52e-7] hxy=[+/- 2.73e-8] hyy=[0.483584 +/- 1.52e-7]
+s=16  hxx=[-0.665316 +/- 2.47e-7] hxy=[+/- 2.54e-8] hyy=[-0.665316 +/- 2.47e-7]
+s=18  hxx=[-13.4260 +/- 3.27e-5] hxy=[+/- 1.54e-7] hyy=[-13.4260 +/- 3.27e-5]
+s=20  hxx=[-27.9786 +/- 1.08e-5] hxy=[+/- 8.25e-7] hyy=[-27.9786 +/- 1.08e-5]
+s=30  hxx=[-105.47 +/- 5.10e-3] hxy=[+/- 8.05e-4] hyy=[-105.47 +/- 5.10e-3]
+
+### sanity_12_6.py
+min Q_{12,6} on grid (excluding rho) = (np.float64(2.946342143424357), (np.float64(0.23), np.float64(0.9732)))  > 2: True
+Q near rho (h=0.01): 3.0507827841305506
+Q near rho (h=0.001): 3.0599633672320516
+
+### r2_checks.py
+1. enumeration misses: 0
+2. max |Ewald - direct| = 5.464449104319868e-07 (direct truncated at N=120; expected ~1e-6 at s~5)
+3. Taylor enclosure misses: 0 / 48
+4. k=0 tail actual(partial,N=400) 1.750e-03  bound 7.471e-03  ok=True
+4. k=1 tail actual(partial,N=400) 8.196e-03  bound 4.794e-02  ok=True
+4. k=2 tail actual(partial,N=400) 3.899e-02  bound 2.897e-01  ok=True
+4. k=3 tail actual(partial,N=400) 1.889e-01  bound 1.702e+00  ok=True
+4. k=4 tail actual(partial,N=400) 9.366e-01  bound 9.919e+00  ok=True
+
+### local_recheck.py  (referee fix 2026-12-10: local argument re-run with the exact expansion point rho = 1/2 + i sqrt(3)/2)
+runs/main_a.jsonl: 23 slabs, all local checks ok: True; min mu 3.110, max M 1658.5, min (3mu/M - R) 6.25e-04
+runs/main_b.jsonl: 24 slabs, all local checks ok: True; min mu 6.949, max M 2023.0, min (3mu/M - R) 5.48e-03
+runs/replay_a.jsonl: 18 slabs, all local checks ok: True; min mu 4.803, max M 1175.8, min (3mu/M - R) 8.45e-03
+runs/replay_b.jsonl: 20 slabs, all local checks ok: True; min mu 6.810, max M 1883.4, min (3mu/M - R) 6.85e-03
+ALL LOCAL CHECKS (exact rho): True
