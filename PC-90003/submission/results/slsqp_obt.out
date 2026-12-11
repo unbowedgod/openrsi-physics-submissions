@@ -1,0 +1,17 @@
+obt 0 best so far 1.555074989897517 1 s
+obt 25 best so far 1.5501875540675079 101 s
+obt 50 best so far 1.5501875540675079 221 s
+obt 75 best so far 1.5501875540675079 339 s
+obt 100 best so far 1.5501875540675079 388 s
+obt 125 best so far 1.5501875540675079 569 s
+obt 150 best so far 1.5501875540675079 723 s
+obt 175 best so far 1.5501875540675079 845 s
+obt 200 best so far 1.5501875540675079 936 s
+obt 225 best so far 1.5501875540675079 1044 s
+obt 250 best so far 1.5501875540675079 1138 s
+obt 275 best so far 1.5501875540675079 1275 s
+obt 300 best so far 1.5501875540675079 1404 s
+obt 325 best so far 1.5501875540675079 1610 s
+obt 350 best so far 1.5501875540675079 1717 s
+obt 375 best so far 1.5501875540675079 1894 s
+{"mode": "obt", "seed": 90004, "starts": 400, "min_value": 1.5501875540675079, "min_dist_to_DL": 0.7334602078975803, "min_value_away_from_DL": 1.5501875540675079, "n_rigorous_ok": 400, "min_rigorous_margin_vs_tau": 0.017512109389286573, "min_rigorous_margin_vs_tau_away_from_DL": 0.017512109389286573} 2020 s

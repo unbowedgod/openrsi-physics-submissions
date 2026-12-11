@@ -1,0 +1,130 @@
+replay of runs\sweep_obt_a1\k28.log started 2026-12-11 06:15:07 local
+python 3.13.14 (main, Jun 23 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)] | platform Windows-11-10.0.26300-SP0
+numpy 2.5.4 <WORK>\venv313\Lib\site-packages\numpy\__init__.py
+sha256 <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\src\rig.py 1ad0261beb059ca81f69fddca96199bfd8148dd808836fff676c6a825baecc9f
+sha256 <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\src\bnb2.py 9f4fb62823165b03a002d874285c43d3313c305f41bc8b739c3c07ae73bba9b4
+sha256 <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\src\chart_excl.py 304d874316cdb78304cf9c078e34ca7f6c8f49a163df1f947273ae32084b284d
+sha256 <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\runs/f_w030.npy ced5a7aa9466085f72fb20ffe698897925a71f1d6666e5c24b77d383ff2da1df
+sha256 <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\runs\dl_ref.json 79d8402d24fa812c0b369fc733a882ac74e8ac5c49e21befc81cd8b06a7c2fc0
+sha256 <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\runs/D5_nodes.npy 87d669a7419b037b801f753c173da484833a49ab2e00726375a8448d6ff1c020
+sha256 <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\runs/D5_bins.json afa2c4ac0d7330f73feb17f0cb16cb6426a7b6889ceef306db626ace6fbd9b85
+env HEPT_CKPT = <WORK>\replay\ckpt_obt_k28.npy
+env HEPT_CKPT_EVERY = 600
+env HEPT_DUAL2 = 1
+env HEPT_MU = [-1.1684855e-12, -1.1684853e-12]
+env HEPT_OBT4 = <WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\runs/D5_nodes.npy,<WORK>\zenodo_x\LeeMarshall1113-heptagon-packing-f39d6ae\runs/D5_bins.json
+argv ["<WORK>\\zenodo_x\\LeeMarshall1113-heptagon-packing-f39d6ae\\runs/f_w030.npy", "3", "2", "1.5326754446782214", "100000", "{\"lo\": [2.548, 0, 0.8, 0.56, -1e-12, -1e-12], \"hi\": [4.0, 2.0, 3.5, 0.58, 0.8975979010266552, 0.8975979010266552]}"]
+  {'processed': 1147, 'infeasible': 121, 'first': 161, 'second': 0, 'dual': 0, 'split': 865, 'stuck': 0} open 584 rate 17/s [69s]
+  {'processed': 4951, 'infeasible': 297, 'first': 618, 'second': 0, 'dual': 0, 'split': 4036, 'stuck': 0} open 3,122 rate 31/s [158s]
+  {'processed': 10951, 'infeasible': 1185, 'first': 1939, 'second': 0, 'dual': 0, 'split': 7827, 'stuck': 0} open 4,704 rate 42/s [263s]
+  {'processed': 13951, 'infeasible': 1261, 'first': 2397, 'second': 0, 'dual': 0, 'split': 10293, 'stuck': 0} open 6,636 rate 41/s [342s]
+  {'processed': 16951, 'infeasible': 1362, 'first': 2922, 'second': 0, 'dual': 0, 'split': 12667, 'stuck': 0} open 8,384 rate 40/s [424s]
+  {'processed': 19951, 'infeasible': 1475, 'first': 3490, 'second': 0, 'dual': 0, 'split': 14986, 'stuck': 0} open 10,022 rate 40/s [494s]
+  {'processed': 25951, 'infeasible': 2376, 'first': 5097, 'second': 0, 'dual': 0, 'split': 18478, 'stuck': 0} open 11,006 rate 43/s [602s]
+  checkpoint 11,006 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 28951, 'infeasible': 2553, 'first': 5539, 'second': 0, 'dual': 30, 'split': 20829, 'stuck': 0} open 12,708 rate 43/s [674s]
+  {'processed': 31951, 'infeasible': 2895, 'first': 6064, 'second': 5, 'dual': 173, 'split': 22814, 'stuck': 0} open 13,678 rate 43/s [741s]
+  {'processed': 34951, 'infeasible': 3264, 'first': 6592, 'second': 33, 'dual': 417, 'split': 24645, 'stuck': 0} open 14,340 rate 43/s [819s]
+  {'processed': 37951, 'infeasible': 3756, 'first': 7377, 'second': 353, 'dual': 915, 'split': 25550, 'stuck': 0} open 13,150 rate 43/s [893s]
+  {'processed': 43951, 'infeasible': 5321, 'first': 7976, 'second': 909, 'dual': 1818, 'split': 27927, 'stuck': 0} open 11,904 rate 44/s [1009s]
+  {'processed': 49951, 'infeasible': 6515, 'first': 8654, 'second': 1445, 'dual': 2531, 'split': 30806, 'stuck': 0} open 11,662 rate 44/s [1124s]
+  {'processed': 52951, 'infeasible': 7934, 'first': 8857, 'second': 1701, 'dual': 2781, 'split': 31678, 'stuck': 0} open 10,406 rate 45/s [1189s]
+  {'processed': 55951, 'infeasible': 8314, 'first': 9324, 'second': 1915, 'dual': 3008, 'split': 33390, 'stuck': 0} open 10,830 rate 44/s [1264s]
+  checkpoint 10,830 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 61951, 'infeasible': 9707, 'first': 10255, 'second': 2275, 'dual': 3612, 'split': 36102, 'stuck': 0} open 10,254 rate 45/s [1388s]
+  {'processed': 64951, 'infeasible': 10699, 'first': 10634, 'second': 2504, 'dual': 3943, 'split': 37171, 'stuck': 0} open 9,392 rate 45/s [1456s]
+  {'processed': 67951, 'infeasible': 11375, 'first': 11062, 'second': 2729, 'dual': 4243, 'split': 38542, 'stuck': 0} open 9,134 rate 44/s [1529s]
+  {'processed': 73951, 'infeasible': 12759, 'first': 11647, 'second': 3033, 'dual': 4630, 'split': 41882, 'stuck': 0} open 9,814 rate 45/s [1633s]
+  {'processed': 79951, 'infeasible': 13908, 'first': 12488, 'second': 3431, 'dual': 5125, 'split': 44999, 'stuck': 0} open 10,048 rate 46/s [1729s]
+  {'processed': 85951, 'infeasible': 15236, 'first': 13730, 'second': 4113, 'dual': 5808, 'split': 47064, 'stuck': 0} open 8,178 rate 47/s [1826s]
+  {'processed': 88951, 'infeasible': 15950, 'first': 14057, 'second': 4255, 'dual': 6045, 'split': 48644, 'stuck': 0} open 8,338 rate 47/s [1895s]
+  checkpoint 8,338 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 91951, 'infeasible': 16694, 'first': 14571, 'second': 4419, 'dual': 6234, 'split': 50033, 'stuck': 0} open 8,116 rate 47/s [1959s]
+  {'processed': 94951, 'infeasible': 17440, 'first': 15009, 'second': 4536, 'dual': 6356, 'split': 51610, 'stuck': 0} open 8,270 rate 47/s [2023s]
+  {'processed': 97951, 'infeasible': 17768, 'first': 15509, 'second': 4664, 'dual': 6578, 'split': 53432, 'stuck': 0} open 8,914 rate 47/s [2098s]
+  {'processed': 100951, 'infeasible': 18301, 'first': 16236, 'second': 4877, 'dual': 6831, 'split': 54706, 'stuck': 0} open 8,462 rate 47/s [2160s]
+  {'processed': 106951, 'infeasible': 19624, 'first': 17520, 'second': 5369, 'dual': 7317, 'split': 57121, 'stuck': 0} open 7,292 rate 47/s [2279s]
+  {'processed': 109951, 'infeasible': 20012, 'first': 18233, 'second': 5525, 'dual': 7590, 'split': 58591, 'stuck': 0} open 7,232 rate 47/s [2350s]
+  {'processed': 115951, 'infeasible': 21185, 'first': 19017, 'second': 5762, 'dual': 7916, 'split': 62071, 'stuck': 0} open 8,192 rate 47/s [2473s]
+  checkpoint 8,942 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 121951, 'infeasible': 21666, 'first': 20035, 'second': 5902, 'dual': 8367, 'split': 65981, 'stuck': 0} open 10,012 rate 47/s [2579s]
+  {'processed': 127951, 'infeasible': 22929, 'first': 21116, 'second': 6678, 'dual': 9312, 'split': 67916, 'stuck': 0} open 7,882 rate 48/s [2661s]
+  {'processed': 133951, 'infeasible': 24150, 'first': 21657, 'second': 7391, 'dual': 10208, 'split': 70545, 'stuck': 0} open 7,140 rate 49/s [2758s]
+  {'processed': 139951, 'infeasible': 25724, 'first': 22314, 'second': 7953, 'dual': 10861, 'split': 73099, 'stuck': 0} open 6,248 rate 48/s [2886s]
+  {'processed': 142951, 'infeasible': 26254, 'first': 22840, 'second': 8122, 'dual': 11020, 'split': 74715, 'stuck': 0} open 6,480 rate 48/s [2960s]
+  {'processed': 145951, 'infeasible': 26956, 'first': 23427, 'second': 8316, 'dual': 11141, 'split': 76111, 'stuck': 0} open 6,272 rate 48/s [3026s]
+  {'processed': 148951, 'infeasible': 27468, 'first': 23916, 'second': 8442, 'dual': 11240, 'split': 77885, 'stuck': 0} open 6,820 rate 48/s [3099s]
+  {'processed': 151951, 'infeasible': 28101, 'first': 24356, 'second': 8501, 'dual': 11402, 'split': 79591, 'stuck': 0} open 7,232 rate 48/s [3166s]
+  checkpoint 7,232 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 154951, 'infeasible': 28409, 'first': 24772, 'second': 8571, 'dual': 11724, 'split': 81475, 'stuck': 0} open 8,000 rate 48/s [3247s]
+  {'processed': 157951, 'infeasible': 28906, 'first': 25415, 'second': 8778, 'dual': 12050, 'split': 82802, 'stuck': 0} open 7,654 rate 48/s [3323s]
+  {'processed': 160951, 'infeasible': 29699, 'first': 25803, 'second': 9037, 'dual': 12426, 'split': 83986, 'stuck': 0} open 7,022 rate 47/s [3402s]
+  {'processed': 163951, 'infeasible': 30665, 'first': 26103, 'second': 9360, 'dual': 12734, 'split': 85089, 'stuck': 0} open 6,228 rate 47/s [3468s]
+  {'processed': 166951, 'infeasible': 31151, 'first': 26328, 'second': 9580, 'dual': 13058, 'split': 86834, 'stuck': 0} open 6,718 rate 47/s [3554s]
+  {'processed': 169951, 'infeasible': 31591, 'first': 26521, 'second': 9878, 'dual': 13358, 'split': 88603, 'stuck': 0} open 7,256 rate 47/s [3630s]
+  {'processed': 172951, 'infeasible': 32213, 'first': 26629, 'second': 10198, 'dual': 13642, 'split': 90269, 'stuck': 0} open 7,588 rate 47/s [3701s]
+  {'processed': 178951, 'infeasible': 34661, 'first': 27158, 'second': 10743, 'dual': 14046, 'split': 92343, 'stuck': 0} open 5,736 rate 47/s [3782s]
+  checkpoint 5,736 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 184951, 'infeasible': 36020, 'first': 27767, 'second': 11054, 'dual': 14541, 'split': 95569, 'stuck': 0} open 6,188 rate 48/s [3889s]
+  {'processed': 190951, 'infeasible': 37687, 'first': 28699, 'second': 11358, 'dual': 14889, 'split': 98318, 'stuck': 0} open 5,686 rate 48/s [3988s]
+  {'processed': 196951, 'infeasible': 38710, 'first': 29580, 'second': 11536, 'dual': 15247, 'split': 101878, 'stuck': 0} open 6,806 rate 48/s [4077s]
+  {'processed': 202951, 'infeasible': 39423, 'first': 31021, 'second': 11947, 'dual': 15808, 'split': 104752, 'stuck': 0} open 6,554 rate 49/s [4170s]
+  {'processed': 208951, 'infeasible': 40662, 'first': 31892, 'second': 12659, 'dual': 16708, 'split': 107030, 'stuck': 0} open 5,110 rate 49/s [4244s]
+  {'processed': 214951, 'infeasible': 41649, 'first': 32784, 'second': 13080, 'dual': 17367, 'split': 110071, 'stuck': 0} open 5,192 rate 50/s [4331s]
+  {'processed': 220951, 'infeasible': 43090, 'first': 33705, 'second': 13337, 'dual': 17799, 'split': 113020, 'stuck': 0} open 5,090 rate 50/s [4406s]
+  checkpoint 5,090 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 223951, 'infeasible': 43395, 'first': 34121, 'second': 13376, 'dual': 17902, 'split': 115157, 'stuck': 0} open 6,364 rate 50/s [4475s]
+  {'processed': 226951, 'infeasible': 43997, 'first': 34578, 'second': 13401, 'dual': 18053, 'split': 116922, 'stuck': 0} open 6,894 rate 50/s [4539s]
+  {'processed': 229951, 'infeasible': 44352, 'first': 35014, 'second': 13468, 'dual': 18356, 'split': 118761, 'stuck': 0} open 7,572 rate 50/s [4606s]
+  {'processed': 235951, 'infeasible': 45694, 'first': 36169, 'second': 14077, 'dual': 19413, 'split': 120598, 'stuck': 0} open 5,246 rate 50/s [4719s]
+  {'processed': 241951, 'infeasible': 47204, 'first': 37119, 'second': 14412, 'dual': 20078, 'split': 123138, 'stuck': 0} open 4,326 rate 50/s [4827s]
+  {'processed': 247951, 'infeasible': 48207, 'first': 38350, 'second': 14745, 'dual': 20596, 'split': 126053, 'stuck': 0} open 4,156 rate 50/s [4955s]
+  {'processed': 250951, 'infeasible': 48578, 'first': 38903, 'second': 14819, 'dual': 20731, 'split': 127920, 'stuck': 0} open 4,890 rate 50/s [5021s]
+  checkpoint 4,890 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 253951, 'infeasible': 48953, 'first': 39580, 'second': 14890, 'dual': 20806, 'split': 129722, 'stuck': 0} open 5,494 rate 50/s [5087s]
+  {'processed': 259951, 'infeasible': 49912, 'first': 40742, 'second': 15048, 'dual': 21012, 'split': 133237, 'stuck': 0} open 6,524 rate 50/s [5183s]
+  {'processed': 265951, 'infeasible': 50449, 'first': 41646, 'second': 15370, 'dual': 21412, 'split': 137074, 'stuck': 0} open 8,198 rate 50/s [5286s]
+  {'processed': 271951, 'infeasible': 51092, 'first': 43067, 'second': 16267, 'dual': 22061, 'split': 139464, 'stuck': 0} open 6,978 rate 51/s [5377s]
+  {'processed': 277951, 'infeasible': 52299, 'first': 43657, 'second': 17054, 'dual': 22634, 'split': 142307, 'stuck': 0} open 6,664 rate 51/s [5471s]
+  {'processed': 283951, 'infeasible': 54338, 'first': 44234, 'second': 17602, 'dual': 23124, 'split': 144653, 'stuck': 0} open 5,356 rate 51/s [5544s]
+  {'processed': 289951, 'infeasible': 55749, 'first': 44996, 'second': 18037, 'dual': 23613, 'split': 147556, 'stuck': 0} open 5,162 rate 51/s [5646s]
+  checkpoint 5,162 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 295951, 'infeasible': 56804, 'first': 45875, 'second': 18617, 'dual': 24327, 'split': 150328, 'stuck': 0} open 4,706 rate 52/s [5729s]
+  {'processed': 301951, 'infeasible': 57966, 'first': 46634, 'second': 19126, 'dual': 25074, 'split': 153151, 'stuck': 0} open 4,352 rate 52/s [5817s]
+  {'processed': 307951, 'infeasible': 59361, 'first': 47284, 'second': 19460, 'dual': 25511, 'split': 156335, 'stuck': 0} open 4,720 rate 52/s [5899s]
+  {'processed': 313951, 'infeasible': 60590, 'first': 48152, 'second': 20015, 'dual': 26223, 'split': 158971, 'stuck': 0} open 3,992 rate 53/s [5976s]
+  {'processed': 319951, 'infeasible': 61919, 'first': 48756, 'second': 20476, 'dual': 27051, 'split': 161749, 'stuck': 0} open 3,548 rate 53/s [6071s]
+  {'processed': 325951, 'infeasible': 63213, 'first': 49344, 'second': 20595, 'dual': 27595, 'split': 165204, 'stuck': 0} open 4,458 rate 53/s [6175s]
+  {'processed': 331951, 'infeasible': 64370, 'first': 50381, 'second': 20768, 'dual': 27952, 'split': 168480, 'stuck': 0} open 5,010 rate 53/s [6266s]
+  checkpoint 5,010 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 337951, 'infeasible': 65233, 'first': 51447, 'second': 21023, 'dual': 28402, 'split': 171846, 'stuck': 0} open 5,742 rate 53/s [6348s]
+  {'processed': 343951, 'infeasible': 66434, 'first': 51990, 'second': 21297, 'dual': 28927, 'split': 175303, 'stuck': 0} open 6,656 rate 54/s [6427s]
+  {'processed': 349951, 'infeasible': 68508, 'first': 52530, 'second': 21712, 'dual': 29921, 'split': 177280, 'stuck': 0} open 4,610 rate 54/s [6495s]
+  {'processed': 355951, 'infeasible': 70534, 'first': 52996, 'second': 22086, 'dual': 30793, 'split': 179542, 'stuck': 0} open 3,134 rate 54/s [6559s]
+  {'processed': 361951, 'infeasible': 71977, 'first': 53758, 'second': 22308, 'dual': 31198, 'split': 182710, 'stuck': 0} open 3,470 rate 54/s [6650s]
+  {'processed': 367951, 'infeasible': 72976, 'first': 54653, 'second': 22469, 'dual': 31490, 'split': 186363, 'stuck': 0} open 4,776 rate 55/s [6744s]
+  {'processed': 373951, 'infeasible': 74211, 'first': 55592, 'second': 22657, 'dual': 31832, 'split': 189659, 'stuck': 0} open 5,368 rate 55/s [6838s]
+  checkpoint 5,942 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 379951, 'infeasible': 75493, 'first': 56169, 'second': 22795, 'dual': 32322, 'split': 193172, 'stuck': 0} open 6,394 rate 55/s [6929s]
+  {'processed': 385951, 'infeasible': 76455, 'first': 56613, 'second': 23084, 'dual': 33142, 'split': 196657, 'stuck': 0} open 7,364 rate 55/s [7026s]
+  {'processed': 391951, 'infeasible': 78424, 'first': 56757, 'second': 23544, 'dual': 34520, 'split': 198706, 'stuck': 0} open 5,462 rate 55/s [7103s]
+  {'processed': 397951, 'infeasible': 80560, 'first': 56994, 'second': 23756, 'dual': 35569, 'split': 201072, 'stuck': 0} open 4,194 rate 55/s [7180s]
+  {'processed': 403951, 'infeasible': 82425, 'first': 57397, 'second': 23969, 'dual': 36496, 'split': 203664, 'stuck': 0} open 3,378 rate 55/s [7288s]
+  {'processed': 409791, 'infeasible': 83996, 'first': 58326, 'second': 24205, 'dual': 37156, 'split': 206108, 'stuck': 0} open 2,426 rate 56/s [7376s]
+  {'processed': 414787, 'infeasible': 85260, 'first': 59020, 'second': 24314, 'dual': 37388, 'split': 208805, 'stuck': 0} open 2,824 rate 56/s [7463s]
+  checkpoint 3,282 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 420611, 'infeasible': 86751, 'first': 59718, 'second': 24482, 'dual': 37642, 'split': 212018, 'stuck': 0} open 3,426 rate 56/s [7564s]
+  {'processed': 426611, 'infeasible': 88541, 'first': 60294, 'second': 24570, 'dual': 38138, 'split': 215068, 'stuck': 0} open 3,526 rate 56/s [7673s]
+  {'processed': 429611, 'infeasible': 89244, 'first': 60603, 'second': 24682, 'dual': 38481, 'split': 216601, 'stuck': 0} open 3,592 rate 56/s [7738s]
+  {'processed': 432611, 'infeasible': 90207, 'first': 60736, 'second': 24851, 'dual': 38957, 'split': 217860, 'stuck': 0} open 3,110 rate 55/s [7804s]
+  {'processed': 435611, 'infeasible': 90731, 'first': 60838, 'second': 24907, 'dual': 39409, 'split': 219726, 'stuck': 0} open 3,842 rate 55/s [7886s]
+  {'processed': 441611, 'infeasible': 92641, 'first': 61359, 'second': 25375, 'dual': 40014, 'split': 222222, 'stuck': 0} open 2,834 rate 55/s [8001s]
+  {'processed': 444445, 'infeasible': 93337, 'first': 61473, 'second': 25541, 'dual': 40247, 'split': 223847, 'stuck': 0} open 3,250 rate 55/s [8068s]
+  {'processed': 447445, 'infeasible': 93999, 'first': 61527, 'second': 25681, 'dual': 40463, 'split': 225775, 'stuck': 0} open 4,106 rate 55/s [8145s]
+  checkpoint 4,106 open boxes -> <WORK>\replay\ckpt_obt_k28.npy
+  {'processed': 450445, 'infeasible': 94351, 'first': 61628, 'second': 26074, 'dual': 40686, 'split': 227706, 'stuck': 0} open 4,968 rate 55/s [8228s]
+  {'processed': 456445, 'infeasible': 97356, 'first': 62141, 'second': 26423, 'dual': 40996, 'split': 229529, 'stuck': 0} open 2,614 rate 55/s [8319s]
+  {'processed': 461273, 'infeasible': 99151, 'first': 62503, 'second': 26806, 'dual': 41322, 'split': 231491, 'stuck': 0} open 1,710 rate 55/s [8397s]
+  {'processed': 464907, 'infeasible': 100439, 'first': 62998, 'second': 27062, 'dual': 41635, 'split': 232773, 'stuck': 0} open 640 rate 55/s [8464s]
+  {'processed': 467231, 'infeasible': 101304, 'first': 63189, 'second': 27142, 'dual': 41921, 'split': 233675, 'stuck': 0} open 120 rate 55/s [8526s]
+{"processed": 467367, "infeasible": 101398, "first": 63208, "second": 27145, "dual": 41933, "split": 233683, "stuck": 0, "done": true, "open": 0, "secs": 8535.356940507889, "target": 1.5326754446782214, "region": {"lo": [2.548, 0, 0.8, 0.56, -1e-12, -1e-12], "hi": [4.0, 2.0, 3.5, 0.58, 0.8975979010266552, 0.8975979010266552]}, "rate": 54.75658525561202}

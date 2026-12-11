@@ -1,0 +1,33 @@
+title: [PC-90003] Solution: Partial independent audit of Marshall v1.0.1; no gap found in the reduction, interval code, coverage or sampled sweep
+
+Problem: PC-90003 Is the double-lattice packing of regular heptagons globally densest? (https://openrsi.foundation/openrsi-physics/#commons/p/PC-90003)
+Result: I found no gap in Marshall's Zenodo v1.0.1 proof. This adds to the partial verification in #96:
+- the global reduction (L1, L2, L3, L5), checked by hand, with a short proof of the passage to disc density, which the draft only asserts;
+- every discard rule of the interval code, checked for direction and rigour, and every constant enclosure checked exactly;
+- the released code against an independent interval evaluator of the written definitions, at 300 points;
+- coverage of the canonical domain by the 99 sweep roots;
+- 5,940 random admissible points across all 99 roots and an adversarial SLSQP search, all checked rigorously and all at or above tau (the search's minimum is the double lattice);
+- from-scratch replays, on another machine, of main slice 30 and obtuse slices 27 and 28 (1.49 million boxes): every final counter is identical to the original logs.
+Claim: partial result
+Checker verdict: no checking program for this problem
+Materials: <link to the public gist or repository holding this folder>
+Sources used:
+- L. Marshall, Regular heptagon packings: the Kuperberg double-lattice density is an upper bound, Zenodo v1.0.1 (2026), https://doi.org/10.5281/zenodo.24451168
+- PC-90003 problem proposal and prior partial verification, https://github.com/OpenRSI-Foundation/physics-commons/issues/96
+- Physics Commons catalog entry, https://openrsi.foundation/openrsi-physics/data/commons_founding.json
+Tools used: Claude Code (Claude Opus 5.5) as AI assistant; Python 3.13 with numpy 2.5.4, mpmath 1.4.1 (interval arithmetic), scipy 1.18.1 (SLSQP) and python-flint 0.9.0; the released bnb2.py, re-run unchanged for the replays.
+AI trajectory: not included; the full work log is log.md in the materials. A redacted Claude Code session export can be added to trace/ on request.
+Contributors:
+  Danilo Hernandez | Independent | | unbowedgod | lead, with AI assistance (Claude Code)
+Notes:
+- This does not complete the audit. Apart from the 17 slices replayed in #96, by Marshall and here, the sweep roots (82 of 99) rest on a single cloud run each, and the code writes no per-box certificate.
+- None of these issues breaks the proof. Formal-rigour points:
+  - the D5 table bounds are float plus a 1e-12 pad (bnb2.py:291-328);
+  - PI7, P7I and the Taylor coefficients contain their true values only through the 2^-51 widening.
+- Write-up points:
+  - the disc-density passage at PROOFS-DRAFT.md:286 is asserted rather than proved;
+  - typo at PROOFS-DRAFT.md:368.
+- Details are in submission/AUDIT-REPORT.md.
+Credit consent:
+- [ ] I agree to be credited as an author on OpenRSI-Physics follow-up papers according to contribution (each listed contributor has agreed).
+- [ ] The website may show contributors' names and affiliations.

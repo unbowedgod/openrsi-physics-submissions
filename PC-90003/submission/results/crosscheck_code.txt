@@ -1,0 +1,4 @@
+main {'points': 150, 'b_intervals_disjoint': 0, 'max_mid_diff': np.float64(8.881784197001252e-16)}
+obt {'points': 150, 'b_intervals_disjoint': 0, 'max_mid_diff': np.float64(8.881784197001252e-16), 'n_points_with_nonzero_transfer': 86, 'min_code_extra_minus_exact_bound_nonzero': 9.99994427721852e-13, 'max_code_extra_minus_exact_bound_nonzero': 3.0091080726048864e-12, 'min_over_all': 0.0}
+symmetry residuals (upper bounds): f o R + f, f o m - f, f o S + f: {'R': 6.005451793609911e-19, 'm': 6.005451793609911e-19, 'S': 6.00545179360991e-19}
+invariance residual of b under rigid motion + cyclic relabel and under mirror + relabel (upper bound): 1.6500896807524152e-18

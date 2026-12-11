@@ -1,0 +1,55 @@
+PC-90003: summary of the audit checks. There is no checking program for this problem (catalog verification: "expert").
+Release: Zenodo 24451168 v1.0.1, heptagon-packing-v1.0.1.zip, 1,884,579 bytes, md5 2a887037dac556e1e2943d03929699db (= Zenodo),
+         sha256 53c19877f8daae7e3cf4a867b8b0af23e81732055a9e5b5c4e61578e9decd45c
+
+== 1. coverage.py (all bnb2 logs of the release) ==
+logs with argv: 116
+PROBLEMS lines (only the two intermediate links of the slice-38 resume chain are expected here):
+PROBLEMS: 2
+   ('runs\\sweep_main_a1\\k38.log', 'final', {'done': False, 'stuck': 0, 'open': 16658})
+   ('runs\\sweep_main_a1r\\k38_resume.log', 'final', {'done': False, 'stuck': 0, 'open': 19980})
+main roots 54 distinct other-coordinate boxes {((1.8019377358048, 0, 1.2, -1e-12, -1e-12), (4.0, 2.0, 3.5, 0.8975979010266552, 0.8975979010266552))}
+main t0 union from -1e-12 to 0.8975979010266552 gaps []
+obt roots 45 distinct other-coordinate boxes {((2.548, 0, 0.8, -1e-12, -1e-12), (4.0, 2.0, 3.5, 0.8975979010266552, 0.8975979010266552))}
+obt t0 union from -1e-12 to 0.8975979010266552 gaps []
+
+== 2. check_rig_consts.py (exact check of constant enclosures) ==
+PIO2 contains pi/2 OK
+PI contains pi OK
+PI7 contains pi/7 OK
+P7I contains 2pi/7 OK
+U_ contains cos(pi/7) OK
+max relative error of float factorial table: 1.4119e-16
+FAILURES: 0
+
+== 3. crosscheck_code.py (released code vs independent evaluator of the written definitions) ==
+main {'points': 150, 'b_intervals_disjoint': 0, 'max_mid_diff': np.float64(8.881784197001252e-16)}
+obt {'points': 150, 'b_intervals_disjoint': 0, 'max_mid_diff': np.float64(8.881784197001252e-16), 'n_points_with_nonzero_transfer': 86, 'min_code_extra_minus_exact_bound_nonzero': 9.99994427721852e-13, 'max_code_extra_minus_exact_bound_nonzero': 3.0091080726048864e-12, 'min_over_all': 0.0}
+symmetry residuals (upper bounds): f o R + f, f o m - f, f o S + f: {'R': 6.005451793609911e-19, 'm': 6.005451793609911e-19, 'S': 6.00545179360991e-19}
+invariance residual of b under rigid motion + cyclic relabel and under mirror + relabel (upper bound): 1.6500896807524152e-18
+
+== 4. search.py seed 90003 (random sample, 60 admissible points per root, interval-checked; then random-descent minima, float) ==
+main random sample 3240 checked; 0 below tau; worst (0.07330957488671913, 'k19') 141 s
+obt random sample 2700 checked; 0 below tau; worst (0.12596780539146282, 'k19') 259 s
+main done; global min 1.5357225440051232 min away 1.5357225440051232
+obt done; global min 1.555074989897517 min away 1.555074989897517
+
+== 5. search2.py (SLSQP adversarial search; end points interval-checked) ==
+{"mode": "main", "seed": 90003, "starts": 2000, "min_value": 1.5326754446894955, "min_dist_to_DL": 1.2475299293601694e-08, "min_value_away_from_DL": 1.5329999684785285, "n_rigorous_ok": 2000, "min_rigorous_margin_vs_tau": 1.1274076175190543e-11, "min_rigorous_margin_vs_tau_away_from_DL": 0.0003245238003069451}
+{"mode": "obt", "seed": 90004, "starts": 400, "min_value": 1.5501875540675079, "min_dist_to_DL": 0.7334602078975803, "min_value_away_from_DL": 1.5501875540675079, "n_rigorous_ok": 400, "min_rigorous_margin_vs_tau": 0.017512109389286573, "min_rigorous_margin_vs_tau_away_from_DL": 0.017512109389286573}
+
+== 6. from-scratch replays of released bnb2.py (final JSON line of the replay vs the original a1 log) ==
+Progress lines are printed by time, so the replay and the original share only some "processed" counts;
+at every shared count all counters must be identical (the run is deterministic).
+main_k30.part0.log: progress lines replay 164, original 16; shared counts 13, identical 13; largest shared count 517729
+main_k30.part0.log: replay  {"processed": 543995, "infeasible": 99881, "first": 40125, "second": 45919, "dual": 86073, "split": 271997, "stuck": 0, "chart": 0, "done": true, "open": 0}
+                    original {"processed": 543995, "infeasible": 99881, "first": 40125, "second": 45919, "dual": 86073, "split": 271997, "stuck": 0, "chart": 0, "done": true, "open": 0}
+                    all counters identical: True
+obt_k27.part0.log: progress lines replay 118, original 10; shared counts 7, identical 7; largest shared count 456107
+obt_k27.part0.log: replay  {"processed": 483383, "infeasible": 104203, "first": 64134, "second": 29491, "dual": 43864, "split": 241691, "stuck": 0, "done": true, "open": 0}
+                   original {"processed": 483383, "infeasible": 104203, "first": 64134, "second": 29491, "dual": 43864, "split": 241691, "stuck": 0, "done": true, "open": 0}
+                   all counters identical: True
+obt_k28.part0.log: progress lines replay 100, original 15; shared counts 12, identical 12; largest shared count 409791
+obt_k28.part0.log: replay  {"processed": 467367, "infeasible": 101398, "first": 63208, "second": 27145, "dual": 41933, "split": 233683, "stuck": 0, "done": true, "open": 0}
+                   original {"processed": 467367, "infeasible": 101398, "first": 63208, "second": 27145, "dual": 41933, "split": 233683, "stuck": 0, "done": true, "open": 0}
+                   all counters identical: True

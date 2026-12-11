@@ -1,0 +1,68 @@
+{
+ "id": "PC-090003",
+ "no": 90003,
+ "title": "Is the double-lattice packing of regular heptagons globally densest?",
+ "summary": "Independently verify Lee Marshall’s 23 November 2026 proof claim for the following unrestricted packing problem. The audit of this version is complete if either its entire proof is verified or a proof gap is documented with checka",
+ "statement": "Independently verify Lee Marshall’s 23 November 2026 proof claim for the following unrestricted packing problem. The audit of this version is complete if either its entire proof is verified or a proof gap is documented with checkable evidence and the configurations affected by that gap are identified. A gap in this proof alone leaves the value of the maximum packing density open.\n\nLet H be a regular heptagon in the Euclidean plane. Consider all packings by congruent copies of H with pairwise disjoint interiors, arbitrary orientations and no periodicity assumption. For each packing take the limsup, as R tends to infinity, of the fraction of the disk of radius R about the origin covered by the packing. Let δ(H) be the supremum of these upper densities.\n\nPut u = cos(π/7) and d = 2(−111 + 492u − 356u²)/97. To settle the density question affirmatively, prove δ(H) ≤ d for all such packings. The known double lattice supplies the matching lower bound δ(H) ≥ d. To disprove equality, exhibit a rigorously certified nonoverlapping packing whose disk upper density is strictly greater than d.",
+ "best_known": "Kuperberg and Kuperberg constructed the optimal double lattice in 1990. Kallus gives its exact density d, approximately 0.89269068. Kallus and Kusner proved strong local optimality of this packing. Torda’s 2023 thesis, §5.2.2, records global optimality as a conjecture at that time. On 23 November 2026, Lee Marshall deposited a computer-assisted argument claiming δ(H) ≤ d for every planar packing of congruent regular heptagons, including nonperiodic packings with arbitrary orientations. This proof claim predates the present proposal. Its unrestricted bound awaits independent verification. Together with the double-lattice construction it would give δ(H) = d. [Marshall, Zenodo v1.0.1, DOI 10.5281/zenodo.24451168](https://doi.org/10.5281/zenodo.24451168)",
+ "field": "mathematical_physics",
+ "sub": "other",
+ "also": [],
+ "tags": [],
+ "status": "open",
+ "type": "conjecture",
+ "tier": "research_frontier",
+ "evidence": "E0",
+ "checked": "2026-12-05",
+ "verification": "expert",
+ "sources": [
+  {
+   "url": "https://link.springer.com/content/pdf/10.1007/BF02187800.pdf",
+   "title": "Double-Lattice Packings of Convex Bodies in the Plane",
+   "role": "background"
+  },
+  {
+   "url": "https://arxiv.org/abs/1305.0289",
+   "title": "Pessimal packing shapes",
+   "role": "background"
+  },
+  {
+   "url": "https://arxiv.org/abs/1509.02241",
+   "title": "The local optimality of the double lattice packing",
+   "role": "background"
+  },
+  {
+   "url": "https://livrepository.liverpool.ac.uk/3170955/1/201373795_Jun2023.pdf",
+   "title": "Maximally dense crystallographic symmetry group packings for molecular crystal structure prediction acceleration",
+   "role": "background"
+  },
+  {
+   "url": "https://doi.org/10.1103/PhysRevE.106.054603",
+   "title": "Densest plane group packings of regular polygons",
+   "role": "background"
+  },
+  {
+   "url": "https://zenodo.org/records/24451168",
+   "title": "Regular heptagon packings: the Kuperberg double-lattice density is an upper bound",
+   "role": "background"
+  },
+  {
+   "url": "https://api.datacite.org/dois/10.5281/zenodo.24451168",
+   "title": "DataCite registration for Zenodo release 24451168",
+   "role": "background"
+  },
+  {
+   "url": "https://arxiv.org/abs/1602.07220",
+   "title": "Packings of Regular Pentagons in the Plane",
+   "role": "background"
+  }
+ ],
+ "proposers": [
+  {
+   "name": "Denis Titov",
+   "affiliation": "Independent researcher"
+  }
+ ],
+ "community_issue": 96,
+ "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/96"
+}
