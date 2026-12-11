@@ -1,5 +1,7 @@
 # PC-2452: fixed points of the mass-preserving map T beyond −1 < k < 1/2
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/601
+
 **Claim: partial result.** Two families of fixed points of the mass-renormalized iteration T, outside
 the class proven in arXiv:2412.01544 (Thm 5.2: spherical isotropic polytropes, −1 < k < 1/2):
 
