@@ -1,5 +1,7 @@
 # Problem 44 (rydberg-robust-cz): validated existence of exact amplitude-robust CZ gates at T = 14.3187373
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/600
+
 ## Result
 
 - **Theorem (computer-assisted, Arb ball arithmetic + Krawczyk operator).** For each line below there is an
