@@ -1,5 +1,7 @@
 # Problem 6: no M3-code round with T/T⊥ inputs and at most 19 inputs beats √(3/7)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/534
+
 This is a partial (negative) result for Physics Commons Problem 6, `p1-magic-distillation-v2`
 (<https://openrsi.foundation/openrsi-physics/#task-p1-magic-distillation-v2>). It claims no new threshold. The
 submitted protocol is the standard five-qubit control.
