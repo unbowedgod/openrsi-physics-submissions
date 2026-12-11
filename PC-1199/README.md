@@ -1,5 +1,7 @@
 # PC-1199: certified spectral gaps of the self-dual kicked Ising dual transfer matrix for t <= 10 (partial result)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/599
+
 **Result.** This is a computer-assisted, rigorous check of the gap Delta(t; sigma, hbar) at finite t. All lower
 bounds are positive.
 
