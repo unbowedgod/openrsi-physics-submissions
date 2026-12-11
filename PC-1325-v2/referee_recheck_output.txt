@@ -1,0 +1,660 @@
+# Independent recheck of the degree-60 certificate with the v1 referee's checker
+
+Run 2026-12-11, 07:18:43 to 07:25:32 ET (6 min 43 s wall time), one single-threaded Python process, peak memory about 70 MB.
+Command, from `submission/`:
+
+    python -I referee_check.py certificate.json
+
+`referee_check.py` is the v1 referee's `redteam_check.py` (report: `referee_report.md`, verdict SOUND), adapted only
+for the degree: the report line `monomial_signs_l>=27` (c_27..c_30 at J = 30) now prints the last four monomial
+coefficients for any J, and stage timings go to stderr. Every check, tolerance and precision is unchanged.
+It does not use python-flint or `certify.py`: exact parts use Python Fractions and sympy, the Fourier side is checked
+by exact real-root isolation (not degree elevation), and each real-space piece is built directly in its local variable.
+Software: Python 3.11.15, sympy 1.14.0, mpmath 1.3.0 (pure-Python backend), numpy 2.4.6.
+
+## Result: PASS
+
+- Fourier side, exact: F(1) = 0 and F'(1) = 0. Root isolation of 1 - F on [0, 1] finds no roots, so F < 1 strictly
+  on [0, 1]. The maximum is F(0) = 1 - 2.41e-35.
+- Real space, exact: all 60 pieces G(2m + t), t in [0, 2], are nonnegative. The only zeros are t = 0 on piece 0
+  (r = 0, simple) and t = 2 on piece 59 (r = 120, order 122). No failures.
+- Exact identities: H_n(0) = n, H_n'(0) = -3 M_n and int s H_n = (5n^2 - 2n)/60 for n = 2..120; C^3 continuity at
+  the 59 interior knots; G'(0) = 3A; int_0^120 s G(s) ds = 2C/3 (the real-space integral equals fhat(0)).
+- L (Fractions for A and C, then mpmath at 60 digits) = 0.8031139715055112964721088342863009565541.
+  This matches certify.py's ball [0.803113971505511296472108834286 +/- 3.01e-31] and L = 0.8031139715055113.
+- Dense grid at 450 digits, 240,060 points: no negative value. At every per-piece grid minimum, G re-evaluated exactly
+  is >= 0 (positive except the exact zero at r = 120). The smallest values: f = 2.4e-23 at s = 71.92 (piece 35) and
+  4.1e-17 at s = 57.11 (piece 28), then the far tail falls to 4.2e-179 at s = 118.
+- B_BCC by Jacobi theta functions = 0.808651027571879. L/B_BCC = 0.993152724874; L/0.80865104 = 0.993152709611.
+
+## Note on the float64 f(0) line
+
+`f0_fourier_float64` = 1.0712095296745345 differs from pi a A = 1.0712096447139001 by 1.15e-7 (it was 1.8e-15 at
+J = 30). This is the resolution of that rough float64 cross-check, not a disagreement: it uses 40 Gauss-Legendre nodes
+per half-period, and at degree 60 sinc^120 is too narrow near z = 0 for that rule. With 80 or 160 nodes, or with the
+first four half-periods split eightfold, the gap falls to 2.9e-10 to 5.1e-10. That remainder is float64 rounding, because the
+Bernstein coefficients of F reach +/- 8.6e7. The degree-30 certificate gives 2e-16 to 1.8e-15 under the same changes.
+The high-precision Fourier-side check (`r2_check.py`, 80 digits, `r2_output.txt`) gives L = 0.8031139715055113. The
+diagnostic script was a scratch file and is not part of the package; it changes only the node count.
+
+## Checker output (stdout, verbatim)
+
+{
+ "F(1)": "0",
+ "F'(1)": "0",
+ "c0": 1.0,
+ "cJ_positive": true,
+ "monomial_coeff_absmax": 1.0626891753833506e+35,
+ "monomial_coeffs_l>=J-3": [
+  -2.2607957919054164e+29,
+  2.1927036517854463e+28,
+  -1.3776036026020236e+27,
+  4.20716451232143e+25
+ ],
+ "fourier_1-F_nonneg_exact": true,
+ "fourier_1-F_roots_in_[0,1]": [],
+ "F(0)=c0": "803469022129495137770981046170581281912000783650990569672165/803469022129495137770981046170581301261101496891396417650688",
+ "H_identities_n=2..2J": "pass (H_n(0)=n, H_n'(0)=-3M_n, int s H_n = E W^4/20)",
+ "real_space_nonneg_exact_all_pieces": true,
+ "real_space_pieces_with_roots": [
+  {
+   "m": 0,
+   "ok": true,
+   "roots_in_piece": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "m": 59,
+   "ok": true,
+   "roots_in_piece": [
+    [
+     [
+      2.0,
+      2.0
+     ],
+     122
+    ]
+   ]
+  }
+ ],
+ "real_space_failures": [],
+ "real_space_time_s": 113.8,
+ "continuity_C3_at_knots": "pass",
+ "G'(0)=3A": "pass",
+ "int s G(s) ds = 2C/3 (real-space int f == Fourier fhat(0))": "pass",
+ "A": "1.469726810723536177624726",
+ "C": "10.54849842731149154517006",
+ "L": "0.8031139715055112964721088342863009565541",
+ "grid_points": 240060,
+ "grid_f_min_per_piece": [
+  {
+   "m": 0,
+   "f_min": "0.177996",
+   "at_s": 2.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.46529"
+  },
+  {
+   "m": 1,
+   "f_min": "0.00476702",
+   "at_s": 4.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "0.0784857"
+  },
+  {
+   "m": 2,
+   "f_min": "4.95842e-9",
+   "at_s": 4.942,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.00862e-7"
+  },
+  {
+   "m": 3,
+   "f_min": "2.54671e-6",
+   "at_s": 8.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "8.38598e-5"
+  },
+  {
+   "m": 4,
+   "f_min": "2.73566e-9",
+   "at_s": 8.2355,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "9.27334e-8"
+  },
+  {
+   "m": 5,
+   "f_min": "8.07754e-9",
+   "at_s": 10.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.32478e-7"
+  },
+  {
+   "m": 6,
+   "f_min": "1.40616e-9",
+   "at_s": 12.3955,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "7.17435e-8"
+  },
+  {
+   "m": 7,
+   "f_min": "6.13139e-10",
+   "at_s": 15.0245,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.79177e-8"
+  },
+  {
+   "m": 8,
+   "f_min": "2.69989e-10",
+   "at_s": 16.741,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.86042e-8"
+  },
+  {
+   "m": 9,
+   "f_min": "1.1318e-10",
+   "at_s": 19.677,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "9.16671e-9"
+  },
+  {
+   "m": 10,
+   "f_min": "5.10725e-11",
+   "at_s": 21.6455,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "4.55028e-9"
+  },
+  {
+   "m": 11,
+   "f_min": "7.43299e-12",
+   "at_s": 23.8445,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "7.29517e-10"
+  },
+  {
+   "m": 12,
+   "f_min": "2.13501e-9",
+   "at_s": 24.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.10908e-7"
+  },
+  {
+   "m": 13,
+   "f_min": "1.08534e-12",
+   "at_s": 27.9735,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.24967e-10"
+  },
+  {
+   "m": 14,
+   "f_min": "2.03877e-11",
+   "at_s": 28.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.34968e-9"
+  },
+  {
+   "m": 15,
+   "f_min": "3.83848e-13",
+   "at_s": 31.209,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "4.93086e-11"
+  },
+  {
+   "m": 16,
+   "f_min": "1.51173e-7",
+   "at_s": 32.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.99116e-5"
+  },
+  {
+   "m": 17,
+   "f_min": "1.56289e-14",
+   "at_s": 34.983,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.25044e-12"
+  },
+  {
+   "m": 18,
+   "f_min": "3.95554e-8",
+   "at_s": 38.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "6.1869e-6"
+  },
+  {
+   "m": 19,
+   "f_min": "2.01357e-15",
+   "at_s": 38.9,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.22403e-13"
+  },
+  {
+   "m": 20,
+   "f_min": "3.13021e-9",
+   "at_s": 42.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "5.41136e-7"
+  },
+  {
+   "m": 21,
+   "f_min": "1.44876e-17",
+   "at_s": 42.967,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.56221e-15"
+  },
+  {
+   "m": 22,
+   "f_min": "5.27148e-9",
+   "at_s": 44.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "9.54704e-7"
+  },
+  {
+   "m": 23,
+   "f_min": "8.90879e-17",
+   "at_s": 47.241,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.73229e-14"
+  },
+  {
+   "m": 24,
+   "f_min": "2.92159e-9",
+   "at_s": 48.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "5.77224e-7"
+  },
+  {
+   "m": 25,
+   "f_min": "1.61516e-16",
+   "at_s": 51.8425,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.44654e-14"
+  },
+  {
+   "m": 26,
+   "f_min": "7.08933e-11",
+   "at_s": 52.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.51737e-8"
+  },
+  {
+   "m": 27,
+   "f_min": "1.456e-9",
+   "at_s": 56.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.35609e-7"
+  },
+  {
+   "m": 28,
+   "f_min": "4.12926e-17",
+   "at_s": 57.1075,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "9.7062e-15"
+  },
+  {
+   "m": 29,
+   "f_min": "7.44658e-10",
+   "at_s": 58.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.77774e-7"
+  },
+  {
+   "m": 30,
+   "f_min": "1.91543e-9",
+   "at_s": 62.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "4.88812e-7"
+  },
+  {
+   "m": 31,
+   "f_min": "4.6546e-10",
+   "at_s": 64.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.22616e-7"
+  },
+  {
+   "m": 32,
+   "f_min": "5.1596e-11",
+   "at_s": 66.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.40166e-8"
+  },
+  {
+   "m": 33,
+   "f_min": "2.52632e-12",
+   "at_s": 68.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "7.071e-10"
+  },
+  {
+   "m": 34,
+   "f_min": "3.96544e-14",
+   "at_s": 70.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.14254e-11"
+  },
+  {
+   "m": 35,
+   "f_min": "2.40497e-23",
+   "at_s": 71.9155,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "7.11894e-21"
+  },
+  {
+   "m": 36,
+   "f_min": "3.06464e-18",
+   "at_s": 72.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "9.08228e-16"
+  },
+  {
+   "m": 37,
+   "f_min": "2.58817e-18",
+   "at_s": 76.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "8.09636e-16"
+  },
+  {
+   "m": 38,
+   "f_min": "5.35668e-20",
+   "at_s": 78.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.71978e-17"
+  },
+  {
+   "m": 39,
+   "f_min": "5.47923e-22",
+   "at_s": 80.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.80424e-19"
+  },
+  {
+   "m": 40,
+   "f_min": "3.04739e-24",
+   "at_s": 82.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.02855e-21"
+  },
+  {
+   "m": 41,
+   "f_min": "9.52674e-27",
+   "at_s": 84.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.29387e-24"
+  },
+  {
+   "m": 42,
+   "f_min": "1.6829e-29",
+   "at_s": 86.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "5.95718e-27"
+  },
+  {
+   "m": 43,
+   "f_min": "1.65938e-32",
+   "at_s": 88.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "6.0105e-30"
+  },
+  {
+   "m": 44,
+   "f_min": "8.8918e-36",
+   "at_s": 90.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.29394e-33"
+  },
+  {
+   "m": 45,
+   "f_min": "2.4845e-39",
+   "at_s": 92.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "9.40828e-37"
+  },
+  {
+   "m": 46,
+   "f_min": "3.41518e-43",
+   "at_s": 94.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.32137e-40"
+  },
+  {
+   "m": 47,
+   "f_min": "2.13324e-47",
+   "at_s": 96.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "8.42936e-45"
+  },
+  {
+   "m": 48,
+   "f_min": "5.43826e-52",
+   "at_s": 98.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.19366e-49"
+  },
+  {
+   "m": 49,
+   "f_min": "4.8894e-57",
+   "at_s": 100.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.01251e-54"
+  },
+  {
+   "m": 50,
+   "f_min": "1.26846e-62",
+   "at_s": 102.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "5.32549e-60"
+  },
+  {
+   "m": 51,
+   "f_min": "7.17445e-69",
+   "at_s": 104.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.07118e-66"
+  },
+  {
+   "m": 52,
+   "f_min": "5.92684e-76",
+   "at_s": 106.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.5859e-73"
+  },
+  {
+   "m": 53,
+   "f_min": "3.95581e-84",
+   "at_s": 108.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.7585e-81"
+  },
+  {
+   "m": 54,
+   "f_min": "8.49486e-94",
+   "at_s": 110.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.8462e-91"
+  },
+  {
+   "m": 55,
+   "f_min": "1.25403e-105",
+   "at_s": 112.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "5.7811e-103"
+  },
+  {
+   "m": 56,
+   "f_min": "7.0485e-121",
+   "at_s": 114.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "3.30739e-118"
+  },
+  {
+   "m": 57,
+   "f_min": "2.27725e-142",
+   "at_s": 116.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "1.0873e-139"
+  },
+  {
+   "m": 58,
+   "f_min": "4.21043e-179",
+   "at_s": 118.0,
+   "G_exact_at_argmin_sign": 1,
+   "G_exact_at_argmin": "2.04499e-176"
+  },
+  {
+   "m": 59,
+   "f_min": "2.02061e-594",
+   "at_s": 120.0,
+   "G_exact_at_argmin_sign": 0,
+   "G_exact_at_argmin": "0.0"
+  }
+ ],
+ "grid_f_any_negative": false,
+ "grid_G_exact_at_argmins_all_nonneg": true,
+ "F_max_grid_100001": "1.0",
+ "f0_fourier_float64": 1.0712095296745345,
+ "f0_closed_piA": 1.0712096447139001,
+ "L_fourier_float64": 0.8031138564661457,
+ "B_BCC_theta": "0.808651027571879",
+ "L_over_BBCC_true": "0.993152724874",
+ "L_over_U(0.80865104)": "0.993152709611",
+ "total_time_s": 390.2
+}
+
+## Stage log (stderr, verbatim)
+
+[     0.0 s] loaded J=60; Fourier-side root isolation
+[     0.0 s] Fourier side done: nonneg=True; H_n identities
+[     0.1 s] identities done; real-space pieces
+[     3.8 s] piece 0/59: ok=True roots=[((0.0, 0.0), 1)]
+[     7.9 s] piece 1/59: ok=True roots=[]
+[    11.5 s] piece 2/59: ok=True roots=[]
+[    17.4 s] piece 3/59: ok=True roots=[]
+[    21.5 s] piece 4/59: ok=True roots=[]
+[    25.2 s] piece 5/59: ok=True roots=[]
+[    29.0 s] piece 6/59: ok=True roots=[]
+[    32.5 s] piece 7/59: ok=True roots=[]
+[    35.7 s] piece 8/59: ok=True roots=[]
+[    38.7 s] piece 9/59: ok=True roots=[]
+[    41.7 s] piece 10/59: ok=True roots=[]
+[    44.6 s] piece 11/59: ok=True roots=[]
+[    46.6 s] piece 12/59: ok=True roots=[]
+[    49.1 s] piece 13/59: ok=True roots=[]
+[    51.8 s] piece 14/59: ok=True roots=[]
+[    54.3 s] piece 15/59: ok=True roots=[]
+[    58.4 s] piece 16/59: ok=True roots=[]
+[    62.4 s] piece 17/59: ok=True roots=[]
+[    66.8 s] piece 18/59: ok=True roots=[]
+[    70.9 s] piece 19/59: ok=True roots=[]
+[    74.8 s] piece 20/59: ok=True roots=[]
+[    78.3 s] piece 21/59: ok=True roots=[]
+[    81.6 s] piece 22/59: ok=True roots=[]
+[    84.7 s] piece 23/59: ok=True roots=[]
+[    87.8 s] piece 24/59: ok=True roots=[]
+[    90.5 s] piece 25/59: ok=True roots=[]
+[    93.0 s] piece 26/59: ok=True roots=[]
+[    95.7 s] piece 27/59: ok=True roots=[]
+[    97.1 s] piece 28/59: ok=True roots=[]
+[    98.4 s] piece 29/59: ok=True roots=[]
+[    99.5 s] piece 30/59: ok=True roots=[]
+[   100.7 s] piece 31/59: ok=True roots=[]
+[   101.9 s] piece 32/59: ok=True roots=[]
+[   102.9 s] piece 33/59: ok=True roots=[]
+[   104.1 s] piece 34/59: ok=True roots=[]
+[   105.1 s] piece 35/59: ok=True roots=[]
+[   106.1 s] piece 36/59: ok=True roots=[]
+[   106.8 s] piece 37/59: ok=True roots=[]
+[   107.6 s] piece 38/59: ok=True roots=[]
+[   108.2 s] piece 39/59: ok=True roots=[]
+[   109.0 s] piece 40/59: ok=True roots=[]
+[   109.6 s] piece 41/59: ok=True roots=[]
+[   110.1 s] piece 42/59: ok=True roots=[]
+[   110.5 s] piece 43/59: ok=True roots=[]
+[   111.0 s] piece 44/59: ok=True roots=[]
+[   111.4 s] piece 45/59: ok=True roots=[]
+[   111.8 s] piece 46/59: ok=True roots=[]
+[   112.0 s] piece 47/59: ok=True roots=[]
+[   112.3 s] piece 48/59: ok=True roots=[]
+[   112.6 s] piece 49/59: ok=True roots=[]
+[   112.9 s] piece 50/59: ok=True roots=[]
+[   113.1 s] piece 51/59: ok=True roots=[]
+[   113.3 s] piece 52/59: ok=True roots=[]
+[   113.4 s] piece 53/59: ok=True roots=[]
+[   113.6 s] piece 54/59: ok=True roots=[]
+[   113.7 s] piece 55/59: ok=True roots=[]
+[   113.8 s] piece 56/59: ok=True roots=[]
+[   113.9 s] piece 57/59: ok=True roots=[]
+[   113.9 s] piece 58/59: ok=True roots=[]
+[   114.0 s] piece 59/59: ok=True roots=[((2.0, 2.0), 122)]
+[   114.8 s] continuity, G'(0)=3A and int s G = 2C/3 done; L
+[   114.8 s] L done; dense grid
+[   129.5 s] grid piece 0/59
+[   133.8 s] grid piece 1/59
+[   137.1 s] grid piece 2/59
+[   140.5 s] grid piece 3/59
+[   144.2 s] grid piece 4/59
+[   147.9 s] grid piece 5/59
+[   153.0 s] grid piece 6/59
+[   156.1 s] grid piece 7/59
+[   159.3 s] grid piece 8/59
+[   162.7 s] grid piece 9/59
+[   166.4 s] grid piece 10/59
+[   170.5 s] grid piece 11/59
+[   174.8 s] grid piece 12/59
+[   178.9 s] grid piece 13/59
+[   182.9 s] grid piece 14/59
+[   186.7 s] grid piece 15/59
+[   190.2 s] grid piece 16/59
+[   194.2 s] grid piece 17/59
+[   198.7 s] grid piece 18/59
+[   203.1 s] grid piece 19/59
+[   207.2 s] grid piece 20/59
+[   211.5 s] grid piece 21/59
+[   215.8 s] grid piece 22/59
+[   219.8 s] grid piece 23/59
+[   224.4 s] grid piece 24/59
+[   228.1 s] grid piece 25/59
+[   231.9 s] grid piece 26/59
+[   236.3 s] grid piece 27/59
+[   240.6 s] grid piece 28/59
+[   244.7 s] grid piece 29/59
+[   248.3 s] grid piece 30/59
+[   252.2 s] grid piece 31/59
+[   256.2 s] grid piece 32/59
+[   260.4 s] grid piece 33/59
+[   264.0 s] grid piece 34/59
+[   268.2 s] grid piece 35/59
+[   272.1 s] grid piece 36/59
+[   276.3 s] grid piece 37/59
+[   280.2 s] grid piece 38/59
+[   283.5 s] grid piece 39/59
+[   287.6 s] grid piece 40/59
+[   292.0 s] grid piece 41/59
+[   296.3 s] grid piece 42/59
+[   300.6 s] grid piece 43/59
+[   304.5 s] grid piece 44/59
+[   308.2 s] grid piece 45/59
+[   312.4 s] grid piece 46/59
+[   316.4 s] grid piece 47/59
+[   322.3 s] grid piece 48/59
+[   330.9 s] grid piece 49/59
+[   336.7 s] grid piece 50/59
+[   341.2 s] grid piece 51/59
+[   345.3 s] grid piece 52/59
+[   349.9 s] grid piece 53/59
+[   353.9 s] grid piece 54/59
+[   357.5 s] grid piece 55/59
+[   361.2 s] grid piece 56/59
+[   364.9 s] grid piece 57/59
+[   368.5 s] grid piece 58/59
+[   372.0 s] grid piece 59/59
+[   372.0 s] grid of G done; grid of F
+[   388.9 s] grid of F done; f(0) from the Fourier side
+[   389.9 s] f(0) done; B_BCC by theta functions
+EXIT 0

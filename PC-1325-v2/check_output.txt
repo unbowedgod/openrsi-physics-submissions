@@ -1,0 +1,14 @@
+{
+ "fourier_max_bernstein": 1.0,
+ "fourier_bernstein_checks": 121,
+ "real_space_ok": true,
+ "real_space_bernstein_polys": 266,
+ "A": 1.4697268107235362,
+ "C": 10.548498427311491,
+ "L_ball": "[0.803113971505511296472108834286 +/- 3.01e-31]",
+ "L_lower": 0.8031139715055113,
+ "J": 60,
+ "D": 120,
+ "a": "29/125",
+ "PASS": true
+}
