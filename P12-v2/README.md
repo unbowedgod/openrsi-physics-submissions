@@ -1,5 +1,7 @@
 # Problem 12: certified positive coherent information for BB84 at q = 0.12582 and two-Pauli at q = 0.12520 (n = 180)
 
+**Tracker issue:** https://github.com/OpenRSI-Foundation/physics-commons/issues/532
+
 ## Result
 
 Two explicit rank-two inputs on the symmetric subspace of n = 180 qubits have rigorously positive coherent information:
