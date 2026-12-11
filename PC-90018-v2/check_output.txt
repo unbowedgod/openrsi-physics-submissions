@@ -1,0 +1,66 @@
+== CERTIFICATE A: r5k5_6356.json (R=5, 5 tails, beta = 1589/2500, t_c < 2500/1589 = 1.573317)
+
+== A-R1: python -I cert2.py r5k5_6356.json   (Implementation 1, first full run, cold, 6 threads, NCV=7)
+   Both checked brackets computed; the run then died formatting the record (Python int-printing limit on the exact
+   delta). Fixed with sys.set_int_max_str_digits(0) (printing only). Not counted; shown for completeness.
+{"stage": "trial", "ks_matvecs": 288, "polish": 4, "width": 8.982414811953277e-11, "secs": 1188}
+{"field": 0, "lam": [1.1480948267188034, 1.1480948268086273], "secs": 1192}
+{"stage": "trial", "ks_matvecs": 196, "polish": 3, "width": 9.97968374605307e-11, "secs": 2087}
+{"field": 1, "lam": [1.148145684557623, 1.1481456846574198], "secs": 2093}
+ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit
+
+== A-R3: clean replay of the final packaged cert2.py in a fresh folder: python -I cert2.py r5k5_6356.json r5k5_6356_trialIDX.npy   (start vectors from A-R1, 6 threads)
+{"stage": "trial", "ks_matvecs": 7, "polish": 3, "width": 6.694356180503291e-11, "secs": 64}
+{"field": 0, "lam": [1.1480948267382582, 1.1480948268052018], "secs": 68}
+{"stage": "trial", "ks_matvecs": 7, "polish": 4, "width": 3.660449721110126e-11, "secs": 107}
+{"field": 1, "lam": [1.1481456845737166, 1.1481456846103213], "secs": 110}
+{"success": true, "margin": 4.731227262408327e-08, "secant_upper": 0.8859897964881892, "jump_gap": "69706179/19531250000000", "secs": 110}
+exit=0
+
+== A-R2: python -I rt_trial.py r5k5_6356.json r5k5_6356_trialIDX.npy (field 0; field 1 redone with ONLY=1 after a machine-wide allocation failure); python -I redteam2.py r5k5_6356.json r5k5_6356_rt_trialIDX.npy   (Implementation 2)
+{"field": 0, "interp_t": -0.0006719020503860353, "ks": 45, "polish": 61, "width": 9.961476088449217e-11}
+{"field": 1, "interp_t": -0.0006719020503860353, "ks": 48, "polish": 128, "width": 9.996159455738507e-11}
+exit=0
+   (first redteam2 attempt: field 0 lam [1.1480947925752707, 1.1480947926738407], then a machine-wide MemoryError at field 1; rerun:)
+{"stage": "exact checks passed", "delta": 2.8476840295989396e-09, "missing": 0.001874382103312236, "secs": 7}
+{"field": 0, "iters": 1, "lam": [1.1480947925752707, 1.1480947926738407], "secs": 186}
+{"field": 1, "iters": 1, "lam": [1.1481456503274825, 1.1481456504265488], "secs": 384}
+{"success": true, "margin": 4.732908298560739e-08, "secant_upper": 0.8859894602964647, "secs": 384}
+exit=0
+
+
+== CERTIFICATE B: r8k4_635.json (R=8, 4 tails, beta = 635/1000, t_c < 1000/635 = 1.574803)
+
+== B-R1: python -I cert2.py r8k4_635.json   (Implementation 1, first run, 6 threads)
+{"stage": "trial", "ks_matvecs": 200, "polish": 96, "width": 1.9817480989559044e-12, "secs": 688}
+{"field": 0, "lam": [1.102889619434247, 1.102889619436229], "secs": 692}
+{"stage": "trial", "ks_matvecs": 166, "polish": 206, "width": 1.9955148644612564e-12, "secs": 1393}
+{"field": 1, "lam": [1.1029385320298992, 1.1029385320318947], "secs": 1396}
+{"success": true, "margin": 1.7937178037169137e-08, "secant_upper": 0.8869962723513631, "jump_gap": "13608193/4000000000000", "secs": 1396}
+exit=0
+
+== B-R2: python -I rt_trial.py r8k4_635.json r8k4_635_trialIDX.npy; python -I redteam2.py r8k4_635.json r8k4_635_rt_trialIDX.npy   (Implementation 2)
+{"field": 0, "ks": 115, "polish": 151, "width": 1.9950707752514063e-12}
+{"field": 1, "ks": 123, "polish": 313, "width": 1.9906298831529057e-12}
+exit=0
+{"stage": "exact checks passed", "delta": 1.302020723771537e-09, "missing": 0.0025813892383614915, "secs": 9}
+{"field": 0, "iters": 1, "lam": [1.1028895865966684, 1.102889586598645], "secs": 231}
+{"field": 1, "iters": 1, "lam": [1.102938499171958, 1.1029384991739366], "secs": 451}
+{"success": true, "margin": 1.7954356032273988e-08, "secant_upper": 0.8869959288058643, "secs": 451}
+exit=0
+
+== B-R3: clean replay from submission/ (earlier cert2.py, before the restart and printing fixes) in a fresh folder: python -I cert2.py r8k4_635.json r8k4_635_trialIDX.npy   (1 thread)
+{"stage": "trial", "ks_matvecs": 6, "polish": 5, "width": 1.6719958750854857e-12, "secs": 79}
+{"field": 0, "lam": [1.1028896194352746, 1.1028896194369466], "secs": 83}
+{"stage": "trial", "ks_matvecs": 6, "polish": 3, "width": 1.5856205237696486e-12, "secs": 124}
+{"field": 1, "lam": [1.1029385320308456, 1.1029385320324312], "secs": 131}
+{"success": true, "margin": 1.7937623420127333e-08, "secant_upper": 0.8869962634433287, "jump_gap": "13608193/4000000000000", "secs": 131}
+exit=0
+
+== B-R3b: clean replay with the final packaged cert2.py (6 threads, start vectors from B-R1); submission/r8k4_635.cert.json is this record
+{"stage": "trial", "ks_matvecs": 6, "polish": 5, "width": 1.5496492977717935e-12, "secs": 33}
+{"field": 0, "lam": [1.1028896194352316, 1.1028896194367812], "secs": 35}
+{"stage": "trial", "ks_matvecs": 6, "polish": 3, "width": 1.673994276529811e-12, "secs": 47}
+{"field": 1, "lam": [1.102938532030588, 1.1029385320322618], "secs": 49}
+{"success": true, "margin": 1.793773797508162e-08, "secant_upper": 0.88699626115193, "jump_gap": "13608193/4000000000000", "secs": 49}
+exit=0

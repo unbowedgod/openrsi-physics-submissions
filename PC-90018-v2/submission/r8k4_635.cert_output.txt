@@ -1,0 +1,6 @@
+{"stage": "trial", "ks_matvecs": 6, "polish": 5, "width": 1.5496492977717935e-12, "secs": 33}
+{"field": 0, "lam": [1.1028896194352316, 1.1028896194367812], "secs": 35}
+{"stage": "trial", "ks_matvecs": 6, "polish": 3, "width": 1.673994276529811e-12, "secs": 47}
+{"field": 1, "lam": [1.102938532030588, 1.1029385320322618], "secs": 49}
+{"success": true, "margin": 1.793773797508162e-08, "secant_upper": 0.88699626115193, "jump_gap": "13608193/4000000000000", "secs": 49}
+exit=0
